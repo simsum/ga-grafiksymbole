@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Erzeugt weitere Fun-Buttons unter symbole/fun/navigation/: Waerme, Strom, Ereignisse,
-Beleuchtung, Beleuchtung_Schuko, Schuko.
+Beleuchtung, Beleuchtung_Schuko, Schuko sowie die Zeitprogramm-Buttons.
 
 Gleicher Aufbau wie die vorhandenen Fun-Buttons (280 × 72): `normal` gelb, `aktiv` orange mit hellem
 Rand und 3 px nach unten versetzt. Links ein Icon im hellen Kreis, rechts die Beschriftung in der
@@ -13,6 +13,10 @@ die nutzbare Breite verkleinert (wie bei Wärmepumpe).
 Ist die Beschriftung ein Tupel aus zwei Zeilen, wird sie zweizeilig gesetzt: 25 px, Grundlinien
 11,5 px über und 12 px unter der einzeiligen Grundlinie (wie bei Beleuchtung + Schuko, das einzeilig
 auf rund 22 px schrumpfen würde).
+
+Die Zeitprogramm-Buttons (Zeitprogramm_Aussenbeleuchtung, _Weihnachtsbeleuchtung, _Waermepumpe,
+_Raeume, _Teichpumpe) sind himmelblau statt gelb (aktiv: kräftiges Blau), zweizeilig mit
+„Zeitprogramm“ oben und als Icon das verkleinerte Motiv mit einer Uhr rechts unten.
 
 Die Schriftdatei wird nicht eingecheckt. Ohne --schrift wird Chewy-Regular.ttf einmalig von
 github.com/google/fonts nach tools/.schriften/ geladen.
@@ -47,6 +51,13 @@ ZUSTAENDE = {
     "normal": dict(verlauf=("#fff59a", "#ffd23a", "#f29a00"), schatten_y=11, knopf_y=4, rand=""),
     "aktiv": dict(verlauf=("#ffb347", "#ff8a00", "#e05a00"), schatten_y=8, knopf_y=7,
                   rand='<rect x="1.5" y="4.5" width="277" height="60" rx="28" fill="none" stroke="#fff59a" stroke-width="3" opacity=".9"/>'),
+}
+
+# Himmelblau für die Zeitprogramm-Buttons, sonst gleicher Aufbau wie ZUSTAENDE
+ZUSTAENDE_BLAU = {
+    "normal": dict(verlauf=("#c8ebff", "#71c6ff", "#2f8fe0"), schatten_y=11, knopf_y=4, rand=""),
+    "aktiv": dict(verlauf=("#71b8ff", "#2c84de", "#1a5aa8"), schatten_y=8, knopf_y=7,
+                  rand='<rect x="1.5" y="4.5" width="277" height="60" rx="28" fill="none" stroke="#c8ebff" stroke-width="3" opacity=".9"/>'),
 }
 
 KREIS = f'<circle r="21" fill="#fff8d6" stroke="{BRAUN}" stroke-width="3.5"/>'
@@ -113,6 +124,73 @@ BUTTONS = [
     ("Schuko", "Schuko", ICON_SCHUKO),
 ]
 
+# Uhr als kleines Abzeichen rechts unten (für die Zeitprogramm-Buttons)
+ICON_UHR = (
+    f'<g transform="translate(9.5,9.5)"><circle r="8.6" fill="#ffffff" stroke="{BRAUN}" stroke-width="2.4"/>'
+    f'<path d="M0,-5 V0 L3.6,2.2" fill="none" stroke="{BRAUN}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>'
+    f'<circle r="1.1" fill="{BRAUN}"/></g>'
+)
+
+# Gartenlaterne mit Gesicht und Lichtstrahlen
+MOTIV_AUSSENBELEUCHTUNG = (
+    '<g stroke="#ff9a1a" stroke-width="2.4" stroke-linecap="round"><line x1="-11" y1="-10" x2="-14" y2="-12"/>'
+    '<line x1="11" y1="-10" x2="14" y2="-12"/><line x1="-12" y1="-3" x2="-15.5" y2="-3"/><line x1="12" y1="-3" x2="15.5" y2="-3"/></g>'
+    f'<path d="M-9,-12 L-5,-17 H5 L9,-12 Z" fill="#6b5a48" stroke="{BRAUN}" stroke-width="2.6" stroke-linejoin="round"/>'
+    f'<rect x="-7" y="-12" width="14" height="15" rx="1.5" fill="#ffe14d" stroke="{BRAUN}" stroke-width="2.8"/>'
+    f'<rect x="-9" y="3" width="18" height="3.6" rx="1.2" fill="#6b5a48" stroke="{BRAUN}" stroke-width="2.4"/>'
+    f'<rect x="-2.2" y="6.6" width="4.4" height="11" fill="#6b5a48" stroke="{BRAUN}" stroke-width="2.4"/>'
+    f'<circle cx="-2.6" cy="-6" r="1.3" fill="{BRAUN}"/><circle cx="2.6" cy="-6" r="1.3" fill="{BRAUN}"/>'
+    f'<path d="M-2.4,-2.6 Q0,-0.6 2.4,-2.6" fill="none" stroke="{BRAUN}" stroke-width="1.3" stroke-linecap="round"/>'
+)
+
+# Tannenbaum mit bunten Lichtern und Stern
+MOTIV_WEIHNACHTSBELEUCHTUNG = (
+    f'<rect x="-2.6" y="10" width="5.2" height="6" rx="1" fill="#8a5a2b" stroke="{BRAUN}" stroke-width="2.2"/>'
+    '<path d="M0,-14 L-6,-5.5 H-3.5 L-9.5,2.5 H-6 L-13,11 H13 L6,2.5 H9.5 L3.5,-5.5 H6 Z" fill="#3aa84a" stroke="#1f5e2a" stroke-width="2.6" stroke-linejoin="round"/>'
+    '<circle cx="-2.5" cy="-4" r="1.8" fill="#e8401c"/><circle cx="3" cy="0" r="1.8" fill="#ffd23a"/><circle cx="-4" cy="5" r="1.8" fill="#3a8fd6"/>'
+    '<circle cx="5.5" cy="7.5" r="1.8" fill="#e8401c"/><circle cx="-8" cy="9" r="1.6" fill="#ffd23a"/><circle cx="0.5" cy="8.5" r="1.8" fill="#ff9ad5"/>'
+    '<path d="M0,-20.5 L1.6,-17.3 L5,-16.9 L2.5,-14.6 L3.1,-11.2 L0,-12.9 L-3.1,-11.2 L-2.5,-14.6 L-5,-16.9 L-1.6,-17.3 Z" fill="#ffd23a" stroke="#c26a00" stroke-width="1.4" stroke-linejoin="round"/>'
+)
+
+# Lüfter wie beim vorhandenen Button Wärmepumpe
+MOTIV_WAERMEPUMPE = (
+    f'<circle r="15" fill="#e7ecf1" stroke="{BRAUN}" stroke-width="3.5"/><g fill="#3a8fd6" stroke="#0b3a66" stroke-width="1.5">'
+    '<path d="M0,0 C-2,-6 1,-12 6,-11 C5,-6 3,-3 0,0Z"/><path d="M0,0 C-2,-6 1,-12 6,-11 C5,-6 3,-3 0,0Z" transform="rotate(120)"/>'
+    '<path d="M0,0 C-2,-6 1,-12 6,-11 C5,-6 3,-3 0,0Z" transform="rotate(240)"/></g>'
+    f'<circle r="2.8" fill="{BRAUN}"/>'
+)
+
+# Tür wie beim vorhandenen Button Räume
+MOTIV_RAEUME = (
+    f'<rect x="-9" y="-14" width="18" height="28" rx="2.5" fill="#ffb347" stroke="{BRAUN}" stroke-width="3.5" stroke-linejoin="round"/>'
+    '<rect x="-5.5" y="-10" width="11" height="8" rx="1.5" fill="#ffd23a" stroke="#c26a00" stroke-width="1.6"/>'
+    '<rect x="-5.5" y="0.5" width="11" height="9" rx="1.5" fill="#ffd23a" stroke="#c26a00" stroke-width="1.6"/>'
+    f'<circle cx="5.2" cy="-0.8" r="1.9" fill="{BRAUN}"/>'
+)
+
+# Teich mit Springbrunnen und Luftblasen
+MOTIV_TEICHPUMPE = (
+    '<g fill="#ffffff" stroke="#2c84de" stroke-width="1.4"><circle cx="-7" cy="-9" r="2.2"/><circle cx="6.5" cy="-12" r="2.8"/><circle cx="-1" cy="-16.5" r="1.8"/></g>'
+    '<g fill="none" stroke="#2f8fe0" stroke-width="2.6" stroke-linecap="round"><path d="M0,5 V-6"/><path d="M0,-6 Q-5,-11 -9,1"/><path d="M0,-6 Q5,-11 9,1"/></g>'
+    f'<ellipse cy="8" rx="15.5" ry="6.5" fill="#4aa8f0" stroke="{BRAUN}" stroke-width="2.8"/>'
+    '<path d="M-9,8.5 q2.5,-2 5,0 q2.5,2 5,0 q2.5,-2 5,0" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" opacity=".85"/>'
+)
+
+
+def mit_uhr(motiv: str) -> str:
+    """Motiv verkleinert nach links oben, Uhr rechts unten."""
+    return f'<g transform="translate(-4,-3.5) scale(.78)">{motiv}</g>\n   {ICON_UHR}'
+
+
+# (Dateiname, Thema in der zweiten Zeile, Motiv); erste Zeile ist immer „Zeitprogramm“
+ZEITPROGRAMME = [
+    ("Aussenbeleuchtung", "Außenbeleuchtung", MOTIV_AUSSENBELEUCHTUNG),
+    ("Weihnachtsbeleuchtung", "Weihnachtsbeleuchtung", MOTIV_WEIHNACHTSBELEUCHTUNG),
+    ("Waermepumpe", "Wärmepumpe", MOTIV_WAERMEPUMPE),
+    ("Raeume", "Räume", MOTIV_RAEUME),
+    ("Teichpumpe", "Teichpumpe / Blubber", MOTIV_TEICHPUMPE),
+]
+
 
 def text_pfad(font: TTFont, text: str | tuple[str, str]) -> str:
     """Text als Pfad, Ursprung = Textmitte auf der Grundlinie. Ein Tupel wird zweizeilig gesetzt."""
@@ -136,8 +214,8 @@ def zeile_pfad(font: TTFont, text: str, groesse: float, dy: float) -> str:
     return pen.getCommands()
 
 
-def svg(zustand: str, icon: str, d: str) -> str:
-    z = ZUSTAENDE[zustand]
+def svg(zustand: str, icon: str, d: str, farben: dict = ZUSTAENDE) -> str:
+    z = farben[zustand]
     dy = VERSATZ_AKTIV if zustand == "aktiv" else 0.0
     v0, v1, v2 = z["verlauf"]
     rand = f'\n  {z["rand"]}' if z["rand"] else ""
@@ -160,11 +238,14 @@ def main() -> int:
     args = sys.argv[1:]
     schrift = Path(args[1]) if args[:1] == ["--schrift"] else None
     font = schrift_laden(schrift)
-    for name, text, icon in BUTTONS:
+    alle = [(name, text, icon, ZUSTAENDE) for name, text, icon in BUTTONS]
+    alle += [(f"Zeitprogramm_{name}", ("Zeitprogramm", thema), mit_uhr(motiv), ZUSTAENDE_BLAU)
+             for name, thema, motiv in ZEITPROGRAMME]
+    for name, text, icon, farben in alle:
         d = text_pfad(font, text)
-        for zustand in ZUSTAENDE:
+        for zustand in farben:
             ziel = ZIEL / f"Fun_Button_{name}_{zustand}.svg"
-            ziel.write_text(svg(zustand, icon, d), encoding="utf-8", newline="\n")
+            ziel.write_text(svg(zustand, icon, d, farben), encoding="utf-8", newline="\n")
             print(ziel.relative_to(ROOT))
     return 0
 

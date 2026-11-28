@@ -47,7 +47,7 @@ symbole/                 nur SVG-Dateien, immer in symbole/<Fachbereich>/<Gruppe
     hydraulik/speicher/  Fun-Pufferspeicher
     hydraulik/anschluesse/  Fun-Flansche, undicht (tropfen)
     hydraulik/erzeuger/  Fun-Wärmepumpe mit Gesicht im Lüfter (aus, Betrieb, Störung, Abtauen), Fun-Gastherme
-    navigation/          Navigationsbuttons 280 × 72 (normal/aktiv), Monatsleiste
+    navigation/          Navigationsbuttons 280 × 72 (normal/aktiv), Zeitprogramm-Buttons in Blau, Monatsleiste
   bedienung/
     tableau/             Tasten (Dimmen, Jalousie, Licht, Multimedia, leer) und Wertfeld für Bedientableaus
   topologie/

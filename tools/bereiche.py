@@ -33,6 +33,15 @@ Bausteine für Übersichts- und Legendenseiten (ohne Text, Beschriftung als Niag
   Reiter_<farbe>_<B>
       Kategorie-Reiter 26 px hoch, abgerundet, Farbe 15 % Fläche / 60 % Kontur. Spaltentrenner: Trennlinie_gestrichelt_*_senkrecht.
 
+Raster für Displays, die nur seitenverhältnistreu skalieren (z. B. LOYTEC LWEB/LVIS):
+  Beim proportionalen Skalieren wachsen Linienstärke, Ecken und Strichmuster mit. Darum zusätzlich ein dichtes
+  Raster in Untergruppen; die Datei mit passendem Seitenverhältnis bzw. passender Länge wählen statt zu skalieren.
+  trennlinien_<design>/Trennlinie_<Design>_<Länge>_{waagerecht,senkrecht}
+      Längen 40 … 1200 in 40er-Schritten sowie 1280, 1440, 1600, 1920.
+  flaechen_{hell,dunkel}/Bereich_{hell,dunkel}_<B>x<H>
+      Breite und Höhe je 100 … 600 in 50er-Schritten sowie 700, 800, 1000, 1200 (alle Kombinationen).
+  Die bisherigen Dateien direkt in bereiche/ bleiben für bestehende Seiten unverändert erhalten.
+
 Aufruf: python tools/bereiche.py
 """
 from pathlib import Path
@@ -40,6 +49,8 @@ from pathlib import Path
 ZIEL = Path(__file__).resolve().parent.parent / "symbole" / "allgemein" / "bereiche"
 D = 8
 LAENGEN = (120, 240, 360, 480, 600)
+RASTER_LAENGEN = tuple(range(40, 1201, 40)) + (1280, 1440, 1600, 1920)
+RASTER_MASSE = tuple(range(100, 601, 50)) + (700, 800, 1000, 1200)
 GROESSEN = ((240, 240), (300, 400), (400, 300), (400, 600), (600, 400), (800, 500))
 DUNKEL, HELL = "#5A5A5A", "#FFFFFF"
 
@@ -158,6 +169,7 @@ def reiter(farbe: str, w: int) -> str:
 
 
 def schreib(name: str, inhalt: str) -> None:
+    (ZIEL / name).parent.mkdir(parents=True, exist_ok=True)
     with open(ZIEL / name, "w", encoding="utf-8", newline="\n") as f:
         f.write(inhalt)
 
@@ -190,6 +202,17 @@ def main() -> None:
         for w in REITER_B:
             schreib(f"Reiter_{name}_{w}.svg", reiter(farbe, w))
             n += 1
+    # dichtes Raster in Untergruppen (für seitenverhältnistreu skalierende Displays)
+    for d in DESIGNS:
+        for L in RASTER_LAENGEN:
+            for achse in ("waagerecht", "senkrecht"):
+                schreib(f"trennlinien_{d.lower()}/Trennlinie_{d}_{L}_{achse}.svg", trennlinie(d, L, achse))
+                n += 1
+    for art in ("hell", "dunkel"):
+        for w in RASTER_MASSE:
+            for h in RASTER_MASSE:
+                schreib(f"flaechen_{art}/Bereich_{art}_{w}x{h}.svg", bereich(art, w, h))
+                n += 1
     print(f"{n} Dateien in {ZIEL}")
 
 

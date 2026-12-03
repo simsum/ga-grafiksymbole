@@ -1,0 +1,2032 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="16506" viewBox="0 0 1560 16506">
+<title>symbole/allgemein/bereiche/flaechen_dunkel: 225 Symbole</title>
+<style>text{font-family:Segoe UI, Arial, Helvetica, sans-serif}.name{font-size:15px;font-weight:700;fill:#20242A;text-anchor:middle}.mass{font-size:12px;fill:#69727A;text-anchor:middle}</style>
+<rect width="1560" height="16506" fill="#F4F5F7"/>
+<text x="20" y="42" font-size="26" font-weight="700" fill="#30343A">symbole/allgemein/bereiche/flaechen_dunkel</text>
+<text x="1540" y="42" font-size="16" fill="#69727A" text-anchor="end">225 Symbole</text>
+<g id="Bereich_dunkel_1000x100">
+<rect x="19" y="69" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="70" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="62.5" y="164" width="280" height="28" viewBox="0 0 1000 100" overflow="hidden">
+<rect x="1" y="1" width="998" height="98" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="995.6" height="95.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="287" class="name">Bereich_dunkel_1000x100</text>
+<text x="202.5" y="308" class="mass">1000 × 100 px</text>
+</g>
+<g id="Bereich_dunkel_1000x1000">
+<rect x="399" y="69" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="70" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="500" y="95.5" width="165" height="165" viewBox="0 0 1000 1000" overflow="hidden">
+<rect x="1" y="1" width="998" height="998" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="995.6" height="995.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="287" class="name">Bereich_dunkel_1000x1000</text>
+<text x="582.5" y="308" class="mass">1000 × 1000 px</text>
+</g>
+<g id="Bereich_dunkel_1000x1200">
+<rect x="779" y="69" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="70" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="893.75" y="95.5" width="137.5" height="165" viewBox="0 0 1000 1200" overflow="hidden">
+<rect x="1" y="1" width="998" height="1198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="995.6" height="1195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="287" class="name">Bereich_dunkel_1000x1200</text>
+<text x="962.5" y="308" class="mass">1000 × 1200 px</text>
+</g>
+<g id="Bereich_dunkel_1000x150">
+<rect x="1159" y="69" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="70" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="157" width="280" height="42" viewBox="0 0 1000 150" overflow="hidden">
+<rect x="1" y="1" width="998" height="148" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="995.6" height="145.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="287" class="name">Bereich_dunkel_1000x150</text>
+<text x="1342.5" y="308" class="mass">1000 × 150 px</text>
+</g>
+<g id="Bereich_dunkel_1000x200">
+<rect x="19" y="357" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="358" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="62.5" y="438" width="280" height="56" viewBox="0 0 1000 200" overflow="hidden">
+<rect x="1" y="1" width="998" height="198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="995.6" height="195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="575" class="name">Bereich_dunkel_1000x200</text>
+<text x="202.5" y="596" class="mass">1000 × 200 px</text>
+</g>
+<g id="Bereich_dunkel_1000x250">
+<rect x="399" y="357" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="358" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="431" width="280" height="70" viewBox="0 0 1000 250" overflow="hidden">
+<rect x="1" y="1" width="998" height="248" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="995.6" height="245.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="575" class="name">Bereich_dunkel_1000x250</text>
+<text x="582.5" y="596" class="mass">1000 × 250 px</text>
+</g>
+<g id="Bereich_dunkel_1000x300">
+<rect x="779" y="357" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="358" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="822.5" y="424" width="280" height="84" viewBox="0 0 1000 300" overflow="hidden">
+<rect x="1" y="1" width="998" height="298" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="995.6" height="295.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="575" class="name">Bereich_dunkel_1000x300</text>
+<text x="962.5" y="596" class="mass">1000 × 300 px</text>
+</g>
+<g id="Bereich_dunkel_1000x350">
+<rect x="1159" y="357" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="358" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="417" width="280" height="98" viewBox="0 0 1000 350" overflow="hidden">
+<rect x="1" y="1" width="998" height="348" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="995.6" height="345.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="575" class="name">Bereich_dunkel_1000x350</text>
+<text x="1342.5" y="596" class="mass">1000 × 350 px</text>
+</g>
+<g id="Bereich_dunkel_1000x400">
+<rect x="19" y="645" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="646" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="62.5" y="698" width="280" height="112" viewBox="0 0 1000 400" overflow="hidden">
+<rect x="1" y="1" width="998" height="398" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="995.6" height="395.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="863" class="name">Bereich_dunkel_1000x400</text>
+<text x="202.5" y="884" class="mass">1000 × 400 px</text>
+</g>
+<g id="Bereich_dunkel_1000x450">
+<rect x="399" y="645" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="646" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="691" width="280" height="126" viewBox="0 0 1000 450" overflow="hidden">
+<rect x="1" y="1" width="998" height="448" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="995.6" height="445.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="863" class="name">Bereich_dunkel_1000x450</text>
+<text x="582.5" y="884" class="mass">1000 × 450 px</text>
+</g>
+<g id="Bereich_dunkel_1000x500">
+<rect x="779" y="645" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="646" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="822.5" y="684" width="280" height="140" viewBox="0 0 1000 500" overflow="hidden">
+<rect x="1" y="1" width="998" height="498" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="995.6" height="495.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="863" class="name">Bereich_dunkel_1000x500</text>
+<text x="962.5" y="884" class="mass">1000 × 500 px</text>
+</g>
+<g id="Bereich_dunkel_1000x550">
+<rect x="1159" y="645" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="646" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="677" width="280" height="154" viewBox="0 0 1000 550" overflow="hidden">
+<rect x="1" y="1" width="998" height="548" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="995.6" height="545.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="863" class="name">Bereich_dunkel_1000x550</text>
+<text x="1342.5" y="884" class="mass">1000 × 550 px</text>
+</g>
+<g id="Bereich_dunkel_1000x600">
+<rect x="19" y="933" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="934" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="65" y="959.5" width="275" height="165" viewBox="0 0 1000 600" overflow="hidden">
+<rect x="1" y="1" width="998" height="598" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="995.6" height="595.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="1151" class="name">Bereich_dunkel_1000x600</text>
+<text x="202.5" y="1172" class="mass">1000 × 600 px</text>
+</g>
+<g id="Bereich_dunkel_1000x700">
+<rect x="399" y="933" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="934" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="464.64" y="959.5" width="235.71" height="165" viewBox="0 0 1000 700" overflow="hidden">
+<rect x="1" y="1" width="998" height="698" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="995.6" height="695.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="1151" class="name">Bereich_dunkel_1000x700</text>
+<text x="582.5" y="1172" class="mass">1000 × 700 px</text>
+</g>
+<g id="Bereich_dunkel_1000x800">
+<rect x="779" y="933" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="934" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="859.38" y="959.5" width="206.25" height="165" viewBox="0 0 1000 800" overflow="hidden">
+<rect x="1" y="1" width="998" height="798" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="995.6" height="795.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="1151" class="name">Bereich_dunkel_1000x800</text>
+<text x="962.5" y="1172" class="mass">1000 × 800 px</text>
+</g>
+<g id="Bereich_dunkel_100x100">
+<rect x="1159" y="933" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="934" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1260" y="959.5" width="165" height="165" viewBox="0 0 100 100" overflow="hidden">
+<rect x="1" y="1" width="98" height="98" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="95.6" height="95.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="1151" class="name">Bereich_dunkel_100x100</text>
+<text x="1342.5" y="1172" class="mass">100 × 100 px</text>
+</g>
+<g id="Bereich_dunkel_100x1000">
+<rect x="19" y="1221" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="1222" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="194.25" y="1247.5" width="16.5" height="165" viewBox="0 0 100 1000" overflow="hidden">
+<rect x="1" y="1" width="98" height="998" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="95.6" height="995.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="1439" class="name">Bereich_dunkel_100x1000</text>
+<text x="202.5" y="1460" class="mass">100 × 1000 px</text>
+</g>
+<g id="Bereich_dunkel_100x1200">
+<rect x="399" y="1221" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="1222" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="575.62" y="1247.5" width="13.75" height="165" viewBox="0 0 100 1200" overflow="hidden">
+<rect x="1" y="1" width="98" height="1198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="95.6" height="1195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="1439" class="name">Bereich_dunkel_100x1200</text>
+<text x="582.5" y="1460" class="mass">100 × 1200 px</text>
+</g>
+<g id="Bereich_dunkel_100x150">
+<rect x="779" y="1221" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="1222" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="907.5" y="1247.5" width="110" height="165" viewBox="0 0 100 150" overflow="hidden">
+<rect x="1" y="1" width="98" height="148" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="95.6" height="145.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="1439" class="name">Bereich_dunkel_100x150</text>
+<text x="962.5" y="1460" class="mass">100 × 150 px</text>
+</g>
+<g id="Bereich_dunkel_100x200">
+<rect x="1159" y="1221" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="1222" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1301.25" y="1247.5" width="82.5" height="165" viewBox="0 0 100 200" overflow="hidden">
+<rect x="1" y="1" width="98" height="198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="95.6" height="195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="1439" class="name">Bereich_dunkel_100x200</text>
+<text x="1342.5" y="1460" class="mass">100 × 200 px</text>
+</g>
+<g id="Bereich_dunkel_100x250">
+<rect x="19" y="1509" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="1510" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="169.5" y="1535.5" width="66" height="165" viewBox="0 0 100 250" overflow="hidden">
+<rect x="1" y="1" width="98" height="248" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="95.6" height="245.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="1727" class="name">Bereich_dunkel_100x250</text>
+<text x="202.5" y="1748" class="mass">100 × 250 px</text>
+</g>
+<g id="Bereich_dunkel_100x300">
+<rect x="399" y="1509" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="1510" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="555" y="1535.5" width="55" height="165" viewBox="0 0 100 300" overflow="hidden">
+<rect x="1" y="1" width="98" height="298" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="95.6" height="295.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="1727" class="name">Bereich_dunkel_100x300</text>
+<text x="582.5" y="1748" class="mass">100 × 300 px</text>
+</g>
+<g id="Bereich_dunkel_100x350">
+<rect x="779" y="1509" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="1510" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="938.93" y="1535.5" width="47.14" height="165" viewBox="0 0 100 350" overflow="hidden">
+<rect x="1" y="1" width="98" height="348" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="95.6" height="345.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="1727" class="name">Bereich_dunkel_100x350</text>
+<text x="962.5" y="1748" class="mass">100 × 350 px</text>
+</g>
+<g id="Bereich_dunkel_100x400">
+<rect x="1159" y="1509" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="1510" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1321.88" y="1535.5" width="41.25" height="165" viewBox="0 0 100 400" overflow="hidden">
+<rect x="1" y="1" width="98" height="398" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="95.6" height="395.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="1727" class="name">Bereich_dunkel_100x400</text>
+<text x="1342.5" y="1748" class="mass">100 × 400 px</text>
+</g>
+<g id="Bereich_dunkel_100x450">
+<rect x="19" y="1797" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="1798" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="184.17" y="1823.5" width="36.67" height="165" viewBox="0 0 100 450" overflow="hidden">
+<rect x="1" y="1" width="98" height="448" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="95.6" height="445.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="2015" class="name">Bereich_dunkel_100x450</text>
+<text x="202.5" y="2036" class="mass">100 × 450 px</text>
+</g>
+<g id="Bereich_dunkel_100x500">
+<rect x="399" y="1797" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="1798" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="566" y="1823.5" width="33" height="165" viewBox="0 0 100 500" overflow="hidden">
+<rect x="1" y="1" width="98" height="498" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="95.6" height="495.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="2015" class="name">Bereich_dunkel_100x500</text>
+<text x="582.5" y="2036" class="mass">100 × 500 px</text>
+</g>
+<g id="Bereich_dunkel_100x550">
+<rect x="779" y="1797" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="1798" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="947.5" y="1823.5" width="30" height="165" viewBox="0 0 100 550" overflow="hidden">
+<rect x="1" y="1" width="98" height="548" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="95.6" height="545.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="2015" class="name">Bereich_dunkel_100x550</text>
+<text x="962.5" y="2036" class="mass">100 × 550 px</text>
+</g>
+<g id="Bereich_dunkel_100x600">
+<rect x="1159" y="1797" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="1798" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1328.75" y="1823.5" width="27.5" height="165" viewBox="0 0 100 600" overflow="hidden">
+<rect x="1" y="1" width="98" height="598" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="95.6" height="595.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="2015" class="name">Bereich_dunkel_100x600</text>
+<text x="1342.5" y="2036" class="mass">100 × 600 px</text>
+</g>
+<g id="Bereich_dunkel_100x700">
+<rect x="19" y="2085" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="2086" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="190.71" y="2111.5" width="23.57" height="165" viewBox="0 0 100 700" overflow="hidden">
+<rect x="1" y="1" width="98" height="698" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="95.6" height="695.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="2303" class="name">Bereich_dunkel_100x700</text>
+<text x="202.5" y="2324" class="mass">100 × 700 px</text>
+</g>
+<g id="Bereich_dunkel_100x800">
+<rect x="399" y="2085" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="2086" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="572.19" y="2111.5" width="20.62" height="165" viewBox="0 0 100 800" overflow="hidden">
+<rect x="1" y="1" width="98" height="798" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="95.6" height="795.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="2303" class="name">Bereich_dunkel_100x800</text>
+<text x="582.5" y="2324" class="mass">100 × 800 px</text>
+</g>
+<g id="Bereich_dunkel_1200x100">
+<rect x="779" y="2085" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="2086" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="822.5" y="2182.33" width="280" height="23.33" viewBox="0 0 1200 100" overflow="hidden">
+<rect x="1" y="1" width="1198" height="98" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="1195.6" height="95.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="2303" class="name">Bereich_dunkel_1200x100</text>
+<text x="962.5" y="2324" class="mass">1200 × 100 px</text>
+</g>
+<g id="Bereich_dunkel_1200x1000">
+<rect x="1159" y="2085" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="2086" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1243.5" y="2111.5" width="198" height="165" viewBox="0 0 1200 1000" overflow="hidden">
+<rect x="1" y="1" width="1198" height="998" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="1195.6" height="995.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="2303" class="name">Bereich_dunkel_1200x1000</text>
+<text x="1342.5" y="2324" class="mass">1200 × 1000 px</text>
+</g>
+<g id="Bereich_dunkel_1200x1200">
+<rect x="19" y="2373" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="2374" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="120" y="2399.5" width="165" height="165" viewBox="0 0 1200 1200" overflow="hidden">
+<rect x="1" y="1" width="1198" height="1198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="1195.6" height="1195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="2591" class="name">Bereich_dunkel_1200x1200</text>
+<text x="202.5" y="2612" class="mass">1200 × 1200 px</text>
+</g>
+<g id="Bereich_dunkel_1200x150">
+<rect x="399" y="2373" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="2374" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="2464.5" width="280" height="35" viewBox="0 0 1200 150" overflow="hidden">
+<rect x="1" y="1" width="1198" height="148" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="1195.6" height="145.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="2591" class="name">Bereich_dunkel_1200x150</text>
+<text x="582.5" y="2612" class="mass">1200 × 150 px</text>
+</g>
+<g id="Bereich_dunkel_1200x200">
+<rect x="779" y="2373" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="2374" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="822.5" y="2458.67" width="280" height="46.67" viewBox="0 0 1200 200" overflow="hidden">
+<rect x="1" y="1" width="1198" height="198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="1195.6" height="195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="2591" class="name">Bereich_dunkel_1200x200</text>
+<text x="962.5" y="2612" class="mass">1200 × 200 px</text>
+</g>
+<g id="Bereich_dunkel_1200x250">
+<rect x="1159" y="2373" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="2374" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="2452.83" width="280" height="58.33" viewBox="0 0 1200 250" overflow="hidden">
+<rect x="1" y="1" width="1198" height="248" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="1195.6" height="245.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="2591" class="name">Bereich_dunkel_1200x250</text>
+<text x="1342.5" y="2612" class="mass">1200 × 250 px</text>
+</g>
+<g id="Bereich_dunkel_1200x300">
+<rect x="19" y="2661" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="2662" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="62.5" y="2735" width="280" height="70" viewBox="0 0 1200 300" overflow="hidden">
+<rect x="1" y="1" width="1198" height="298" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="1195.6" height="295.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="2879" class="name">Bereich_dunkel_1200x300</text>
+<text x="202.5" y="2900" class="mass">1200 × 300 px</text>
+</g>
+<g id="Bereich_dunkel_1200x350">
+<rect x="399" y="2661" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="2662" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="2729.17" width="280" height="81.67" viewBox="0 0 1200 350" overflow="hidden">
+<rect x="1" y="1" width="1198" height="348" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="1195.6" height="345.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="2879" class="name">Bereich_dunkel_1200x350</text>
+<text x="582.5" y="2900" class="mass">1200 × 350 px</text>
+</g>
+<g id="Bereich_dunkel_1200x400">
+<rect x="779" y="2661" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="2662" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="822.5" y="2723.33" width="280" height="93.33" viewBox="0 0 1200 400" overflow="hidden">
+<rect x="1" y="1" width="1198" height="398" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="1195.6" height="395.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="2879" class="name">Bereich_dunkel_1200x400</text>
+<text x="962.5" y="2900" class="mass">1200 × 400 px</text>
+</g>
+<g id="Bereich_dunkel_1200x450">
+<rect x="1159" y="2661" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="2662" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="2717.5" width="280" height="105" viewBox="0 0 1200 450" overflow="hidden">
+<rect x="1" y="1" width="1198" height="448" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="1195.6" height="445.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="2879" class="name">Bereich_dunkel_1200x450</text>
+<text x="1342.5" y="2900" class="mass">1200 × 450 px</text>
+</g>
+<g id="Bereich_dunkel_1200x500">
+<rect x="19" y="2949" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="2950" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="62.5" y="2999.67" width="280" height="116.67" viewBox="0 0 1200 500" overflow="hidden">
+<rect x="1" y="1" width="1198" height="498" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="1195.6" height="495.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="3167" class="name">Bereich_dunkel_1200x500</text>
+<text x="202.5" y="3188" class="mass">1200 × 500 px</text>
+</g>
+<g id="Bereich_dunkel_1200x550">
+<rect x="399" y="2949" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="2950" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="2993.83" width="280" height="128.33" viewBox="0 0 1200 550" overflow="hidden">
+<rect x="1" y="1" width="1198" height="548" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="1195.6" height="545.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="3167" class="name">Bereich_dunkel_1200x550</text>
+<text x="582.5" y="3188" class="mass">1200 × 550 px</text>
+</g>
+<g id="Bereich_dunkel_1200x600">
+<rect x="779" y="2949" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="2950" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="822.5" y="2988" width="280" height="140" viewBox="0 0 1200 600" overflow="hidden">
+<rect x="1" y="1" width="1198" height="598" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="1195.6" height="595.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="3167" class="name">Bereich_dunkel_1200x600</text>
+<text x="962.5" y="3188" class="mass">1200 × 600 px</text>
+</g>
+<g id="Bereich_dunkel_1200x700">
+<rect x="1159" y="2949" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="2950" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="2976.33" width="280" height="163.33" viewBox="0 0 1200 700" overflow="hidden">
+<rect x="1" y="1" width="1198" height="698" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="1195.6" height="695.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="3167" class="name">Bereich_dunkel_1200x700</text>
+<text x="1342.5" y="3188" class="mass">1200 × 700 px</text>
+</g>
+<g id="Bereich_dunkel_1200x800">
+<rect x="19" y="3237" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="3238" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="78.75" y="3263.5" width="247.5" height="165" viewBox="0 0 1200 800" overflow="hidden">
+<rect x="1" y="1" width="1198" height="798" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="1195.6" height="795.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="3455" class="name">Bereich_dunkel_1200x800</text>
+<text x="202.5" y="3476" class="mass">1200 × 800 px</text>
+</g>
+<g id="Bereich_dunkel_150x100">
+<rect x="399" y="3237" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="3238" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="458.75" y="3263.5" width="247.5" height="165" viewBox="0 0 150 100" overflow="hidden">
+<rect x="1" y="1" width="148" height="98" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="145.6" height="95.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="3455" class="name">Bereich_dunkel_150x100</text>
+<text x="582.5" y="3476" class="mass">150 × 100 px</text>
+</g>
+<g id="Bereich_dunkel_150x1000">
+<rect x="779" y="3237" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="3238" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="950.12" y="3263.5" width="24.75" height="165" viewBox="0 0 150 1000" overflow="hidden">
+<rect x="1" y="1" width="148" height="998" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="145.6" height="995.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="3455" class="name">Bereich_dunkel_150x1000</text>
+<text x="962.5" y="3476" class="mass">150 × 1000 px</text>
+</g>
+<g id="Bereich_dunkel_150x1200">
+<rect x="1159" y="3237" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="3238" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1332.19" y="3263.5" width="20.62" height="165" viewBox="0 0 150 1200" overflow="hidden">
+<rect x="1" y="1" width="148" height="1198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="145.6" height="1195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="3455" class="name">Bereich_dunkel_150x1200</text>
+<text x="1342.5" y="3476" class="mass">150 × 1200 px</text>
+</g>
+<g id="Bereich_dunkel_150x150">
+<rect x="19" y="3525" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="3526" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="120" y="3551.5" width="165" height="165" viewBox="0 0 150 150" overflow="hidden">
+<rect x="1" y="1" width="148" height="148" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="145.6" height="145.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="3743" class="name">Bereich_dunkel_150x150</text>
+<text x="202.5" y="3764" class="mass">150 × 150 px</text>
+</g>
+<g id="Bereich_dunkel_150x200">
+<rect x="399" y="3525" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="3526" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="520.62" y="3551.5" width="123.75" height="165" viewBox="0 0 150 200" overflow="hidden">
+<rect x="1" y="1" width="148" height="198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="145.6" height="195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="3743" class="name">Bereich_dunkel_150x200</text>
+<text x="582.5" y="3764" class="mass">150 × 200 px</text>
+</g>
+<g id="Bereich_dunkel_150x250">
+<rect x="779" y="3525" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="3526" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="913" y="3551.5" width="99" height="165" viewBox="0 0 150 250" overflow="hidden">
+<rect x="1" y="1" width="148" height="248" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="145.6" height="245.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="3743" class="name">Bereich_dunkel_150x250</text>
+<text x="962.5" y="3764" class="mass">150 × 250 px</text>
+</g>
+<g id="Bereich_dunkel_150x300">
+<rect x="1159" y="3525" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="3526" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1301.25" y="3551.5" width="82.5" height="165" viewBox="0 0 150 300" overflow="hidden">
+<rect x="1" y="1" width="148" height="298" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="145.6" height="295.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="3743" class="name">Bereich_dunkel_150x300</text>
+<text x="1342.5" y="3764" class="mass">150 × 300 px</text>
+</g>
+<g id="Bereich_dunkel_150x350">
+<rect x="19" y="3813" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="3814" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="167.14" y="3839.5" width="70.71" height="165" viewBox="0 0 150 350" overflow="hidden">
+<rect x="1" y="1" width="148" height="348" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="145.6" height="345.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="4031" class="name">Bereich_dunkel_150x350</text>
+<text x="202.5" y="4052" class="mass">150 × 350 px</text>
+</g>
+<g id="Bereich_dunkel_150x400">
+<rect x="399" y="3813" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="3814" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="551.56" y="3839.5" width="61.88" height="165" viewBox="0 0 150 400" overflow="hidden">
+<rect x="1" y="1" width="148" height="398" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="145.6" height="395.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="4031" class="name">Bereich_dunkel_150x400</text>
+<text x="582.5" y="4052" class="mass">150 × 400 px</text>
+</g>
+<g id="Bereich_dunkel_150x450">
+<rect x="779" y="3813" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="3814" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="935" y="3839.5" width="55" height="165" viewBox="0 0 150 450" overflow="hidden">
+<rect x="1" y="1" width="148" height="448" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="145.6" height="445.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="4031" class="name">Bereich_dunkel_150x450</text>
+<text x="962.5" y="4052" class="mass">150 × 450 px</text>
+</g>
+<g id="Bereich_dunkel_150x500">
+<rect x="1159" y="3813" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="3814" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1317.75" y="3839.5" width="49.5" height="165" viewBox="0 0 150 500" overflow="hidden">
+<rect x="1" y="1" width="148" height="498" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="145.6" height="495.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="4031" class="name">Bereich_dunkel_150x500</text>
+<text x="1342.5" y="4052" class="mass">150 × 500 px</text>
+</g>
+<g id="Bereich_dunkel_150x550">
+<rect x="19" y="4101" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="4102" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="180" y="4127.5" width="45" height="165" viewBox="0 0 150 550" overflow="hidden">
+<rect x="1" y="1" width="148" height="548" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="145.6" height="545.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="4319" class="name">Bereich_dunkel_150x550</text>
+<text x="202.5" y="4340" class="mass">150 × 550 px</text>
+</g>
+<g id="Bereich_dunkel_150x600">
+<rect x="399" y="4101" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="4102" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="561.88" y="4127.5" width="41.25" height="165" viewBox="0 0 150 600" overflow="hidden">
+<rect x="1" y="1" width="148" height="598" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="145.6" height="595.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="4319" class="name">Bereich_dunkel_150x600</text>
+<text x="582.5" y="4340" class="mass">150 × 600 px</text>
+</g>
+<g id="Bereich_dunkel_150x700">
+<rect x="779" y="4101" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="4102" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="944.82" y="4127.5" width="35.36" height="165" viewBox="0 0 150 700" overflow="hidden">
+<rect x="1" y="1" width="148" height="698" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="145.6" height="695.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="4319" class="name">Bereich_dunkel_150x700</text>
+<text x="962.5" y="4340" class="mass">150 × 700 px</text>
+</g>
+<g id="Bereich_dunkel_150x800">
+<rect x="1159" y="4101" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="4102" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1327.03" y="4127.5" width="30.94" height="165" viewBox="0 0 150 800" overflow="hidden">
+<rect x="1" y="1" width="148" height="798" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="145.6" height="795.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="4319" class="name">Bereich_dunkel_150x800</text>
+<text x="1342.5" y="4340" class="mass">150 × 800 px</text>
+</g>
+<g id="Bereich_dunkel_200x100">
+<rect x="19" y="4389" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="4390" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="62.5" y="4428" width="280" height="140" viewBox="0 0 200 100" overflow="hidden">
+<rect x="1" y="1" width="198" height="98" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="195.6" height="95.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="4607" class="name">Bereich_dunkel_200x100</text>
+<text x="202.5" y="4628" class="mass">200 × 100 px</text>
+</g>
+<g id="Bereich_dunkel_200x1000">
+<rect x="399" y="4389" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="4390" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="566" y="4415.5" width="33" height="165" viewBox="0 0 200 1000" overflow="hidden">
+<rect x="1" y="1" width="198" height="998" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="195.6" height="995.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="4607" class="name">Bereich_dunkel_200x1000</text>
+<text x="582.5" y="4628" class="mass">200 × 1000 px</text>
+</g>
+<g id="Bereich_dunkel_200x1200">
+<rect x="779" y="4389" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="4390" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="948.75" y="4415.5" width="27.5" height="165" viewBox="0 0 200 1200" overflow="hidden">
+<rect x="1" y="1" width="198" height="1198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="195.6" height="1195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="4607" class="name">Bereich_dunkel_200x1200</text>
+<text x="962.5" y="4628" class="mass">200 × 1200 px</text>
+</g>
+<g id="Bereich_dunkel_200x150">
+<rect x="1159" y="4389" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="4390" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1232.5" y="4415.5" width="220" height="165" viewBox="0 0 200 150" overflow="hidden">
+<rect x="1" y="1" width="198" height="148" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="195.6" height="145.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="4607" class="name">Bereich_dunkel_200x150</text>
+<text x="1342.5" y="4628" class="mass">200 × 150 px</text>
+</g>
+<g id="Bereich_dunkel_200x200">
+<rect x="19" y="4677" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="4678" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="120" y="4703.5" width="165" height="165" viewBox="0 0 200 200" overflow="hidden">
+<rect x="1" y="1" width="198" height="198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="195.6" height="195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="4895" class="name">Bereich_dunkel_200x200</text>
+<text x="202.5" y="4916" class="mass">200 × 200 px</text>
+</g>
+<g id="Bereich_dunkel_200x250">
+<rect x="399" y="4677" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="4678" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="516.5" y="4703.5" width="132" height="165" viewBox="0 0 200 250" overflow="hidden">
+<rect x="1" y="1" width="198" height="248" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="195.6" height="245.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="4895" class="name">Bereich_dunkel_200x250</text>
+<text x="582.5" y="4916" class="mass">200 × 250 px</text>
+</g>
+<g id="Bereich_dunkel_200x300">
+<rect x="779" y="4677" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="4678" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="907.5" y="4703.5" width="110" height="165" viewBox="0 0 200 300" overflow="hidden">
+<rect x="1" y="1" width="198" height="298" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="195.6" height="295.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="4895" class="name">Bereich_dunkel_200x300</text>
+<text x="962.5" y="4916" class="mass">200 × 300 px</text>
+</g>
+<g id="Bereich_dunkel_200x350">
+<rect x="1159" y="4677" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="4678" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1295.36" y="4703.5" width="94.29" height="165" viewBox="0 0 200 350" overflow="hidden">
+<rect x="1" y="1" width="198" height="348" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="195.6" height="345.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="4895" class="name">Bereich_dunkel_200x350</text>
+<text x="1342.5" y="4916" class="mass">200 × 350 px</text>
+</g>
+<g id="Bereich_dunkel_200x400">
+<rect x="19" y="4965" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="4966" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="161.25" y="4991.5" width="82.5" height="165" viewBox="0 0 200 400" overflow="hidden">
+<rect x="1" y="1" width="198" height="398" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="195.6" height="395.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="5183" class="name">Bereich_dunkel_200x400</text>
+<text x="202.5" y="5204" class="mass">200 × 400 px</text>
+</g>
+<g id="Bereich_dunkel_200x450">
+<rect x="399" y="4965" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="4966" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="545.83" y="4991.5" width="73.33" height="165" viewBox="0 0 200 450" overflow="hidden">
+<rect x="1" y="1" width="198" height="448" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="195.6" height="445.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="5183" class="name">Bereich_dunkel_200x450</text>
+<text x="582.5" y="5204" class="mass">200 × 450 px</text>
+</g>
+<g id="Bereich_dunkel_200x500">
+<rect x="779" y="4965" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="4966" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="929.5" y="4991.5" width="66" height="165" viewBox="0 0 200 500" overflow="hidden">
+<rect x="1" y="1" width="198" height="498" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="195.6" height="495.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="5183" class="name">Bereich_dunkel_200x500</text>
+<text x="962.5" y="5204" class="mass">200 × 500 px</text>
+</g>
+<g id="Bereich_dunkel_200x550">
+<rect x="1159" y="4965" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="4966" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1312.5" y="4991.5" width="60" height="165" viewBox="0 0 200 550" overflow="hidden">
+<rect x="1" y="1" width="198" height="548" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="195.6" height="545.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="5183" class="name">Bereich_dunkel_200x550</text>
+<text x="1342.5" y="5204" class="mass">200 × 550 px</text>
+</g>
+<g id="Bereich_dunkel_200x600">
+<rect x="19" y="5253" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="5254" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="175" y="5279.5" width="55" height="165" viewBox="0 0 200 600" overflow="hidden">
+<rect x="1" y="1" width="198" height="598" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="195.6" height="595.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="5471" class="name">Bereich_dunkel_200x600</text>
+<text x="202.5" y="5492" class="mass">200 × 600 px</text>
+</g>
+<g id="Bereich_dunkel_200x700">
+<rect x="399" y="5253" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="5254" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="558.93" y="5279.5" width="47.14" height="165" viewBox="0 0 200 700" overflow="hidden">
+<rect x="1" y="1" width="198" height="698" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="195.6" height="695.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="5471" class="name">Bereich_dunkel_200x700</text>
+<text x="582.5" y="5492" class="mass">200 × 700 px</text>
+</g>
+<g id="Bereich_dunkel_200x800">
+<rect x="779" y="5253" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="5254" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="941.88" y="5279.5" width="41.25" height="165" viewBox="0 0 200 800" overflow="hidden">
+<rect x="1" y="1" width="198" height="798" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="195.6" height="795.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="5471" class="name">Bereich_dunkel_200x800</text>
+<text x="962.5" y="5492" class="mass">200 × 800 px</text>
+</g>
+<g id="Bereich_dunkel_250x100">
+<rect x="1159" y="5253" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="5254" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="5306" width="280" height="112" viewBox="0 0 250 100" overflow="hidden">
+<rect x="1" y="1" width="248" height="98" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="245.6" height="95.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="5471" class="name">Bereich_dunkel_250x100</text>
+<text x="1342.5" y="5492" class="mass">250 × 100 px</text>
+</g>
+<g id="Bereich_dunkel_250x1000">
+<rect x="19" y="5541" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="5542" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="181.88" y="5567.5" width="41.25" height="165" viewBox="0 0 250 1000" overflow="hidden">
+<rect x="1" y="1" width="248" height="998" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="245.6" height="995.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="5759" class="name">Bereich_dunkel_250x1000</text>
+<text x="202.5" y="5780" class="mass">250 × 1000 px</text>
+</g>
+<g id="Bereich_dunkel_250x1200">
+<rect x="399" y="5541" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="5542" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="565.31" y="5567.5" width="34.38" height="165" viewBox="0 0 250 1200" overflow="hidden">
+<rect x="1" y="1" width="248" height="1198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="245.6" height="1195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="5759" class="name">Bereich_dunkel_250x1200</text>
+<text x="582.5" y="5780" class="mass">250 × 1200 px</text>
+</g>
+<g id="Bereich_dunkel_250x150">
+<rect x="779" y="5541" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="5542" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="825" y="5567.5" width="275" height="165" viewBox="0 0 250 150" overflow="hidden">
+<rect x="1" y="1" width="248" height="148" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="245.6" height="145.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="5759" class="name">Bereich_dunkel_250x150</text>
+<text x="962.5" y="5780" class="mass">250 × 150 px</text>
+</g>
+<g id="Bereich_dunkel_250x200">
+<rect x="1159" y="5541" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="5542" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1239.38" y="5567.5" width="206.25" height="165" viewBox="0 0 250 200" overflow="hidden">
+<rect x="1" y="1" width="248" height="198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="245.6" height="195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="5759" class="name">Bereich_dunkel_250x200</text>
+<text x="1342.5" y="5780" class="mass">250 × 200 px</text>
+</g>
+<g id="Bereich_dunkel_250x250">
+<rect x="19" y="5829" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="5830" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="120" y="5855.5" width="165" height="165" viewBox="0 0 250 250" overflow="hidden">
+<rect x="1" y="1" width="248" height="248" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="245.6" height="245.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="6047" class="name">Bereich_dunkel_250x250</text>
+<text x="202.5" y="6068" class="mass">250 × 250 px</text>
+</g>
+<g id="Bereich_dunkel_250x300">
+<rect x="399" y="5829" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="5830" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="513.75" y="5855.5" width="137.5" height="165" viewBox="0 0 250 300" overflow="hidden">
+<rect x="1" y="1" width="248" height="298" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="245.6" height="295.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="6047" class="name">Bereich_dunkel_250x300</text>
+<text x="582.5" y="6068" class="mass">250 × 300 px</text>
+</g>
+<g id="Bereich_dunkel_250x350">
+<rect x="779" y="5829" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="5830" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="903.57" y="5855.5" width="117.86" height="165" viewBox="0 0 250 350" overflow="hidden">
+<rect x="1" y="1" width="248" height="348" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="245.6" height="345.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="6047" class="name">Bereich_dunkel_250x350</text>
+<text x="962.5" y="6068" class="mass">250 × 350 px</text>
+</g>
+<g id="Bereich_dunkel_250x400">
+<rect x="1159" y="5829" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="5830" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1290.94" y="5855.5" width="103.12" height="165" viewBox="0 0 250 400" overflow="hidden">
+<rect x="1" y="1" width="248" height="398" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="245.6" height="395.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="6047" class="name">Bereich_dunkel_250x400</text>
+<text x="1342.5" y="6068" class="mass">250 × 400 px</text>
+</g>
+<g id="Bereich_dunkel_250x450">
+<rect x="19" y="6117" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="6118" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="156.67" y="6143.5" width="91.67" height="165" viewBox="0 0 250 450" overflow="hidden">
+<rect x="1" y="1" width="248" height="448" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="245.6" height="445.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="6335" class="name">Bereich_dunkel_250x450</text>
+<text x="202.5" y="6356" class="mass">250 × 450 px</text>
+</g>
+<g id="Bereich_dunkel_250x500">
+<rect x="399" y="6117" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="6118" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="541.25" y="6143.5" width="82.5" height="165" viewBox="0 0 250 500" overflow="hidden">
+<rect x="1" y="1" width="248" height="498" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="245.6" height="495.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="6335" class="name">Bereich_dunkel_250x500</text>
+<text x="582.5" y="6356" class="mass">250 × 500 px</text>
+</g>
+<g id="Bereich_dunkel_250x550">
+<rect x="779" y="6117" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="6118" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="925" y="6143.5" width="75" height="165" viewBox="0 0 250 550" overflow="hidden">
+<rect x="1" y="1" width="248" height="548" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="245.6" height="545.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="6335" class="name">Bereich_dunkel_250x550</text>
+<text x="962.5" y="6356" class="mass">250 × 550 px</text>
+</g>
+<g id="Bereich_dunkel_250x600">
+<rect x="1159" y="6117" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="6118" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1308.12" y="6143.5" width="68.75" height="165" viewBox="0 0 250 600" overflow="hidden">
+<rect x="1" y="1" width="248" height="598" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="245.6" height="595.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="6335" class="name">Bereich_dunkel_250x600</text>
+<text x="1342.5" y="6356" class="mass">250 × 600 px</text>
+</g>
+<g id="Bereich_dunkel_250x700">
+<rect x="19" y="6405" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="6406" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="173.04" y="6431.5" width="58.93" height="165" viewBox="0 0 250 700" overflow="hidden">
+<rect x="1" y="1" width="248" height="698" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="245.6" height="695.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="6623" class="name">Bereich_dunkel_250x700</text>
+<text x="202.5" y="6644" class="mass">250 × 700 px</text>
+</g>
+<g id="Bereich_dunkel_250x800">
+<rect x="399" y="6405" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="6406" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="556.72" y="6431.5" width="51.56" height="165" viewBox="0 0 250 800" overflow="hidden">
+<rect x="1" y="1" width="248" height="798" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="245.6" height="795.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="6623" class="name">Bereich_dunkel_250x800</text>
+<text x="582.5" y="6644" class="mass">250 × 800 px</text>
+</g>
+<g id="Bereich_dunkel_300x100">
+<rect x="779" y="6405" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="6406" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="822.5" y="6467.33" width="280" height="93.33" viewBox="0 0 300 100" overflow="hidden">
+<rect x="1" y="1" width="298" height="98" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="295.6" height="95.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="6623" class="name">Bereich_dunkel_300x100</text>
+<text x="962.5" y="6644" class="mass">300 × 100 px</text>
+</g>
+<g id="Bereich_dunkel_300x1000">
+<rect x="1159" y="6405" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="6406" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1317.75" y="6431.5" width="49.5" height="165" viewBox="0 0 300 1000" overflow="hidden">
+<rect x="1" y="1" width="298" height="998" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="295.6" height="995.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="6623" class="name">Bereich_dunkel_300x1000</text>
+<text x="1342.5" y="6644" class="mass">300 × 1000 px</text>
+</g>
+<g id="Bereich_dunkel_300x1200">
+<rect x="19" y="6693" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="6694" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="181.88" y="6719.5" width="41.25" height="165" viewBox="0 0 300 1200" overflow="hidden">
+<rect x="1" y="1" width="298" height="1198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="295.6" height="1195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="6911" class="name">Bereich_dunkel_300x1200</text>
+<text x="202.5" y="6932" class="mass">300 × 1200 px</text>
+</g>
+<g id="Bereich_dunkel_300x150">
+<rect x="399" y="6693" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="6694" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="6732" width="280" height="140" viewBox="0 0 300 150" overflow="hidden">
+<rect x="1" y="1" width="298" height="148" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="295.6" height="145.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="6911" class="name">Bereich_dunkel_300x150</text>
+<text x="582.5" y="6932" class="mass">300 × 150 px</text>
+</g>
+<g id="Bereich_dunkel_300x200">
+<rect x="779" y="6693" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="6694" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="838.75" y="6719.5" width="247.5" height="165" viewBox="0 0 300 200" overflow="hidden">
+<rect x="1" y="1" width="298" height="198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="295.6" height="195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="6911" class="name">Bereich_dunkel_300x200</text>
+<text x="962.5" y="6932" class="mass">300 × 200 px</text>
+</g>
+<g id="Bereich_dunkel_300x250">
+<rect x="1159" y="6693" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="6694" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1243.5" y="6719.5" width="198" height="165" viewBox="0 0 300 250" overflow="hidden">
+<rect x="1" y="1" width="298" height="248" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="295.6" height="245.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="6911" class="name">Bereich_dunkel_300x250</text>
+<text x="1342.5" y="6932" class="mass">300 × 250 px</text>
+</g>
+<g id="Bereich_dunkel_300x300">
+<rect x="19" y="6981" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="6982" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="120" y="7007.5" width="165" height="165" viewBox="0 0 300 300" overflow="hidden">
+<rect x="1" y="1" width="298" height="298" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="295.6" height="295.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="7199" class="name">Bereich_dunkel_300x300</text>
+<text x="202.5" y="7220" class="mass">300 × 300 px</text>
+</g>
+<g id="Bereich_dunkel_300x350">
+<rect x="399" y="6981" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="6982" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="511.79" y="7007.5" width="141.43" height="165" viewBox="0 0 300 350" overflow="hidden">
+<rect x="1" y="1" width="298" height="348" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="295.6" height="345.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="7199" class="name">Bereich_dunkel_300x350</text>
+<text x="582.5" y="7220" class="mass">300 × 350 px</text>
+</g>
+<g id="Bereich_dunkel_300x400">
+<rect x="779" y="6981" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="6982" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="900.62" y="7007.5" width="123.75" height="165" viewBox="0 0 300 400" overflow="hidden">
+<rect x="1" y="1" width="298" height="398" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="295.6" height="395.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="7199" class="name">Bereich_dunkel_300x400</text>
+<text x="962.5" y="7220" class="mass">300 × 400 px</text>
+</g>
+<g id="Bereich_dunkel_300x450">
+<rect x="1159" y="6981" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="6982" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1287.5" y="7007.5" width="110" height="165" viewBox="0 0 300 450" overflow="hidden">
+<rect x="1" y="1" width="298" height="448" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="295.6" height="445.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="7199" class="name">Bereich_dunkel_300x450</text>
+<text x="1342.5" y="7220" class="mass">300 × 450 px</text>
+</g>
+<g id="Bereich_dunkel_300x500">
+<rect x="19" y="7269" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="7270" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="153" y="7295.5" width="99" height="165" viewBox="0 0 300 500" overflow="hidden">
+<rect x="1" y="1" width="298" height="498" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="295.6" height="495.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="7487" class="name">Bereich_dunkel_300x500</text>
+<text x="202.5" y="7508" class="mass">300 × 500 px</text>
+</g>
+<g id="Bereich_dunkel_300x550">
+<rect x="399" y="7269" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="7270" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="537.5" y="7295.5" width="90" height="165" viewBox="0 0 300 550" overflow="hidden">
+<rect x="1" y="1" width="298" height="548" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="295.6" height="545.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="7487" class="name">Bereich_dunkel_300x550</text>
+<text x="582.5" y="7508" class="mass">300 × 550 px</text>
+</g>
+<g id="Bereich_dunkel_300x600">
+<rect x="779" y="7269" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="7270" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="921.25" y="7295.5" width="82.5" height="165" viewBox="0 0 300 600" overflow="hidden">
+<rect x="1" y="1" width="298" height="598" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="295.6" height="595.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="7487" class="name">Bereich_dunkel_300x600</text>
+<text x="962.5" y="7508" class="mass">300 × 600 px</text>
+</g>
+<g id="Bereich_dunkel_300x700">
+<rect x="1159" y="7269" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="7270" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1307.14" y="7295.5" width="70.71" height="165" viewBox="0 0 300 700" overflow="hidden">
+<rect x="1" y="1" width="298" height="698" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="295.6" height="695.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="7487" class="name">Bereich_dunkel_300x700</text>
+<text x="1342.5" y="7508" class="mass">300 × 700 px</text>
+</g>
+<g id="Bereich_dunkel_300x800">
+<rect x="19" y="7557" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="7558" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="171.56" y="7583.5" width="61.88" height="165" viewBox="0 0 300 800" overflow="hidden">
+<rect x="1" y="1" width="298" height="798" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="295.6" height="795.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="7775" class="name">Bereich_dunkel_300x800</text>
+<text x="202.5" y="7796" class="mass">300 × 800 px</text>
+</g>
+<g id="Bereich_dunkel_350x100">
+<rect x="399" y="7557" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="7558" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="7626" width="280" height="80" viewBox="0 0 350 100" overflow="hidden">
+<rect x="1" y="1" width="348" height="98" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="345.6" height="95.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="7775" class="name">Bereich_dunkel_350x100</text>
+<text x="582.5" y="7796" class="mass">350 × 100 px</text>
+</g>
+<g id="Bereich_dunkel_350x1000">
+<rect x="779" y="7557" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="7558" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="933.62" y="7583.5" width="57.75" height="165" viewBox="0 0 350 1000" overflow="hidden">
+<rect x="1" y="1" width="348" height="998" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="345.6" height="995.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="7775" class="name">Bereich_dunkel_350x1000</text>
+<text x="962.5" y="7796" class="mass">350 × 1000 px</text>
+</g>
+<g id="Bereich_dunkel_350x1200">
+<rect x="1159" y="7557" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="7558" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1318.44" y="7583.5" width="48.13" height="165" viewBox="0 0 350 1200" overflow="hidden">
+<rect x="1" y="1" width="348" height="1198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="345.6" height="1195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="7775" class="name">Bereich_dunkel_350x1200</text>
+<text x="1342.5" y="7796" class="mass">350 × 1200 px</text>
+</g>
+<g id="Bereich_dunkel_350x150">
+<rect x="19" y="7845" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="7846" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="62.5" y="7894" width="280" height="120" viewBox="0 0 350 150" overflow="hidden">
+<rect x="1" y="1" width="348" height="148" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="345.6" height="145.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="8063" class="name">Bereich_dunkel_350x150</text>
+<text x="202.5" y="8084" class="mass">350 × 150 px</text>
+</g>
+<g id="Bereich_dunkel_350x200">
+<rect x="399" y="7845" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="7846" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="7874" width="280" height="160" viewBox="0 0 350 200" overflow="hidden">
+<rect x="1" y="1" width="348" height="198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="345.6" height="195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="8063" class="name">Bereich_dunkel_350x200</text>
+<text x="582.5" y="8084" class="mass">350 × 200 px</text>
+</g>
+<g id="Bereich_dunkel_350x250">
+<rect x="779" y="7845" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="7846" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="847" y="7871.5" width="231" height="165" viewBox="0 0 350 250" overflow="hidden">
+<rect x="1" y="1" width="348" height="248" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="345.6" height="245.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="8063" class="name">Bereich_dunkel_350x250</text>
+<text x="962.5" y="8084" class="mass">350 × 250 px</text>
+</g>
+<g id="Bereich_dunkel_350x300">
+<rect x="1159" y="7845" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="7846" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1246.25" y="7871.5" width="192.5" height="165" viewBox="0 0 350 300" overflow="hidden">
+<rect x="1" y="1" width="348" height="298" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="345.6" height="295.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="8063" class="name">Bereich_dunkel_350x300</text>
+<text x="1342.5" y="8084" class="mass">350 × 300 px</text>
+</g>
+<g id="Bereich_dunkel_350x350">
+<rect x="19" y="8133" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="8134" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="120" y="8159.5" width="165" height="165" viewBox="0 0 350 350" overflow="hidden">
+<rect x="1" y="1" width="348" height="348" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="345.6" height="345.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="8351" class="name">Bereich_dunkel_350x350</text>
+<text x="202.5" y="8372" class="mass">350 × 350 px</text>
+</g>
+<g id="Bereich_dunkel_350x400">
+<rect x="399" y="8133" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="8134" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="510.31" y="8159.5" width="144.38" height="165" viewBox="0 0 350 400" overflow="hidden">
+<rect x="1" y="1" width="348" height="398" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="345.6" height="395.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="8351" class="name">Bereich_dunkel_350x400</text>
+<text x="582.5" y="8372" class="mass">350 × 400 px</text>
+</g>
+<g id="Bereich_dunkel_350x450">
+<rect x="779" y="8133" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="8134" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="898.33" y="8159.5" width="128.33" height="165" viewBox="0 0 350 450" overflow="hidden">
+<rect x="1" y="1" width="348" height="448" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="345.6" height="445.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="8351" class="name">Bereich_dunkel_350x450</text>
+<text x="962.5" y="8372" class="mass">350 × 450 px</text>
+</g>
+<g id="Bereich_dunkel_350x500">
+<rect x="1159" y="8133" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="8134" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1284.75" y="8159.5" width="115.5" height="165" viewBox="0 0 350 500" overflow="hidden">
+<rect x="1" y="1" width="348" height="498" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="345.6" height="495.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="8351" class="name">Bereich_dunkel_350x500</text>
+<text x="1342.5" y="8372" class="mass">350 × 500 px</text>
+</g>
+<g id="Bereich_dunkel_350x550">
+<rect x="19" y="8421" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="8422" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="150" y="8447.5" width="105" height="165" viewBox="0 0 350 550" overflow="hidden">
+<rect x="1" y="1" width="348" height="548" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="345.6" height="545.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="8639" class="name">Bereich_dunkel_350x550</text>
+<text x="202.5" y="8660" class="mass">350 × 550 px</text>
+</g>
+<g id="Bereich_dunkel_350x600">
+<rect x="399" y="8421" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="8422" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="534.38" y="8447.5" width="96.25" height="165" viewBox="0 0 350 600" overflow="hidden">
+<rect x="1" y="1" width="348" height="598" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="345.6" height="595.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="8639" class="name">Bereich_dunkel_350x600</text>
+<text x="582.5" y="8660" class="mass">350 × 600 px</text>
+</g>
+<g id="Bereich_dunkel_350x700">
+<rect x="779" y="8421" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="8422" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="921.25" y="8447.5" width="82.5" height="165" viewBox="0 0 350 700" overflow="hidden">
+<rect x="1" y="1" width="348" height="698" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="345.6" height="695.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="8639" class="name">Bereich_dunkel_350x700</text>
+<text x="962.5" y="8660" class="mass">350 × 700 px</text>
+</g>
+<g id="Bereich_dunkel_350x800">
+<rect x="1159" y="8421" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="8422" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1306.41" y="8447.5" width="72.19" height="165" viewBox="0 0 350 800" overflow="hidden">
+<rect x="1" y="1" width="348" height="798" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="345.6" height="795.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="8639" class="name">Bereich_dunkel_350x800</text>
+<text x="1342.5" y="8660" class="mass">350 × 800 px</text>
+</g>
+<g id="Bereich_dunkel_400x100">
+<rect x="19" y="8709" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="8710" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="62.5" y="8783" width="280" height="70" viewBox="0 0 400 100" overflow="hidden">
+<rect x="1" y="1" width="398" height="98" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="395.6" height="95.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="8927" class="name">Bereich_dunkel_400x100</text>
+<text x="202.5" y="8948" class="mass">400 × 100 px</text>
+</g>
+<g id="Bereich_dunkel_400x1000">
+<rect x="399" y="8709" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="8710" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="549.5" y="8735.5" width="66" height="165" viewBox="0 0 400 1000" overflow="hidden">
+<rect x="1" y="1" width="398" height="998" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="395.6" height="995.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="8927" class="name">Bereich_dunkel_400x1000</text>
+<text x="582.5" y="8948" class="mass">400 × 1000 px</text>
+</g>
+<g id="Bereich_dunkel_400x1200">
+<rect x="779" y="8709" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="8710" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="935" y="8735.5" width="55" height="165" viewBox="0 0 400 1200" overflow="hidden">
+<rect x="1" y="1" width="398" height="1198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="395.6" height="1195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="8927" class="name">Bereich_dunkel_400x1200</text>
+<text x="962.5" y="8948" class="mass">400 × 1200 px</text>
+</g>
+<g id="Bereich_dunkel_400x150">
+<rect x="1159" y="8709" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="8710" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="8765.5" width="280" height="105" viewBox="0 0 400 150" overflow="hidden">
+<rect x="1" y="1" width="398" height="148" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="395.6" height="145.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="8927" class="name">Bereich_dunkel_400x150</text>
+<text x="1342.5" y="8948" class="mass">400 × 150 px</text>
+</g>
+<g id="Bereich_dunkel_400x200">
+<rect x="19" y="8997" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="8998" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="62.5" y="9036" width="280" height="140" viewBox="0 0 400 200" overflow="hidden">
+<rect x="1" y="1" width="398" height="198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="395.6" height="195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="9215" class="name">Bereich_dunkel_400x200</text>
+<text x="202.5" y="9236" class="mass">400 × 200 px</text>
+</g>
+<g id="Bereich_dunkel_400x250">
+<rect x="399" y="8997" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="8998" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="450.5" y="9023.5" width="264" height="165" viewBox="0 0 400 250" overflow="hidden">
+<rect x="1" y="1" width="398" height="248" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="395.6" height="245.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="9215" class="name">Bereich_dunkel_400x250</text>
+<text x="582.5" y="9236" class="mass">400 × 250 px</text>
+</g>
+<g id="Bereich_dunkel_400x300">
+<rect x="779" y="8997" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="8998" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="852.5" y="9023.5" width="220" height="165" viewBox="0 0 400 300" overflow="hidden">
+<rect x="1" y="1" width="398" height="298" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="395.6" height="295.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="9215" class="name">Bereich_dunkel_400x300</text>
+<text x="962.5" y="9236" class="mass">400 × 300 px</text>
+</g>
+<g id="Bereich_dunkel_400x350">
+<rect x="1159" y="8997" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="8998" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1248.21" y="9023.5" width="188.57" height="165" viewBox="0 0 400 350" overflow="hidden">
+<rect x="1" y="1" width="398" height="348" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="395.6" height="345.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="9215" class="name">Bereich_dunkel_400x350</text>
+<text x="1342.5" y="9236" class="mass">400 × 350 px</text>
+</g>
+<g id="Bereich_dunkel_400x400">
+<rect x="19" y="9285" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="9286" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="120" y="9311.5" width="165" height="165" viewBox="0 0 400 400" overflow="hidden">
+<rect x="1" y="1" width="398" height="398" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="395.6" height="395.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="9503" class="name">Bereich_dunkel_400x400</text>
+<text x="202.5" y="9524" class="mass">400 × 400 px</text>
+</g>
+<g id="Bereich_dunkel_400x450">
+<rect x="399" y="9285" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="9286" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="509.17" y="9311.5" width="146.67" height="165" viewBox="0 0 400 450" overflow="hidden">
+<rect x="1" y="1" width="398" height="448" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="395.6" height="445.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="9503" class="name">Bereich_dunkel_400x450</text>
+<text x="582.5" y="9524" class="mass">400 × 450 px</text>
+</g>
+<g id="Bereich_dunkel_400x500">
+<rect x="779" y="9285" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="9286" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="896.5" y="9311.5" width="132" height="165" viewBox="0 0 400 500" overflow="hidden">
+<rect x="1" y="1" width="398" height="498" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="395.6" height="495.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="9503" class="name">Bereich_dunkel_400x500</text>
+<text x="962.5" y="9524" class="mass">400 × 500 px</text>
+</g>
+<g id="Bereich_dunkel_400x550">
+<rect x="1159" y="9285" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="9286" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1282.5" y="9311.5" width="120" height="165" viewBox="0 0 400 550" overflow="hidden">
+<rect x="1" y="1" width="398" height="548" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="395.6" height="545.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="9503" class="name">Bereich_dunkel_400x550</text>
+<text x="1342.5" y="9524" class="mass">400 × 550 px</text>
+</g>
+<g id="Bereich_dunkel_400x600">
+<rect x="19" y="9573" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="9574" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="147.5" y="9599.5" width="110" height="165" viewBox="0 0 400 600" overflow="hidden">
+<rect x="1" y="1" width="398" height="598" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="395.6" height="595.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="9791" class="name">Bereich_dunkel_400x600</text>
+<text x="202.5" y="9812" class="mass">400 × 600 px</text>
+</g>
+<g id="Bereich_dunkel_400x700">
+<rect x="399" y="9573" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="9574" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="535.36" y="9599.5" width="94.29" height="165" viewBox="0 0 400 700" overflow="hidden">
+<rect x="1" y="1" width="398" height="698" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="395.6" height="695.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="9791" class="name">Bereich_dunkel_400x700</text>
+<text x="582.5" y="9812" class="mass">400 × 700 px</text>
+</g>
+<g id="Bereich_dunkel_400x800">
+<rect x="779" y="9573" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="9574" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="921.25" y="9599.5" width="82.5" height="165" viewBox="0 0 400 800" overflow="hidden">
+<rect x="1" y="1" width="398" height="798" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="395.6" height="795.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="9791" class="name">Bereich_dunkel_400x800</text>
+<text x="962.5" y="9812" class="mass">400 × 800 px</text>
+</g>
+<g id="Bereich_dunkel_450x100">
+<rect x="1159" y="9573" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="9574" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="9650.89" width="280" height="62.22" viewBox="0 0 450 100" overflow="hidden">
+<rect x="1" y="1" width="448" height="98" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="445.6" height="95.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="9791" class="name">Bereich_dunkel_450x100</text>
+<text x="1342.5" y="9812" class="mass">450 × 100 px</text>
+</g>
+<g id="Bereich_dunkel_450x1000">
+<rect x="19" y="9861" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="9862" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="165.38" y="9887.5" width="74.25" height="165" viewBox="0 0 450 1000" overflow="hidden">
+<rect x="1" y="1" width="448" height="998" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="445.6" height="995.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="10079" class="name">Bereich_dunkel_450x1000</text>
+<text x="202.5" y="10100" class="mass">450 × 1000 px</text>
+</g>
+<g id="Bereich_dunkel_450x1200">
+<rect x="399" y="9861" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="9862" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="551.56" y="9887.5" width="61.88" height="165" viewBox="0 0 450 1200" overflow="hidden">
+<rect x="1" y="1" width="448" height="1198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="445.6" height="1195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="10079" class="name">Bereich_dunkel_450x1200</text>
+<text x="582.5" y="10100" class="mass">450 × 1200 px</text>
+</g>
+<g id="Bereich_dunkel_450x150">
+<rect x="779" y="9861" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="9862" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="822.5" y="9923.33" width="280" height="93.33" viewBox="0 0 450 150" overflow="hidden">
+<rect x="1" y="1" width="448" height="148" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="445.6" height="145.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="10079" class="name">Bereich_dunkel_450x150</text>
+<text x="962.5" y="10100" class="mass">450 × 150 px</text>
+</g>
+<g id="Bereich_dunkel_450x200">
+<rect x="1159" y="9861" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="9862" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="9907.78" width="280" height="124.44" viewBox="0 0 450 200" overflow="hidden">
+<rect x="1" y="1" width="448" height="198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="445.6" height="195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="10079" class="name">Bereich_dunkel_450x200</text>
+<text x="1342.5" y="10100" class="mass">450 × 200 px</text>
+</g>
+<g id="Bereich_dunkel_450x250">
+<rect x="19" y="10149" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="10150" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="62.5" y="10180.22" width="280" height="155.56" viewBox="0 0 450 250" overflow="hidden">
+<rect x="1" y="1" width="448" height="248" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="445.6" height="245.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="10367" class="name">Bereich_dunkel_450x250</text>
+<text x="202.5" y="10388" class="mass">450 × 250 px</text>
+</g>
+<g id="Bereich_dunkel_450x300">
+<rect x="399" y="10149" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="10150" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="458.75" y="10175.5" width="247.5" height="165" viewBox="0 0 450 300" overflow="hidden">
+<rect x="1" y="1" width="448" height="298" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="445.6" height="295.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="10367" class="name">Bereich_dunkel_450x300</text>
+<text x="582.5" y="10388" class="mass">450 × 300 px</text>
+</g>
+<g id="Bereich_dunkel_450x350">
+<rect x="779" y="10149" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="10150" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="856.43" y="10175.5" width="212.14" height="165" viewBox="0 0 450 350" overflow="hidden">
+<rect x="1" y="1" width="448" height="348" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="445.6" height="345.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="10367" class="name">Bereich_dunkel_450x350</text>
+<text x="962.5" y="10388" class="mass">450 × 350 px</text>
+</g>
+<g id="Bereich_dunkel_450x400">
+<rect x="1159" y="10149" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="10150" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1249.69" y="10175.5" width="185.62" height="165" viewBox="0 0 450 400" overflow="hidden">
+<rect x="1" y="1" width="448" height="398" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="445.6" height="395.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="10367" class="name">Bereich_dunkel_450x400</text>
+<text x="1342.5" y="10388" class="mass">450 × 400 px</text>
+</g>
+<g id="Bereich_dunkel_450x450">
+<rect x="19" y="10437" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="10438" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="120" y="10463.5" width="165" height="165" viewBox="0 0 450 450" overflow="hidden">
+<rect x="1" y="1" width="448" height="448" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="445.6" height="445.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="10655" class="name">Bereich_dunkel_450x450</text>
+<text x="202.5" y="10676" class="mass">450 × 450 px</text>
+</g>
+<g id="Bereich_dunkel_450x500">
+<rect x="399" y="10437" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="10438" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="508.25" y="10463.5" width="148.5" height="165" viewBox="0 0 450 500" overflow="hidden">
+<rect x="1" y="1" width="448" height="498" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="445.6" height="495.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="10655" class="name">Bereich_dunkel_450x500</text>
+<text x="582.5" y="10676" class="mass">450 × 500 px</text>
+</g>
+<g id="Bereich_dunkel_450x550">
+<rect x="779" y="10437" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="10438" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="895" y="10463.5" width="135" height="165" viewBox="0 0 450 550" overflow="hidden">
+<rect x="1" y="1" width="448" height="548" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="445.6" height="545.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="10655" class="name">Bereich_dunkel_450x550</text>
+<text x="962.5" y="10676" class="mass">450 × 550 px</text>
+</g>
+<g id="Bereich_dunkel_450x600">
+<rect x="1159" y="10437" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="10438" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1280.62" y="10463.5" width="123.75" height="165" viewBox="0 0 450 600" overflow="hidden">
+<rect x="1" y="1" width="448" height="598" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="445.6" height="595.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="10655" class="name">Bereich_dunkel_450x600</text>
+<text x="1342.5" y="10676" class="mass">450 × 600 px</text>
+</g>
+<g id="Bereich_dunkel_450x700">
+<rect x="19" y="10725" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="10726" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="149.46" y="10751.5" width="106.07" height="165" viewBox="0 0 450 700" overflow="hidden">
+<rect x="1" y="1" width="448" height="698" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="445.6" height="695.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="10943" class="name">Bereich_dunkel_450x700</text>
+<text x="202.5" y="10964" class="mass">450 × 700 px</text>
+</g>
+<g id="Bereich_dunkel_450x800">
+<rect x="399" y="10725" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="10726" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="536.09" y="10751.5" width="92.81" height="165" viewBox="0 0 450 800" overflow="hidden">
+<rect x="1" y="1" width="448" height="798" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="445.6" height="795.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="10943" class="name">Bereich_dunkel_450x800</text>
+<text x="582.5" y="10964" class="mass">450 × 800 px</text>
+</g>
+<g id="Bereich_dunkel_500x100">
+<rect x="779" y="10725" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="10726" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="822.5" y="10806" width="280" height="56" viewBox="0 0 500 100" overflow="hidden">
+<rect x="1" y="1" width="498" height="98" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="495.6" height="95.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="10943" class="name">Bereich_dunkel_500x100</text>
+<text x="962.5" y="10964" class="mass">500 × 100 px</text>
+</g>
+<g id="Bereich_dunkel_500x1000">
+<rect x="1159" y="10725" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="10726" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1301.25" y="10751.5" width="82.5" height="165" viewBox="0 0 500 1000" overflow="hidden">
+<rect x="1" y="1" width="498" height="998" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="495.6" height="995.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="10943" class="name">Bereich_dunkel_500x1000</text>
+<text x="1342.5" y="10964" class="mass">500 × 1000 px</text>
+</g>
+<g id="Bereich_dunkel_500x1200">
+<rect x="19" y="11013" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="11014" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="168.12" y="11039.5" width="68.75" height="165" viewBox="0 0 500 1200" overflow="hidden">
+<rect x="1" y="1" width="498" height="1198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="495.6" height="1195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="11231" class="name">Bereich_dunkel_500x1200</text>
+<text x="202.5" y="11252" class="mass">500 × 1200 px</text>
+</g>
+<g id="Bereich_dunkel_500x150">
+<rect x="399" y="11013" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="11014" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="11080" width="280" height="84" viewBox="0 0 500 150" overflow="hidden">
+<rect x="1" y="1" width="498" height="148" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="495.6" height="145.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="11231" class="name">Bereich_dunkel_500x150</text>
+<text x="582.5" y="11252" class="mass">500 × 150 px</text>
+</g>
+<g id="Bereich_dunkel_500x200">
+<rect x="779" y="11013" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="11014" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="822.5" y="11066" width="280" height="112" viewBox="0 0 500 200" overflow="hidden">
+<rect x="1" y="1" width="498" height="198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="495.6" height="195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="11231" class="name">Bereich_dunkel_500x200</text>
+<text x="962.5" y="11252" class="mass">500 × 200 px</text>
+</g>
+<g id="Bereich_dunkel_500x250">
+<rect x="1159" y="11013" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="11014" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="11052" width="280" height="140" viewBox="0 0 500 250" overflow="hidden">
+<rect x="1" y="1" width="498" height="248" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="495.6" height="245.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="11231" class="name">Bereich_dunkel_500x250</text>
+<text x="1342.5" y="11252" class="mass">500 × 250 px</text>
+</g>
+<g id="Bereich_dunkel_500x300">
+<rect x="19" y="11301" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="11302" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="65" y="11327.5" width="275" height="165" viewBox="0 0 500 300" overflow="hidden">
+<rect x="1" y="1" width="498" height="298" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="495.6" height="295.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="11519" class="name">Bereich_dunkel_500x300</text>
+<text x="202.5" y="11540" class="mass">500 × 300 px</text>
+</g>
+<g id="Bereich_dunkel_500x350">
+<rect x="399" y="11301" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="11302" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="464.64" y="11327.5" width="235.71" height="165" viewBox="0 0 500 350" overflow="hidden">
+<rect x="1" y="1" width="498" height="348" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="495.6" height="345.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="11519" class="name">Bereich_dunkel_500x350</text>
+<text x="582.5" y="11540" class="mass">500 × 350 px</text>
+</g>
+<g id="Bereich_dunkel_500x400">
+<rect x="779" y="11301" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="11302" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="859.38" y="11327.5" width="206.25" height="165" viewBox="0 0 500 400" overflow="hidden">
+<rect x="1" y="1" width="498" height="398" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="495.6" height="395.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="11519" class="name">Bereich_dunkel_500x400</text>
+<text x="962.5" y="11540" class="mass">500 × 400 px</text>
+</g>
+<g id="Bereich_dunkel_500x450">
+<rect x="1159" y="11301" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="11302" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1250.83" y="11327.5" width="183.33" height="165" viewBox="0 0 500 450" overflow="hidden">
+<rect x="1" y="1" width="498" height="448" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="495.6" height="445.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="11519" class="name">Bereich_dunkel_500x450</text>
+<text x="1342.5" y="11540" class="mass">500 × 450 px</text>
+</g>
+<g id="Bereich_dunkel_500x500">
+<rect x="19" y="11589" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="11590" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="120" y="11615.5" width="165" height="165" viewBox="0 0 500 500" overflow="hidden">
+<rect x="1" y="1" width="498" height="498" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="495.6" height="495.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="11807" class="name">Bereich_dunkel_500x500</text>
+<text x="202.5" y="11828" class="mass">500 × 500 px</text>
+</g>
+<g id="Bereich_dunkel_500x550">
+<rect x="399" y="11589" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="11590" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="507.5" y="11615.5" width="150" height="165" viewBox="0 0 500 550" overflow="hidden">
+<rect x="1" y="1" width="498" height="548" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="495.6" height="545.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="11807" class="name">Bereich_dunkel_500x550</text>
+<text x="582.5" y="11828" class="mass">500 × 550 px</text>
+</g>
+<g id="Bereich_dunkel_500x600">
+<rect x="779" y="11589" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="11590" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="893.75" y="11615.5" width="137.5" height="165" viewBox="0 0 500 600" overflow="hidden">
+<rect x="1" y="1" width="498" height="598" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="495.6" height="595.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="11807" class="name">Bereich_dunkel_500x600</text>
+<text x="962.5" y="11828" class="mass">500 × 600 px</text>
+</g>
+<g id="Bereich_dunkel_500x700">
+<rect x="1159" y="11589" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="11590" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1283.57" y="11615.5" width="117.86" height="165" viewBox="0 0 500 700" overflow="hidden">
+<rect x="1" y="1" width="498" height="698" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="495.6" height="695.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="11807" class="name">Bereich_dunkel_500x700</text>
+<text x="1342.5" y="11828" class="mass">500 × 700 px</text>
+</g>
+<g id="Bereich_dunkel_500x800">
+<rect x="19" y="11877" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="11878" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="150.94" y="11903.5" width="103.12" height="165" viewBox="0 0 500 800" overflow="hidden">
+<rect x="1" y="1" width="498" height="798" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="495.6" height="795.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="12095" class="name">Bereich_dunkel_500x800</text>
+<text x="202.5" y="12116" class="mass">500 × 800 px</text>
+</g>
+<g id="Bereich_dunkel_550x100">
+<rect x="399" y="11877" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="11878" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="11960.55" width="280" height="50.91" viewBox="0 0 550 100" overflow="hidden">
+<rect x="1" y="1" width="548" height="98" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="545.6" height="95.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="12095" class="name">Bereich_dunkel_550x100</text>
+<text x="582.5" y="12116" class="mass">550 × 100 px</text>
+</g>
+<g id="Bereich_dunkel_550x1000">
+<rect x="779" y="11877" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="11878" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="917.12" y="11903.5" width="90.75" height="165" viewBox="0 0 550 1000" overflow="hidden">
+<rect x="1" y="1" width="548" height="998" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="545.6" height="995.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="12095" class="name">Bereich_dunkel_550x1000</text>
+<text x="962.5" y="12116" class="mass">550 × 1000 px</text>
+</g>
+<g id="Bereich_dunkel_550x1200">
+<rect x="1159" y="11877" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="11878" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1304.69" y="11903.5" width="75.62" height="165" viewBox="0 0 550 1200" overflow="hidden">
+<rect x="1" y="1" width="548" height="1198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="545.6" height="1195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="12095" class="name">Bereich_dunkel_550x1200</text>
+<text x="1342.5" y="12116" class="mass">550 × 1200 px</text>
+</g>
+<g id="Bereich_dunkel_550x150">
+<rect x="19" y="12165" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="12166" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="62.5" y="12235.82" width="280" height="76.36" viewBox="0 0 550 150" overflow="hidden">
+<rect x="1" y="1" width="548" height="148" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="545.6" height="145.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="12383" class="name">Bereich_dunkel_550x150</text>
+<text x="202.5" y="12404" class="mass">550 × 150 px</text>
+</g>
+<g id="Bereich_dunkel_550x200">
+<rect x="399" y="12165" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="12166" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="12223.09" width="280" height="101.82" viewBox="0 0 550 200" overflow="hidden">
+<rect x="1" y="1" width="548" height="198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="545.6" height="195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="12383" class="name">Bereich_dunkel_550x200</text>
+<text x="582.5" y="12404" class="mass">550 × 200 px</text>
+</g>
+<g id="Bereich_dunkel_550x250">
+<rect x="779" y="12165" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="12166" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="822.5" y="12210.36" width="280" height="127.27" viewBox="0 0 550 250" overflow="hidden">
+<rect x="1" y="1" width="548" height="248" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="545.6" height="245.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="12383" class="name">Bereich_dunkel_550x250</text>
+<text x="962.5" y="12404" class="mass">550 × 250 px</text>
+</g>
+<g id="Bereich_dunkel_550x300">
+<rect x="1159" y="12165" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="12166" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="12197.64" width="280" height="152.73" viewBox="0 0 550 300" overflow="hidden">
+<rect x="1" y="1" width="548" height="298" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="545.6" height="295.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="12383" class="name">Bereich_dunkel_550x300</text>
+<text x="1342.5" y="12404" class="mass">550 × 300 px</text>
+</g>
+<g id="Bereich_dunkel_550x350">
+<rect x="19" y="12453" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="12454" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="72.86" y="12479.5" width="259.29" height="165" viewBox="0 0 550 350" overflow="hidden">
+<rect x="1" y="1" width="548" height="348" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="545.6" height="345.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="12671" class="name">Bereich_dunkel_550x350</text>
+<text x="202.5" y="12692" class="mass">550 × 350 px</text>
+</g>
+<g id="Bereich_dunkel_550x400">
+<rect x="399" y="12453" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="12454" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="469.06" y="12479.5" width="226.88" height="165" viewBox="0 0 550 400" overflow="hidden">
+<rect x="1" y="1" width="548" height="398" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="545.6" height="395.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="12671" class="name">Bereich_dunkel_550x400</text>
+<text x="582.5" y="12692" class="mass">550 × 400 px</text>
+</g>
+<g id="Bereich_dunkel_550x450">
+<rect x="779" y="12453" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="12454" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="861.67" y="12479.5" width="201.67" height="165" viewBox="0 0 550 450" overflow="hidden">
+<rect x="1" y="1" width="548" height="448" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="545.6" height="445.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="12671" class="name">Bereich_dunkel_550x450</text>
+<text x="962.5" y="12692" class="mass">550 × 450 px</text>
+</g>
+<g id="Bereich_dunkel_550x500">
+<rect x="1159" y="12453" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="12454" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1251.75" y="12479.5" width="181.5" height="165" viewBox="0 0 550 500" overflow="hidden">
+<rect x="1" y="1" width="548" height="498" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="545.6" height="495.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="12671" class="name">Bereich_dunkel_550x500</text>
+<text x="1342.5" y="12692" class="mass">550 × 500 px</text>
+</g>
+<g id="Bereich_dunkel_550x550">
+<rect x="19" y="12741" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="12742" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="120" y="12767.5" width="165" height="165" viewBox="0 0 550 550" overflow="hidden">
+<rect x="1" y="1" width="548" height="548" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="545.6" height="545.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="12959" class="name">Bereich_dunkel_550x550</text>
+<text x="202.5" y="12980" class="mass">550 × 550 px</text>
+</g>
+<g id="Bereich_dunkel_550x600">
+<rect x="399" y="12741" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="12742" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="506.88" y="12767.5" width="151.25" height="165" viewBox="0 0 550 600" overflow="hidden">
+<rect x="1" y="1" width="548" height="598" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="545.6" height="595.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="12959" class="name">Bereich_dunkel_550x600</text>
+<text x="582.5" y="12980" class="mass">550 × 600 px</text>
+</g>
+<g id="Bereich_dunkel_550x700">
+<rect x="779" y="12741" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="12742" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="897.68" y="12767.5" width="129.64" height="165" viewBox="0 0 550 700" overflow="hidden">
+<rect x="1" y="1" width="548" height="698" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="545.6" height="695.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="12959" class="name">Bereich_dunkel_550x700</text>
+<text x="962.5" y="12980" class="mass">550 × 700 px</text>
+</g>
+<g id="Bereich_dunkel_550x800">
+<rect x="1159" y="12741" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="12742" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1285.78" y="12767.5" width="113.44" height="165" viewBox="0 0 550 800" overflow="hidden">
+<rect x="1" y="1" width="548" height="798" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="545.6" height="795.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="12959" class="name">Bereich_dunkel_550x800</text>
+<text x="1342.5" y="12980" class="mass">550 × 800 px</text>
+</g>
+<g id="Bereich_dunkel_600x100">
+<rect x="19" y="13029" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="13030" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="62.5" y="13114.67" width="280" height="46.67" viewBox="0 0 600 100" overflow="hidden">
+<rect x="1" y="1" width="598" height="98" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="595.6" height="95.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="13247" class="name">Bereich_dunkel_600x100</text>
+<text x="202.5" y="13268" class="mass">600 × 100 px</text>
+</g>
+<g id="Bereich_dunkel_600x1000">
+<rect x="399" y="13029" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="13030" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="533" y="13055.5" width="99" height="165" viewBox="0 0 600 1000" overflow="hidden">
+<rect x="1" y="1" width="598" height="998" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="595.6" height="995.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="13247" class="name">Bereich_dunkel_600x1000</text>
+<text x="582.5" y="13268" class="mass">600 × 1000 px</text>
+</g>
+<g id="Bereich_dunkel_600x1200">
+<rect x="779" y="13029" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="13030" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="921.25" y="13055.5" width="82.5" height="165" viewBox="0 0 600 1200" overflow="hidden">
+<rect x="1" y="1" width="598" height="1198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="595.6" height="1195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="13247" class="name">Bereich_dunkel_600x1200</text>
+<text x="962.5" y="13268" class="mass">600 × 1200 px</text>
+</g>
+<g id="Bereich_dunkel_600x150">
+<rect x="1159" y="13029" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="13030" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="13103" width="280" height="70" viewBox="0 0 600 150" overflow="hidden">
+<rect x="1" y="1" width="598" height="148" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="595.6" height="145.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="13247" class="name">Bereich_dunkel_600x150</text>
+<text x="1342.5" y="13268" class="mass">600 × 150 px</text>
+</g>
+<g id="Bereich_dunkel_600x200">
+<rect x="19" y="13317" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="13318" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="62.5" y="13379.33" width="280" height="93.33" viewBox="0 0 600 200" overflow="hidden">
+<rect x="1" y="1" width="598" height="198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="595.6" height="195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="13535" class="name">Bereich_dunkel_600x200</text>
+<text x="202.5" y="13556" class="mass">600 × 200 px</text>
+</g>
+<g id="Bereich_dunkel_600x250">
+<rect x="399" y="13317" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="13318" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="13367.67" width="280" height="116.67" viewBox="0 0 600 250" overflow="hidden">
+<rect x="1" y="1" width="598" height="248" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="595.6" height="245.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="13535" class="name">Bereich_dunkel_600x250</text>
+<text x="582.5" y="13556" class="mass">600 × 250 px</text>
+</g>
+<g id="Bereich_dunkel_600x300">
+<rect x="779" y="13317" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="13318" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="822.5" y="13356" width="280" height="140" viewBox="0 0 600 300" overflow="hidden">
+<rect x="1" y="1" width="598" height="298" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="595.6" height="295.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="13535" class="name">Bereich_dunkel_600x300</text>
+<text x="962.5" y="13556" class="mass">600 × 300 px</text>
+</g>
+<g id="Bereich_dunkel_600x350">
+<rect x="1159" y="13317" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="13318" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="13344.33" width="280" height="163.33" viewBox="0 0 600 350" overflow="hidden">
+<rect x="1" y="1" width="598" height="348" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="595.6" height="345.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="13535" class="name">Bereich_dunkel_600x350</text>
+<text x="1342.5" y="13556" class="mass">600 × 350 px</text>
+</g>
+<g id="Bereich_dunkel_600x400">
+<rect x="19" y="13605" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="13606" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="78.75" y="13631.5" width="247.5" height="165" viewBox="0 0 600 400" overflow="hidden">
+<rect x="1" y="1" width="598" height="398" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="595.6" height="395.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="13823" class="name">Bereich_dunkel_600x400</text>
+<text x="202.5" y="13844" class="mass">600 × 400 px</text>
+</g>
+<g id="Bereich_dunkel_600x450">
+<rect x="399" y="13605" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="13606" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="472.5" y="13631.5" width="220" height="165" viewBox="0 0 600 450" overflow="hidden">
+<rect x="1" y="1" width="598" height="448" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="595.6" height="445.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="13823" class="name">Bereich_dunkel_600x450</text>
+<text x="582.5" y="13844" class="mass">600 × 450 px</text>
+</g>
+<g id="Bereich_dunkel_600x500">
+<rect x="779" y="13605" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="13606" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="863.5" y="13631.5" width="198" height="165" viewBox="0 0 600 500" overflow="hidden">
+<rect x="1" y="1" width="598" height="498" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="595.6" height="495.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="13823" class="name">Bereich_dunkel_600x500</text>
+<text x="962.5" y="13844" class="mass">600 × 500 px</text>
+</g>
+<g id="Bereich_dunkel_600x550">
+<rect x="1159" y="13605" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="13606" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1252.5" y="13631.5" width="180" height="165" viewBox="0 0 600 550" overflow="hidden">
+<rect x="1" y="1" width="598" height="548" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="595.6" height="545.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="13823" class="name">Bereich_dunkel_600x550</text>
+<text x="1342.5" y="13844" class="mass">600 × 550 px</text>
+</g>
+<g id="Bereich_dunkel_600x600">
+<rect x="19" y="13893" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="13894" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="120" y="13919.5" width="165" height="165" viewBox="0 0 600 600" overflow="hidden">
+<rect x="1" y="1" width="598" height="598" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="595.6" height="595.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="14111" class="name">Bereich_dunkel_600x600</text>
+<text x="202.5" y="14132" class="mass">600 × 600 px</text>
+</g>
+<g id="Bereich_dunkel_600x700">
+<rect x="399" y="13893" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="13894" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="511.79" y="13919.5" width="141.43" height="165" viewBox="0 0 600 700" overflow="hidden">
+<rect x="1" y="1" width="598" height="698" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="595.6" height="695.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="14111" class="name">Bereich_dunkel_600x700</text>
+<text x="582.5" y="14132" class="mass">600 × 700 px</text>
+</g>
+<g id="Bereich_dunkel_600x800">
+<rect x="779" y="13893" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="13894" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="900.62" y="13919.5" width="123.75" height="165" viewBox="0 0 600 800" overflow="hidden">
+<rect x="1" y="1" width="598" height="798" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="595.6" height="795.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="14111" class="name">Bereich_dunkel_600x800</text>
+<text x="962.5" y="14132" class="mass">600 × 800 px</text>
+</g>
+<g id="Bereich_dunkel_700x100">
+<rect x="1159" y="13893" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="13894" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="13982" width="280" height="40" viewBox="0 0 700 100" overflow="hidden">
+<rect x="1" y="1" width="698" height="98" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="695.6" height="95.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="14111" class="name">Bereich_dunkel_700x100</text>
+<text x="1342.5" y="14132" class="mass">700 × 100 px</text>
+</g>
+<g id="Bereich_dunkel_700x1000">
+<rect x="19" y="14181" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="14182" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="144.75" y="14207.5" width="115.5" height="165" viewBox="0 0 700 1000" overflow="hidden">
+<rect x="1" y="1" width="698" height="998" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="695.6" height="995.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="14399" class="name">Bereich_dunkel_700x1000</text>
+<text x="202.5" y="14420" class="mass">700 × 1000 px</text>
+</g>
+<g id="Bereich_dunkel_700x1200">
+<rect x="399" y="14181" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="14182" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="534.38" y="14207.5" width="96.25" height="165" viewBox="0 0 700 1200" overflow="hidden">
+<rect x="1" y="1" width="698" height="1198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="695.6" height="1195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="14399" class="name">Bereich_dunkel_700x1200</text>
+<text x="582.5" y="14420" class="mass">700 × 1200 px</text>
+</g>
+<g id="Bereich_dunkel_700x150">
+<rect x="779" y="14181" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="14182" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="822.5" y="14260" width="280" height="60" viewBox="0 0 700 150" overflow="hidden">
+<rect x="1" y="1" width="698" height="148" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="695.6" height="145.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="14399" class="name">Bereich_dunkel_700x150</text>
+<text x="962.5" y="14420" class="mass">700 × 150 px</text>
+</g>
+<g id="Bereich_dunkel_700x200">
+<rect x="1159" y="14181" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="14182" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="14250" width="280" height="80" viewBox="0 0 700 200" overflow="hidden">
+<rect x="1" y="1" width="698" height="198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="695.6" height="195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="14399" class="name">Bereich_dunkel_700x200</text>
+<text x="1342.5" y="14420" class="mass">700 × 200 px</text>
+</g>
+<g id="Bereich_dunkel_700x250">
+<rect x="19" y="14469" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="14470" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="62.5" y="14528" width="280" height="100" viewBox="0 0 700 250" overflow="hidden">
+<rect x="1" y="1" width="698" height="248" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="695.6" height="245.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="14687" class="name">Bereich_dunkel_700x250</text>
+<text x="202.5" y="14708" class="mass">700 × 250 px</text>
+</g>
+<g id="Bereich_dunkel_700x300">
+<rect x="399" y="14469" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="14470" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="14518" width="280" height="120" viewBox="0 0 700 300" overflow="hidden">
+<rect x="1" y="1" width="698" height="298" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="695.6" height="295.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="14687" class="name">Bereich_dunkel_700x300</text>
+<text x="582.5" y="14708" class="mass">700 × 300 px</text>
+</g>
+<g id="Bereich_dunkel_700x350">
+<rect x="779" y="14469" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="14470" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="822.5" y="14508" width="280" height="140" viewBox="0 0 700 350" overflow="hidden">
+<rect x="1" y="1" width="698" height="348" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="695.6" height="345.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="14687" class="name">Bereich_dunkel_700x350</text>
+<text x="962.5" y="14708" class="mass">700 × 350 px</text>
+</g>
+<g id="Bereich_dunkel_700x400">
+<rect x="1159" y="14469" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="14470" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="14498" width="280" height="160" viewBox="0 0 700 400" overflow="hidden">
+<rect x="1" y="1" width="698" height="398" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="695.6" height="395.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="14687" class="name">Bereich_dunkel_700x400</text>
+<text x="1342.5" y="14708" class="mass">700 × 400 px</text>
+</g>
+<g id="Bereich_dunkel_700x450">
+<rect x="19" y="14757" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="14758" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="74.17" y="14783.5" width="256.67" height="165" viewBox="0 0 700 450" overflow="hidden">
+<rect x="1" y="1" width="698" height="448" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="695.6" height="445.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="14975" class="name">Bereich_dunkel_700x450</text>
+<text x="202.5" y="14996" class="mass">700 × 450 px</text>
+</g>
+<g id="Bereich_dunkel_700x500">
+<rect x="399" y="14757" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="14758" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="467" y="14783.5" width="231" height="165" viewBox="0 0 700 500" overflow="hidden">
+<rect x="1" y="1" width="698" height="498" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="695.6" height="495.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="14975" class="name">Bereich_dunkel_700x500</text>
+<text x="582.5" y="14996" class="mass">700 × 500 px</text>
+</g>
+<g id="Bereich_dunkel_700x550">
+<rect x="779" y="14757" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="14758" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="857.5" y="14783.5" width="210" height="165" viewBox="0 0 700 550" overflow="hidden">
+<rect x="1" y="1" width="698" height="548" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="695.6" height="545.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="14975" class="name">Bereich_dunkel_700x550</text>
+<text x="962.5" y="14996" class="mass">700 × 550 px</text>
+</g>
+<g id="Bereich_dunkel_700x600">
+<rect x="1159" y="14757" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="14758" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1246.25" y="14783.5" width="192.5" height="165" viewBox="0 0 700 600" overflow="hidden">
+<rect x="1" y="1" width="698" height="598" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="695.6" height="595.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="14975" class="name">Bereich_dunkel_700x600</text>
+<text x="1342.5" y="14996" class="mass">700 × 600 px</text>
+</g>
+<g id="Bereich_dunkel_700x700">
+<rect x="19" y="15045" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="15046" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="120" y="15071.5" width="165" height="165" viewBox="0 0 700 700" overflow="hidden">
+<rect x="1" y="1" width="698" height="698" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="695.6" height="695.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="15263" class="name">Bereich_dunkel_700x700</text>
+<text x="202.5" y="15284" class="mass">700 × 700 px</text>
+</g>
+<g id="Bereich_dunkel_700x800">
+<rect x="399" y="15045" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="15046" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="510.31" y="15071.5" width="144.38" height="165" viewBox="0 0 700 800" overflow="hidden">
+<rect x="1" y="1" width="698" height="798" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="695.6" height="795.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="15263" class="name">Bereich_dunkel_700x800</text>
+<text x="582.5" y="15284" class="mass">700 × 800 px</text>
+</g>
+<g id="Bereich_dunkel_800x100">
+<rect x="779" y="15045" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="15046" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="822.5" y="15136.5" width="280" height="35" viewBox="0 0 800 100" overflow="hidden">
+<rect x="1" y="1" width="798" height="98" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="795.6" height="95.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="15263" class="name">Bereich_dunkel_800x100</text>
+<text x="962.5" y="15284" class="mass">800 × 100 px</text>
+</g>
+<g id="Bereich_dunkel_800x1000">
+<rect x="1159" y="15045" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="15046" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1276.5" y="15071.5" width="132" height="165" viewBox="0 0 800 1000" overflow="hidden">
+<rect x="1" y="1" width="798" height="998" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="795.6" height="995.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="15263" class="name">Bereich_dunkel_800x1000</text>
+<text x="1342.5" y="15284" class="mass">800 × 1000 px</text>
+</g>
+<g id="Bereich_dunkel_800x1200">
+<rect x="19" y="15333" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="15334" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="147.5" y="15359.5" width="110" height="165" viewBox="0 0 800 1200" overflow="hidden">
+<rect x="1" y="1" width="798" height="1198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="795.6" height="1195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="15551" class="name">Bereich_dunkel_800x1200</text>
+<text x="202.5" y="15572" class="mass">800 × 1200 px</text>
+</g>
+<g id="Bereich_dunkel_800x150">
+<rect x="399" y="15333" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="15334" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="15415.75" width="280" height="52.5" viewBox="0 0 800 150" overflow="hidden">
+<rect x="1" y="1" width="798" height="148" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="795.6" height="145.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="15551" class="name">Bereich_dunkel_800x150</text>
+<text x="582.5" y="15572" class="mass">800 × 150 px</text>
+</g>
+<g id="Bereich_dunkel_800x200">
+<rect x="779" y="15333" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="15334" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="822.5" y="15407" width="280" height="70" viewBox="0 0 800 200" overflow="hidden">
+<rect x="1" y="1" width="798" height="198" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="795.6" height="195.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="15551" class="name">Bereich_dunkel_800x200</text>
+<text x="962.5" y="15572" class="mass">800 × 200 px</text>
+</g>
+<g id="Bereich_dunkel_800x250">
+<rect x="1159" y="15333" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="15334" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="15398.25" width="280" height="87.5" viewBox="0 0 800 250" overflow="hidden">
+<rect x="1" y="1" width="798" height="248" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="795.6" height="245.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="15551" class="name">Bereich_dunkel_800x250</text>
+<text x="1342.5" y="15572" class="mass">800 × 250 px</text>
+</g>
+<g id="Bereich_dunkel_800x300">
+<rect x="19" y="15621" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="15622" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="62.5" y="15677.5" width="280" height="105" viewBox="0 0 800 300" overflow="hidden">
+<rect x="1" y="1" width="798" height="298" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="795.6" height="295.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="15839" class="name">Bereich_dunkel_800x300</text>
+<text x="202.5" y="15860" class="mass">800 × 300 px</text>
+</g>
+<g id="Bereich_dunkel_800x350">
+<rect x="399" y="15621" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="15622" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="15668.75" width="280" height="122.5" viewBox="0 0 800 350" overflow="hidden">
+<rect x="1" y="1" width="798" height="348" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="795.6" height="345.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="15839" class="name">Bereich_dunkel_800x350</text>
+<text x="582.5" y="15860" class="mass">800 × 350 px</text>
+</g>
+<g id="Bereich_dunkel_800x400">
+<rect x="779" y="15621" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="15622" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="822.5" y="15660" width="280" height="140" viewBox="0 0 800 400" overflow="hidden">
+<rect x="1" y="1" width="798" height="398" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="795.6" height="395.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="15839" class="name">Bereich_dunkel_800x400</text>
+<text x="962.5" y="15860" class="mass">800 × 400 px</text>
+</g>
+<g id="Bereich_dunkel_800x450">
+<rect x="1159" y="15621" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="15622" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="15651.25" width="280" height="157.5" viewBox="0 0 800 450" overflow="hidden">
+<rect x="1" y="1" width="798" height="448" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="795.6" height="445.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="15839" class="name">Bereich_dunkel_800x450</text>
+<text x="1342.5" y="15860" class="mass">800 × 450 px</text>
+</g>
+<g id="Bereich_dunkel_800x500">
+<rect x="19" y="15909" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="15910" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="70.5" y="15935.5" width="264" height="165" viewBox="0 0 800 500" overflow="hidden">
+<rect x="1" y="1" width="798" height="498" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="795.6" height="495.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="16127" class="name">Bereich_dunkel_800x500</text>
+<text x="202.5" y="16148" class="mass">800 × 500 px</text>
+</g>
+<g id="Bereich_dunkel_800x550">
+<rect x="399" y="15909" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="15910" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="462.5" y="15935.5" width="240" height="165" viewBox="0 0 800 550" overflow="hidden">
+<rect x="1" y="1" width="798" height="548" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="795.6" height="545.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="582.5" y="16127" class="name">Bereich_dunkel_800x550</text>
+<text x="582.5" y="16148" class="mass">800 × 550 px</text>
+</g>
+<g id="Bereich_dunkel_800x600">
+<rect x="779" y="15909" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="15910" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="852.5" y="15935.5" width="220" height="165" viewBox="0 0 800 600" overflow="hidden">
+<rect x="1" y="1" width="798" height="598" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="795.6" height="595.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="962.5" y="16127" class="name">Bereich_dunkel_800x600</text>
+<text x="962.5" y="16148" class="mass">800 × 600 px</text>
+</g>
+<g id="Bereich_dunkel_800x700">
+<rect x="1159" y="15909" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="15910" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1248.21" y="15935.5" width="188.57" height="165" viewBox="0 0 800 700" overflow="hidden">
+<rect x="1" y="1" width="798" height="698" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="795.6" height="695.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="1342.5" y="16127" class="name">Bereich_dunkel_800x700</text>
+<text x="1342.5" y="16148" class="mass">800 × 700 px</text>
+</g>
+<g id="Bereich_dunkel_800x800">
+<rect x="19" y="16197" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="16198" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="120" y="16223.5" width="165" height="165" viewBox="0 0 800 800" overflow="hidden">
+<rect x="1" y="1" width="798" height="798" rx="10" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-opacity="0.15" stroke-width="1.2"/><rect x="2.2" y="2.2" width="795.6" height="795.6" rx="9" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+</svg>
+<text x="202.5" y="16415" class="name">Bereich_dunkel_800x800</text>
+<text x="202.5" y="16436" class="mass">800 × 800 px</text>
+</g>
+</svg>

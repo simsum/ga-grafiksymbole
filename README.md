@@ -14,6 +14,8 @@ symbole/                 nur SVG-Dateien, immer in symbole/<Fachbereich>/<Gruppe
     aufstellung/         Aufstellplatten unter stehenden Geräten (Beton, rund, Stahl)
     kopfzeilen/          Kopfzeilen-Hintergründe (hell, dunkel, zweizeilig) und Felder für Außenwerte
     bereiche/            Dezente Trennlinien (8 Designs), Bereichsflächen, heller Seitenhintergrund
+      trennlinien_<design>/  Trennlinien in 34 Längen (40 … 1920) für seitenverhältnistreue Displays
+      flaechen_{hell,dunkel}/ Bereichsflächen im Raster 100 … 1200 (225 Formate je Art)
   lueftung/
     klimageraete/        Klimakonvektor
     ventilatoren/        Ventilatoren in vier Richtungen und fünf Zuständen, auch mit Lüfterflügel
@@ -126,6 +128,8 @@ Jede Grafik zeigt alle Symbole einer Gruppe mit Dateinamen und Größe. Die Symb
 
 **Bereiche** (`bereiche`)
 ![Bereiche](docs/uebersicht/Uebersicht_allgemein_bereiche.svg)
+
+Raster für Displays, die nur seitenverhältnistreu skalieren (z. B. LOYTEC): [Flächen hell](docs/uebersicht/Uebersicht_allgemein_bereiche_flaechen_hell.svg), [Flächen dunkel](docs/uebersicht/Uebersicht_allgemein_bereiche_flaechen_dunkel.svg); Trennlinien [Rille](docs/uebersicht/Uebersicht_allgemein_bereiche_trennlinien_rille.svg), [RilleVerlauf](docs/uebersicht/Uebersicht_allgemein_bereiche_trennlinien_rilleverlauf.svg), [VerlaufHell](docs/uebersicht/Uebersicht_allgemein_bereiche_trennlinien_verlaufhell.svg), [VerlaufDunkel](docs/uebersicht/Uebersicht_allgemein_bereiche_trennlinien_verlaufdunkel.svg), [gestrichelt](docs/uebersicht/Uebersicht_allgemein_bereiche_trennlinien_gestrichelt.svg), [punktiert](docs/uebersicht/Uebersicht_allgemein_bereiche_trennlinien_punktiert.svg), [Doppel](docs/uebersicht/Uebersicht_allgemein_bereiche_trennlinien_doppel.svg), [Band](docs/uebersicht/Uebersicht_allgemein_bereiche_trennlinien_band.svg)
 
 ### Lüftung – `symbole/lueftung`
 

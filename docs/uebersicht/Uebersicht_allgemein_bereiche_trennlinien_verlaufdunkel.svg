@@ -1,0 +1,687 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="4986" viewBox="0 0 1560 4986">
+<title>symbole/allgemein/bereiche/trennlinien_verlaufdunkel: 68 Symbole</title>
+<style>text{font-family:Segoe UI, Arial, Helvetica, sans-serif}.name{font-size:15px;font-weight:700;fill:#20242A;text-anchor:middle}.mass{font-size:12px;fill:#69727A;text-anchor:middle}</style>
+<rect width="1560" height="4986" fill="#F4F5F7"/>
+<text x="20" y="42" font-size="26" font-weight="700" fill="#30343A">symbole/allgemein/bereiche/trennlinien_verlaufdunkel</text>
+<text x="1540" y="42" font-size="16" fill="#69727A" text-anchor="end">68 Symbole</text>
+<g id="Trennlinie_VerlaufDunkel_1000_senkrecht">
+<rect x="19" y="69" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="70" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="201.84" y="95.5" width="1.32" height="165" viewBox="0 0 8 1000" overflow="hidden">
+<defs><linearGradient id="k0_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="1000" height="1.5" fill="url(#k0_vd)"/></g>
+</svg>
+<text x="202.5" y="287" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="202.5" y="305" class="name">1000_senkrecht</text>
+<text x="202.5" y="326" class="mass">8 × 1000 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_1000_waagerecht">
+<rect x="399" y="69" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="70" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="176.88" width="280" height="2.24" viewBox="0 0 1000 8" overflow="hidden">
+<defs><linearGradient id="k1_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="1000" height="1.5" fill="url(#k1_vd)"/>
+</svg>
+<text x="582.5" y="287" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="582.5" y="305" class="name">1000_waagerecht</text>
+<text x="582.5" y="326" class="mass">1000 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_1040_senkrecht">
+<rect x="779" y="69" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="70" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="961.87" y="95.5" width="1.27" height="165" viewBox="0 0 8 1040" overflow="hidden">
+<defs><linearGradient id="k2_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="1040" height="1.5" fill="url(#k2_vd)"/></g>
+</svg>
+<text x="962.5" y="287" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="962.5" y="305" class="name">1040_senkrecht</text>
+<text x="962.5" y="326" class="mass">8 × 1040 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_1040_waagerecht">
+<rect x="1159" y="69" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="70" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="176.92" width="280" height="2.15" viewBox="0 0 1040 8" overflow="hidden">
+<defs><linearGradient id="k3_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="1040" height="1.5" fill="url(#k3_vd)"/>
+</svg>
+<text x="1342.5" y="287" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="1342.5" y="305" class="name">1040_waagerecht</text>
+<text x="1342.5" y="326" class="mass">1040 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_1080_senkrecht">
+<rect x="19" y="357" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="358" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="201.89" y="383.5" width="1.22" height="165" viewBox="0 0 8 1080" overflow="hidden">
+<defs><linearGradient id="k4_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="1080" height="1.5" fill="url(#k4_vd)"/></g>
+</svg>
+<text x="202.5" y="575" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="202.5" y="593" class="name">1080_senkrecht</text>
+<text x="202.5" y="614" class="mass">8 × 1080 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_1080_waagerecht">
+<rect x="399" y="357" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="358" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="464.96" width="280" height="2.07" viewBox="0 0 1080 8" overflow="hidden">
+<defs><linearGradient id="k5_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="1080" height="1.5" fill="url(#k5_vd)"/>
+</svg>
+<text x="582.5" y="575" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="582.5" y="593" class="name">1080_waagerecht</text>
+<text x="582.5" y="614" class="mass">1080 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_1120_senkrecht">
+<rect x="779" y="357" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="358" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="961.91" y="383.5" width="1.18" height="165" viewBox="0 0 8 1120" overflow="hidden">
+<defs><linearGradient id="k6_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="1120" height="1.5" fill="url(#k6_vd)"/></g>
+</svg>
+<text x="962.5" y="575" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="962.5" y="593" class="name">1120_senkrecht</text>
+<text x="962.5" y="614" class="mass">8 × 1120 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_1120_waagerecht">
+<rect x="1159" y="357" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="358" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="465" width="280" height="2" viewBox="0 0 1120 8" overflow="hidden">
+<defs><linearGradient id="k7_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="1120" height="1.5" fill="url(#k7_vd)"/>
+</svg>
+<text x="1342.5" y="575" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="1342.5" y="593" class="name">1120_waagerecht</text>
+<text x="1342.5" y="614" class="mass">1120 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_1160_senkrecht">
+<rect x="19" y="645" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="646" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="201.93" y="671.5" width="1.14" height="165" viewBox="0 0 8 1160" overflow="hidden">
+<defs><linearGradient id="k8_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="1160" height="1.5" fill="url(#k8_vd)"/></g>
+</svg>
+<text x="202.5" y="863" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="202.5" y="881" class="name">1160_senkrecht</text>
+<text x="202.5" y="902" class="mass">8 × 1160 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_1160_waagerecht">
+<rect x="399" y="645" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="646" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="753.03" width="280" height="1.93" viewBox="0 0 1160 8" overflow="hidden">
+<defs><linearGradient id="k9_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="1160" height="1.5" fill="url(#k9_vd)"/>
+</svg>
+<text x="582.5" y="863" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="582.5" y="881" class="name">1160_waagerecht</text>
+<text x="582.5" y="902" class="mass">1160 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_1200_senkrecht">
+<rect x="779" y="645" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="646" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="961.95" y="671.5" width="1.1" height="165" viewBox="0 0 8 1200" overflow="hidden">
+<defs><linearGradient id="k10_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="1200" height="1.5" fill="url(#k10_vd)"/></g>
+</svg>
+<text x="962.5" y="863" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="962.5" y="881" class="name">1200_senkrecht</text>
+<text x="962.5" y="902" class="mass">8 × 1200 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_1200_waagerecht">
+<rect x="1159" y="645" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="646" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="753.07" width="280" height="1.87" viewBox="0 0 1200 8" overflow="hidden">
+<defs><linearGradient id="k11_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="1200" height="1.5" fill="url(#k11_vd)"/>
+</svg>
+<text x="1342.5" y="863" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="1342.5" y="881" class="name">1200_waagerecht</text>
+<text x="1342.5" y="902" class="mass">1200 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_120_senkrecht">
+<rect x="19" y="933" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="934" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="197" y="959.5" width="11" height="165" viewBox="0 0 8 120" overflow="hidden">
+<defs><linearGradient id="k12_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="120" height="1.5" fill="url(#k12_vd)"/></g>
+</svg>
+<text x="202.5" y="1151" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="202.5" y="1169" class="name">120_senkrecht</text>
+<text x="202.5" y="1190" class="mass">8 × 120 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_120_waagerecht">
+<rect x="399" y="933" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="934" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="1032.67" width="280" height="18.67" viewBox="0 0 120 8" overflow="hidden">
+<defs><linearGradient id="k13_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="120" height="1.5" fill="url(#k13_vd)"/>
+</svg>
+<text x="582.5" y="1151" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="582.5" y="1169" class="name">120_waagerecht</text>
+<text x="582.5" y="1190" class="mass">120 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_1280_senkrecht">
+<rect x="779" y="933" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="934" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="961.98" y="959.5" width="1.03" height="165" viewBox="0 0 8 1280" overflow="hidden">
+<defs><linearGradient id="k14_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="1280" height="1.5" fill="url(#k14_vd)"/></g>
+</svg>
+<text x="962.5" y="1151" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="962.5" y="1169" class="name">1280_senkrecht</text>
+<text x="962.5" y="1190" class="mass">8 × 1280 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_1280_waagerecht">
+<rect x="1159" y="933" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="934" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="1041.12" width="280" height="1.75" viewBox="0 0 1280 8" overflow="hidden">
+<defs><linearGradient id="k15_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="1280" height="1.5" fill="url(#k15_vd)"/>
+</svg>
+<text x="1342.5" y="1151" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="1342.5" y="1169" class="name">1280_waagerecht</text>
+<text x="1342.5" y="1190" class="mass">1280 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_1440_senkrecht">
+<rect x="19" y="1221" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="1222" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="202.04" y="1247.5" width="0.92" height="165" viewBox="0 0 8 1440" overflow="hidden">
+<defs><linearGradient id="k16_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="1440" height="1.5" fill="url(#k16_vd)"/></g>
+</svg>
+<text x="202.5" y="1439" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="202.5" y="1457" class="name">1440_senkrecht</text>
+<text x="202.5" y="1478" class="mass">8 × 1440 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_1440_waagerecht">
+<rect x="399" y="1221" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="1222" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="1329.22" width="280" height="1.56" viewBox="0 0 1440 8" overflow="hidden">
+<defs><linearGradient id="k17_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="1440" height="1.5" fill="url(#k17_vd)"/>
+</svg>
+<text x="582.5" y="1439" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="582.5" y="1457" class="name">1440_waagerecht</text>
+<text x="582.5" y="1478" class="mass">1440 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_1600_senkrecht">
+<rect x="779" y="1221" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="1222" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="962.09" y="1247.5" width="0.82" height="165" viewBox="0 0 8 1600" overflow="hidden">
+<defs><linearGradient id="k18_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="1600" height="1.5" fill="url(#k18_vd)"/></g>
+</svg>
+<text x="962.5" y="1439" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="962.5" y="1457" class="name">1600_senkrecht</text>
+<text x="962.5" y="1478" class="mass">8 × 1600 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_1600_waagerecht">
+<rect x="1159" y="1221" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="1222" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="1329.3" width="280" height="1.4" viewBox="0 0 1600 8" overflow="hidden">
+<defs><linearGradient id="k19_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="1600" height="1.5" fill="url(#k19_vd)"/>
+</svg>
+<text x="1342.5" y="1439" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="1342.5" y="1457" class="name">1600_waagerecht</text>
+<text x="1342.5" y="1478" class="mass">1600 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_160_senkrecht">
+<rect x="19" y="1509" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="1510" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="198.38" y="1535.5" width="8.25" height="165" viewBox="0 0 8 160" overflow="hidden">
+<defs><linearGradient id="k20_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="160" height="1.5" fill="url(#k20_vd)"/></g>
+</svg>
+<text x="202.5" y="1727" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="202.5" y="1745" class="name">160_senkrecht</text>
+<text x="202.5" y="1766" class="mass">8 × 160 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_160_waagerecht">
+<rect x="399" y="1509" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="1510" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="1611" width="280" height="14" viewBox="0 0 160 8" overflow="hidden">
+<defs><linearGradient id="k21_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="160" height="1.5" fill="url(#k21_vd)"/>
+</svg>
+<text x="582.5" y="1727" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="582.5" y="1745" class="name">160_waagerecht</text>
+<text x="582.5" y="1766" class="mass">160 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_1920_senkrecht">
+<rect x="779" y="1509" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="1510" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="962.16" y="1535.5" width="0.69" height="165" viewBox="0 0 8 1920" overflow="hidden">
+<defs><linearGradient id="k22_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="1920" height="1.5" fill="url(#k22_vd)"/></g>
+</svg>
+<text x="962.5" y="1727" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="962.5" y="1745" class="name">1920_senkrecht</text>
+<text x="962.5" y="1766" class="mass">8 × 1920 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_1920_waagerecht">
+<rect x="1159" y="1509" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="1510" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="1617.42" width="280" height="1.17" viewBox="0 0 1920 8" overflow="hidden">
+<defs><linearGradient id="k23_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="1920" height="1.5" fill="url(#k23_vd)"/>
+</svg>
+<text x="1342.5" y="1727" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="1342.5" y="1745" class="name">1920_waagerecht</text>
+<text x="1342.5" y="1766" class="mass">1920 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_200_senkrecht">
+<rect x="19" y="1797" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="1798" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="199.2" y="1823.5" width="6.6" height="165" viewBox="0 0 8 200" overflow="hidden">
+<defs><linearGradient id="k24_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="200" height="1.5" fill="url(#k24_vd)"/></g>
+</svg>
+<text x="202.5" y="2015" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="202.5" y="2033" class="name">200_senkrecht</text>
+<text x="202.5" y="2054" class="mass">8 × 200 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_200_waagerecht">
+<rect x="399" y="1797" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="1798" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="1900.4" width="280" height="11.2" viewBox="0 0 200 8" overflow="hidden">
+<defs><linearGradient id="k25_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="200" height="1.5" fill="url(#k25_vd)"/>
+</svg>
+<text x="582.5" y="2015" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="582.5" y="2033" class="name">200_waagerecht</text>
+<text x="582.5" y="2054" class="mass">200 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_240_senkrecht">
+<rect x="779" y="1797" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="1798" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="959.75" y="1823.5" width="5.5" height="165" viewBox="0 0 8 240" overflow="hidden">
+<defs><linearGradient id="k26_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="240" height="1.5" fill="url(#k26_vd)"/></g>
+</svg>
+<text x="962.5" y="2015" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="962.5" y="2033" class="name">240_senkrecht</text>
+<text x="962.5" y="2054" class="mass">8 × 240 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_240_waagerecht">
+<rect x="1159" y="1797" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="1798" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="1901.33" width="280" height="9.33" viewBox="0 0 240 8" overflow="hidden">
+<defs><linearGradient id="k27_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="240" height="1.5" fill="url(#k27_vd)"/>
+</svg>
+<text x="1342.5" y="2015" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="1342.5" y="2033" class="name">240_waagerecht</text>
+<text x="1342.5" y="2054" class="mass">240 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_280_senkrecht">
+<rect x="19" y="2085" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="2086" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="200.14" y="2111.5" width="4.71" height="165" viewBox="0 0 8 280" overflow="hidden">
+<defs><linearGradient id="k28_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="280" height="1.5" fill="url(#k28_vd)"/></g>
+</svg>
+<text x="202.5" y="2303" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="202.5" y="2321" class="name">280_senkrecht</text>
+<text x="202.5" y="2342" class="mass">8 × 280 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_280_waagerecht">
+<rect x="399" y="2085" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="2086" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="2190" width="280" height="8" viewBox="0 0 280 8" overflow="hidden">
+<defs><linearGradient id="k29_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="280" height="1.5" fill="url(#k29_vd)"/>
+</svg>
+<text x="582.5" y="2303" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="582.5" y="2321" class="name">280_waagerecht</text>
+<text x="582.5" y="2342" class="mass">280 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_320_senkrecht">
+<rect x="779" y="2085" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="2086" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="960.44" y="2111.5" width="4.12" height="165" viewBox="0 0 8 320" overflow="hidden">
+<defs><linearGradient id="k30_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="320" height="1.5" fill="url(#k30_vd)"/></g>
+</svg>
+<text x="962.5" y="2303" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="962.5" y="2321" class="name">320_senkrecht</text>
+<text x="962.5" y="2342" class="mass">8 × 320 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_320_waagerecht">
+<rect x="1159" y="2085" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="2086" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="2190.5" width="280" height="7" viewBox="0 0 320 8" overflow="hidden">
+<defs><linearGradient id="k31_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="320" height="1.5" fill="url(#k31_vd)"/>
+</svg>
+<text x="1342.5" y="2303" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="1342.5" y="2321" class="name">320_waagerecht</text>
+<text x="1342.5" y="2342" class="mass">320 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_360_senkrecht">
+<rect x="19" y="2373" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="2374" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="200.67" y="2399.5" width="3.67" height="165" viewBox="0 0 8 360" overflow="hidden">
+<defs><linearGradient id="k32_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="360" height="1.5" fill="url(#k32_vd)"/></g>
+</svg>
+<text x="202.5" y="2591" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="202.5" y="2609" class="name">360_senkrecht</text>
+<text x="202.5" y="2630" class="mass">8 × 360 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_360_waagerecht">
+<rect x="399" y="2373" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="2374" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="2478.89" width="280" height="6.22" viewBox="0 0 360 8" overflow="hidden">
+<defs><linearGradient id="k33_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="360" height="1.5" fill="url(#k33_vd)"/>
+</svg>
+<text x="582.5" y="2591" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="582.5" y="2609" class="name">360_waagerecht</text>
+<text x="582.5" y="2630" class="mass">360 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_400_senkrecht">
+<rect x="779" y="2373" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="2374" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="960.85" y="2399.5" width="3.3" height="165" viewBox="0 0 8 400" overflow="hidden">
+<defs><linearGradient id="k34_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="400" height="1.5" fill="url(#k34_vd)"/></g>
+</svg>
+<text x="962.5" y="2591" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="962.5" y="2609" class="name">400_senkrecht</text>
+<text x="962.5" y="2630" class="mass">8 × 400 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_400_waagerecht">
+<rect x="1159" y="2373" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="2374" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="2479.2" width="280" height="5.6" viewBox="0 0 400 8" overflow="hidden">
+<defs><linearGradient id="k35_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="400" height="1.5" fill="url(#k35_vd)"/>
+</svg>
+<text x="1342.5" y="2591" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="1342.5" y="2609" class="name">400_waagerecht</text>
+<text x="1342.5" y="2630" class="mass">400 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_40_senkrecht">
+<rect x="19" y="2661" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="2662" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="190.5" y="2710" width="24" height="120" viewBox="0 0 8 40" overflow="hidden">
+<defs><linearGradient id="k36_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="40" height="1.5" fill="url(#k36_vd)"/></g>
+</svg>
+<text x="202.5" y="2879" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="202.5" y="2897" class="name">40_senkrecht</text>
+<text x="202.5" y="2918" class="mass">8 × 40 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_40_waagerecht">
+<rect x="399" y="2661" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="2662" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="522.5" y="2758" width="120" height="24" viewBox="0 0 40 8" overflow="hidden">
+<defs><linearGradient id="k37_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="40" height="1.5" fill="url(#k37_vd)"/>
+</svg>
+<text x="582.5" y="2879" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="582.5" y="2897" class="name">40_waagerecht</text>
+<text x="582.5" y="2918" class="mass">40 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_440_senkrecht">
+<rect x="779" y="2661" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="2662" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="961" y="2687.5" width="3" height="165" viewBox="0 0 8 440" overflow="hidden">
+<defs><linearGradient id="k38_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="440" height="1.5" fill="url(#k38_vd)"/></g>
+</svg>
+<text x="962.5" y="2879" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="962.5" y="2897" class="name">440_senkrecht</text>
+<text x="962.5" y="2918" class="mass">8 × 440 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_440_waagerecht">
+<rect x="1159" y="2661" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="2662" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="2767.45" width="280" height="5.09" viewBox="0 0 440 8" overflow="hidden">
+<defs><linearGradient id="k39_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="440" height="1.5" fill="url(#k39_vd)"/>
+</svg>
+<text x="1342.5" y="2879" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="1342.5" y="2897" class="name">440_waagerecht</text>
+<text x="1342.5" y="2918" class="mass">440 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_480_senkrecht">
+<rect x="19" y="2949" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="2950" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="201.12" y="2975.5" width="2.75" height="165" viewBox="0 0 8 480" overflow="hidden">
+<defs><linearGradient id="k40_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="480" height="1.5" fill="url(#k40_vd)"/></g>
+</svg>
+<text x="202.5" y="3167" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="202.5" y="3185" class="name">480_senkrecht</text>
+<text x="202.5" y="3206" class="mass">8 × 480 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_480_waagerecht">
+<rect x="399" y="2949" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="2950" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="3055.67" width="280" height="4.67" viewBox="0 0 480 8" overflow="hidden">
+<defs><linearGradient id="k41_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="480" height="1.5" fill="url(#k41_vd)"/>
+</svg>
+<text x="582.5" y="3167" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="582.5" y="3185" class="name">480_waagerecht</text>
+<text x="582.5" y="3206" class="mass">480 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_520_senkrecht">
+<rect x="779" y="2949" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="2950" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="961.23" y="2975.5" width="2.54" height="165" viewBox="0 0 8 520" overflow="hidden">
+<defs><linearGradient id="k42_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="520" height="1.5" fill="url(#k42_vd)"/></g>
+</svg>
+<text x="962.5" y="3167" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="962.5" y="3185" class="name">520_senkrecht</text>
+<text x="962.5" y="3206" class="mass">8 × 520 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_520_waagerecht">
+<rect x="1159" y="2949" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="2950" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="3055.85" width="280" height="4.31" viewBox="0 0 520 8" overflow="hidden">
+<defs><linearGradient id="k43_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="520" height="1.5" fill="url(#k43_vd)"/>
+</svg>
+<text x="1342.5" y="3167" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="1342.5" y="3185" class="name">520_waagerecht</text>
+<text x="1342.5" y="3206" class="mass">520 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_560_senkrecht">
+<rect x="19" y="3237" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="3238" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="201.32" y="3263.5" width="2.36" height="165" viewBox="0 0 8 560" overflow="hidden">
+<defs><linearGradient id="k44_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="560" height="1.5" fill="url(#k44_vd)"/></g>
+</svg>
+<text x="202.5" y="3455" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="202.5" y="3473" class="name">560_senkrecht</text>
+<text x="202.5" y="3494" class="mass">8 × 560 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_560_waagerecht">
+<rect x="399" y="3237" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="3238" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="3344" width="280" height="4" viewBox="0 0 560 8" overflow="hidden">
+<defs><linearGradient id="k45_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="560" height="1.5" fill="url(#k45_vd)"/>
+</svg>
+<text x="582.5" y="3455" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="582.5" y="3473" class="name">560_waagerecht</text>
+<text x="582.5" y="3494" class="mass">560 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_600_senkrecht">
+<rect x="779" y="3237" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="3238" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="961.4" y="3263.5" width="2.2" height="165" viewBox="0 0 8 600" overflow="hidden">
+<defs><linearGradient id="k46_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="600" height="1.5" fill="url(#k46_vd)"/></g>
+</svg>
+<text x="962.5" y="3455" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="962.5" y="3473" class="name">600_senkrecht</text>
+<text x="962.5" y="3494" class="mass">8 × 600 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_600_waagerecht">
+<rect x="1159" y="3237" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="3238" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="3344.13" width="280" height="3.73" viewBox="0 0 600 8" overflow="hidden">
+<defs><linearGradient id="k47_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="600" height="1.5" fill="url(#k47_vd)"/>
+</svg>
+<text x="1342.5" y="3455" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="1342.5" y="3473" class="name">600_waagerecht</text>
+<text x="1342.5" y="3494" class="mass">600 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_640_senkrecht">
+<rect x="19" y="3525" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="3526" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="201.47" y="3551.5" width="2.06" height="165" viewBox="0 0 8 640" overflow="hidden">
+<defs><linearGradient id="k48_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="640" height="1.5" fill="url(#k48_vd)"/></g>
+</svg>
+<text x="202.5" y="3743" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="202.5" y="3761" class="name">640_senkrecht</text>
+<text x="202.5" y="3782" class="mass">8 × 640 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_640_waagerecht">
+<rect x="399" y="3525" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="3526" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="3632.25" width="280" height="3.5" viewBox="0 0 640 8" overflow="hidden">
+<defs><linearGradient id="k49_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="640" height="1.5" fill="url(#k49_vd)"/>
+</svg>
+<text x="582.5" y="3743" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="582.5" y="3761" class="name">640_waagerecht</text>
+<text x="582.5" y="3782" class="mass">640 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_680_senkrecht">
+<rect x="779" y="3525" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="3526" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="961.53" y="3551.5" width="1.94" height="165" viewBox="0 0 8 680" overflow="hidden">
+<defs><linearGradient id="k50_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="680" height="1.5" fill="url(#k50_vd)"/></g>
+</svg>
+<text x="962.5" y="3743" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="962.5" y="3761" class="name">680_senkrecht</text>
+<text x="962.5" y="3782" class="mass">8 × 680 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_680_waagerecht">
+<rect x="1159" y="3525" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="3526" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="3632.35" width="280" height="3.29" viewBox="0 0 680 8" overflow="hidden">
+<defs><linearGradient id="k51_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="680" height="1.5" fill="url(#k51_vd)"/>
+</svg>
+<text x="1342.5" y="3743" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="1342.5" y="3761" class="name">680_waagerecht</text>
+<text x="1342.5" y="3782" class="mass">680 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_720_senkrecht">
+<rect x="19" y="3813" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="3814" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="201.58" y="3839.5" width="1.83" height="165" viewBox="0 0 8 720" overflow="hidden">
+<defs><linearGradient id="k52_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="720" height="1.5" fill="url(#k52_vd)"/></g>
+</svg>
+<text x="202.5" y="4031" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="202.5" y="4049" class="name">720_senkrecht</text>
+<text x="202.5" y="4070" class="mass">8 × 720 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_720_waagerecht">
+<rect x="399" y="3813" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="3814" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="3920.44" width="280" height="3.11" viewBox="0 0 720 8" overflow="hidden">
+<defs><linearGradient id="k53_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="720" height="1.5" fill="url(#k53_vd)"/>
+</svg>
+<text x="582.5" y="4031" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="582.5" y="4049" class="name">720_waagerecht</text>
+<text x="582.5" y="4070" class="mass">720 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_760_senkrecht">
+<rect x="779" y="3813" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="3814" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="961.63" y="3839.5" width="1.74" height="165" viewBox="0 0 8 760" overflow="hidden">
+<defs><linearGradient id="k54_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="760" height="1.5" fill="url(#k54_vd)"/></g>
+</svg>
+<text x="962.5" y="4031" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="962.5" y="4049" class="name">760_senkrecht</text>
+<text x="962.5" y="4070" class="mass">8 × 760 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_760_waagerecht">
+<rect x="1159" y="3813" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="3814" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="3920.53" width="280" height="2.95" viewBox="0 0 760 8" overflow="hidden">
+<defs><linearGradient id="k55_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="760" height="1.5" fill="url(#k55_vd)"/>
+</svg>
+<text x="1342.5" y="4031" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="1342.5" y="4049" class="name">760_waagerecht</text>
+<text x="1342.5" y="4070" class="mass">760 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_800_senkrecht">
+<rect x="19" y="4101" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="4102" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="201.68" y="4127.5" width="1.65" height="165" viewBox="0 0 8 800" overflow="hidden">
+<defs><linearGradient id="k56_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="800" height="1.5" fill="url(#k56_vd)"/></g>
+</svg>
+<text x="202.5" y="4319" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="202.5" y="4337" class="name">800_senkrecht</text>
+<text x="202.5" y="4358" class="mass">8 × 800 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_800_waagerecht">
+<rect x="399" y="4101" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="4102" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="4208.6" width="280" height="2.8" viewBox="0 0 800 8" overflow="hidden">
+<defs><linearGradient id="k57_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="800" height="1.5" fill="url(#k57_vd)"/>
+</svg>
+<text x="582.5" y="4319" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="582.5" y="4337" class="name">800_waagerecht</text>
+<text x="582.5" y="4358" class="mass">800 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_80_senkrecht">
+<rect x="779" y="4101" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="4102" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="954.25" y="4127.5" width="16.5" height="165" viewBox="0 0 8 80" overflow="hidden">
+<defs><linearGradient id="k58_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="80" height="1.5" fill="url(#k58_vd)"/></g>
+</svg>
+<text x="962.5" y="4319" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="962.5" y="4337" class="name">80_senkrecht</text>
+<text x="962.5" y="4358" class="mass">8 × 80 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_80_waagerecht">
+<rect x="1159" y="4101" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="4102" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1222.5" y="4198" width="240" height="24" viewBox="0 0 80 8" overflow="hidden">
+<defs><linearGradient id="k59_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="80" height="1.5" fill="url(#k59_vd)"/>
+</svg>
+<text x="1342.5" y="4319" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="1342.5" y="4337" class="name">80_waagerecht</text>
+<text x="1342.5" y="4358" class="mass">80 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_840_senkrecht">
+<rect x="19" y="4389" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="4390" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="201.71" y="4415.5" width="1.57" height="165" viewBox="0 0 8 840" overflow="hidden">
+<defs><linearGradient id="k60_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="840" height="1.5" fill="url(#k60_vd)"/></g>
+</svg>
+<text x="202.5" y="4607" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="202.5" y="4625" class="name">840_senkrecht</text>
+<text x="202.5" y="4646" class="mass">8 × 840 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_840_waagerecht">
+<rect x="399" y="4389" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="4390" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="4496.67" width="280" height="2.67" viewBox="0 0 840 8" overflow="hidden">
+<defs><linearGradient id="k61_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="840" height="1.5" fill="url(#k61_vd)"/>
+</svg>
+<text x="582.5" y="4607" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="582.5" y="4625" class="name">840_waagerecht</text>
+<text x="582.5" y="4646" class="mass">840 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_880_senkrecht">
+<rect x="779" y="4389" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="4390" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="961.75" y="4415.5" width="1.5" height="165" viewBox="0 0 8 880" overflow="hidden">
+<defs><linearGradient id="k62_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="880" height="1.5" fill="url(#k62_vd)"/></g>
+</svg>
+<text x="962.5" y="4607" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="962.5" y="4625" class="name">880_senkrecht</text>
+<text x="962.5" y="4646" class="mass">8 × 880 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_880_waagerecht">
+<rect x="1159" y="4389" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="4390" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="4496.73" width="280" height="2.55" viewBox="0 0 880 8" overflow="hidden">
+<defs><linearGradient id="k63_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="880" height="1.5" fill="url(#k63_vd)"/>
+</svg>
+<text x="1342.5" y="4607" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="1342.5" y="4625" class="name">880_waagerecht</text>
+<text x="1342.5" y="4646" class="mass">880 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_920_senkrecht">
+<rect x="19" y="4677" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="4678" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="201.78" y="4703.5" width="1.43" height="165" viewBox="0 0 8 920" overflow="hidden">
+<defs><linearGradient id="k64_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="920" height="1.5" fill="url(#k64_vd)"/></g>
+</svg>
+<text x="202.5" y="4895" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="202.5" y="4913" class="name">920_senkrecht</text>
+<text x="202.5" y="4934" class="mass">8 × 920 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_920_waagerecht">
+<rect x="399" y="4677" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="4678" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="442.5" y="4784.78" width="280" height="2.43" viewBox="0 0 920 8" overflow="hidden">
+<defs><linearGradient id="k65_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="920" height="1.5" fill="url(#k65_vd)"/>
+</svg>
+<text x="582.5" y="4895" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="582.5" y="4913" class="name">920_waagerecht</text>
+<text x="582.5" y="4934" class="mass">920 × 8 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_960_senkrecht">
+<rect x="779" y="4677" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="4678" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="961.81" y="4703.5" width="1.38" height="165" viewBox="0 0 8 960" overflow="hidden">
+<defs><linearGradient id="k66_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><g transform="matrix(0 1 1 0 0 0)"><rect x="0" y="3.25" width="960" height="1.5" fill="url(#k66_vd)"/></g>
+</svg>
+<text x="962.5" y="4895" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="962.5" y="4913" class="name">960_senkrecht</text>
+<text x="962.5" y="4934" class="mass">8 × 960 px</text>
+</g>
+<g id="Trennlinie_VerlaufDunkel_960_waagerecht">
+<rect x="1159" y="4677" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="4678" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1202.5" y="4784.83" width="280" height="2.33" viewBox="0 0 960 8" overflow="hidden">
+<defs><linearGradient id="k67_vd" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4D4D4D" stop-opacity="0"/><stop offset="0.12" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="0.88" stop-color="#4D4D4D" stop-opacity="0.5"/><stop offset="1" stop-color="#4D4D4D" stop-opacity="0"/></linearGradient></defs><rect x="0" y="3.25" width="960" height="1.5" fill="url(#k67_vd)"/>
+</svg>
+<text x="1342.5" y="4895" class="name">Trennlinie_VerlaufDunkel</text>
+<text x="1342.5" y="4913" class="name">960_waagerecht</text>
+<text x="1342.5" y="4934" class="mass">960 × 8 px</text>
+</g>
+</svg>

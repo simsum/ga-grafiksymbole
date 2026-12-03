@@ -80,6 +80,12 @@ Zum optischen Gliedern einer Px-Seite, z. B. Bereich Wärmepumpe | Bereich Puffe
 - Variante Karten: `Hintergrund_hell_1920x1080` + `Titelband_dunkel_1920x54` (wie `Kopfzeile_dunkel`, frei skalierbar) + je Kategorie eine `Karte_Kopfzeile_<B>x<H>` (Breite 240/300, Höhe 300/400/500/600/800; Kopfstreifen 30 px für die Überschrift, Inhalt ab y = 40). Neue Kategorie = weitere Karte daneben oder darunter.
 - Variante Rahmen: `Hintergrund_Rahmen_dunkel_<B>x<H>` (1920 × 1080, 1280 × 800, 1024 × 768; Titel oben im 50-px-Streifen, helle Arbeitsfläche ab x = 14, y = 50) + Kategorie-Reiter `Reiter_<farbe>_<B>` (28 px hoch, Breite 160/200/240; Farben gruen, blau, orange, rot, gelb, grau) + Spaltentrenner `Trennlinie_gestrichelt_<L>_senkrecht`.
 
+**Raster für seitenverhältnistreu skalierende Displays** (z. B. LOYTEC LWEB/LVIS): Dort lässt sich eine Grafik nur proportional skalieren, Linienstärke, Eckenradius und Strichmuster wachsen mit. Darum das passende Format direkt aus den Untergruppen wählen:
+
+- `trennlinien_<design>/Trennlinie_<Design>_<Länge>_{waagerecht,senkrecht}` (Ordner klein geschrieben, z. B. `trennlinien_rilleverlauf/`): alle 8 Designs in den Längen 40 … 1200 in 40er-Schritten sowie 1280, 1440, 1600, 1920; weiterhin 8 px stark.
+- `flaechen_hell/Bereich_hell_<B>x<H>`, `flaechen_dunkel/Bereich_dunkel_<B>x<H>`: Breite und Höhe je 100 … 600 in 50er-Schritten sowie 700, 800, 1000, 1200, alle Kombinationen (225 Formate je Art); Ecken r = 10, Rand 1,2 px.
+- Die bisherigen Dateien direkt in `bereiche/` bleiben unverändert für bestehende Seiten erhalten; gleich große Dateien im Raster sind identisch.
+
 - Erzeugt mit `tools/bereiche.py`.
 
 ### Kopfzeilen (`symbole/allgemein/kopfzeilen/`)

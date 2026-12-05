@@ -433,6 +433,13 @@ Einzelne Flanschanschlüsse zum Anlegen an Geräte oder Leitungen, alle 24 × 24
 - `_normal`: hellgrau, Taster und Schaltzeichen als dunkelgrauer Umriss, Kontakt geschlossen, statisch. `_ausgeloest`: rot, Füllung pulsiert (0,6 s), Taster farbig (gelber Ring, roter Knopf, weißes Schaltzeichen, Kontakt offen), Alarmwellen blinken (2 Hz).
 - Umschalten über Boolean-Binding auf `image`. Erzeugt mit `tools/heizungsnotschalter.py`.
 
+### Rücklaufbegrenzung (`symbole/anzeigen/ruecklaufbegrenzung/`)
+
+- Für einen Bool „Rücklaufbegrenzung aktiv“ (z. B. Vorlaufregelung, deren Ventilöffnung ein gegenläufiger Regler bei zu warmem Rücklauf nach oben begrenzt). Beide Teile zusammen lesen sich als „Rücklauf zu warm, darum Ventil gedeckelt“.
+- `Ruecklaufbegrenzung_Fuehler_{links,rechts,oben,unten}_{aus,aktiv}`: Rücklauf-Temperaturfühler im Format der bestehenden Fühler, 35 × 20 bzw. 20 × 35, kurze graue Leitung (Lage = Anschlussseite), Kreis r = 8,4 mit „T“. `_aus` wie ein normaler Fühler (`#F2F2F2`, Kontur `#808080`, „T“ `#666666`). `_aktiv`: orange Füllung (`#FFD29A` → `#E8861E`, Rücklauf-Orange) pulsiert weich (1,4 s), Rand und Leitung bleiben grau, „T“ weiß.
+- `Ruecklaufbegrenzung_Ventil_{aus,aktiv}`: 20 × 20, gleicher Kreis, darin ein Pfeil nach oben gegen einen Anschlag (Ventilhub oben begrenzt). Zum Danebenlegen am M-Antrieb oder Stellwert. `_aus` grau (oder per `visible` ausblenden), `_aktiv` orange, pulsiert wie der Fühler. Dazu `Ruecklaufbegrenzung_Ventil_leer`: leer und transparent, ebenfalls 20 × 20, für ein Boolean-Binding `leer`/`aktiv`, wenn im Normalzustand nichts zu sehen sein soll.
+- Umschalten über Boolean-Binding auf `image`. Erzeugt mit `tools/ruecklaufbegrenzung.py`.
+
 ### Außenwerte (`symbole/anzeigen/aussenwerte/`)
 
 - Kleine Symbole links vor den Wertfeldern für Außentemperatur (Thermometer) und Außenfeuchte (Tropfen). Statisch, ohne `clipPath`.

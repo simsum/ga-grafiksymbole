@@ -16,6 +16,7 @@ werden („Rücklauf zu warm, darum Ventil gedeckelt“):
       (= Ventilhub oben gedeckelt). Zum Platzieren neben dem M-Antrieb oder dem Stellwert.
       _aus     grau wie der Fühler (oder in Niagara per visible ausblenden)
       _aktiv   orange, pulsiert gleich wie der Fühler
+      _leer    leer und transparent, gleiche Größe (Normalzustand ohne Anzeige, per image-Binding)
 
 Orange = Rücklauffarbe der Flansche (#F29A38), nach unten dunkler. Text als Pfad (Arial-„T“).
 Aufruf: python tools/ruecklaufbegrenzung.py
@@ -94,6 +95,8 @@ def main() -> None:
         for lage in LAGEN:
             schreiben(f"Ruecklaufbegrenzung_Fuehler_{lage}_{zustand}.svg", fuehler(lage, zustand))
         schreiben(f"Ruecklaufbegrenzung_Ventil_{zustand}.svg", ventil(zustand))
+    schreiben("Ruecklaufbegrenzung_Ventil_leer.svg", rahmen(20, 20, "Ventilhub begrenzt, leer (keine Anzeige)",
+                                                     '<rect width="20" height="20" fill="none"/>'))
 
 
 if __name__ == "__main__":

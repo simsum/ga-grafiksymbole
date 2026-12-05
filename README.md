@@ -43,7 +43,7 @@ symbole/                 nur SVG-Dateien, immer in symbole/<Fachbereich>/<Gruppe
     freigabe/            Freigabe / keine Freigabe, 24 × 24, fünf Varianten, Haken und Ein auch gedrückt
     alarm/               Brandalarm (normal, Alarm), Heizungs-Notschalter (normal, ausgelöst)
     aussenwerte/         Thermometer und Tropfen vor Außentemperatur und -feuchte (grau, flach, plastisch, zustandsabhängig)
-    ruecklaufbegrenzung/ Rücklaufbegrenzung aktiv: Rücklauffühler (35 × 20, 4 Lagen) und Ventilhub-Badge (20 × 20), je aus/aktiv
+    ruecklaufbegrenzung/ Rücklaufbegrenzung aktiv: Rücklauffühler (35 × 20, 4 Lagen) und Ventilhub-Badge (20 × 20), je aus/aktiv, Badge auch leer
   fun/                   Verspielte Cartoon-Symbole, animiert, Gruppen wie in der Hauptstruktur
     anzeigen/            Außentemperatur, -feuchte, CO₂; Tageszeit, Sonnenauf-/-untergang, Wochenende, Sommer-/Winterzeit, Jahreszeit, Kalenderwoche, Erdbahn, Silvester
     hydraulik/pumpen/    Fun-Pumpen

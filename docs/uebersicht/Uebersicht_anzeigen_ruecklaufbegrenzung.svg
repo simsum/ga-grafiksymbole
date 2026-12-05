@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="954" viewBox="0 0 1560 954">
+<title>symbole/anzeigen/ruecklaufbegrenzung: 10 Symbole</title>
+<style>text{font-family:Segoe UI, Arial, Helvetica, sans-serif}.name{font-size:15px;font-weight:700;fill:#20242A;text-anchor:middle}.mass{font-size:12px;fill:#69727A;text-anchor:middle}</style>
+<rect width="1560" height="954" fill="#F4F5F7"/>
+<text x="20" y="42" font-size="26" font-weight="700" fill="#30343A">symbole/anzeigen/ruecklaufbegrenzung</text>
+<text x="1540" y="42" font-size="16" fill="#69727A" text-anchor="end">10 Symbole</text>
+<g id="Ruecklaufbegrenzung_Fuehler_links_aktiv">
+<rect x="19" y="69" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="70" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="150" y="148" width="105" height="60" viewBox="0 0 35 20" overflow="hidden">
+<title>Rücklauffühler, Anschluss links, Rücklaufbegrenzung aktiv</title>
+  <path d="M0,10 L16.6,10" fill="none" stroke="#808080" stroke-width="1.2"/><defs><linearGradient id="k0_gR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD29A"/><stop offset="1" stop-color="#E8861E"/></linearGradient></defs><g><animate attributeName="opacity" values="1;0.45;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><circle cx="25" cy="10" r="8.4" fill="url(#k0_gR)"/></g><circle cx="25" cy="10" r="8.4" fill="none" stroke="#808080" stroke-width="1.2"/><path transform="translate(0,0)" d="M25.65 6.43V15H24.35V6.43H21.04V5.37H28.95V6.43Z" fill="#FFFFFF"/>
+</svg>
+<text x="202.5" y="287" class="name">Ruecklaufbegrenzung</text>
+<text x="202.5" y="305" class="name">Fuehler_links_aktiv</text>
+<text x="202.5" y="326" class="mass">35 × 20 px</text>
+</g>
+<g id="Ruecklaufbegrenzung_Fuehler_links_aus">
+<rect x="399" y="69" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="70" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="530" y="148" width="105" height="60" viewBox="0 0 35 20" overflow="hidden">
+<title>Rücklauffühler, Anschluss links, Normal</title>
+  <path d="M0,10 L16.6,10" fill="none" stroke="#808080" stroke-width="1.2"/><circle cx="25" cy="10" r="8.4" fill="#F2F2F2" stroke="#808080" stroke-width="1.2"/><path transform="translate(0,0)" d="M25.65 6.43V15H24.35V6.43H21.04V5.37H28.95V6.43Z" fill="#666666"/>
+</svg>
+<text x="582.5" y="287" class="name">Ruecklaufbegrenzung</text>
+<text x="582.5" y="305" class="name">Fuehler_links_aus</text>
+<text x="582.5" y="326" class="mass">35 × 20 px</text>
+</g>
+<g id="Ruecklaufbegrenzung_Fuehler_oben_aktiv">
+<rect x="779" y="69" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="70" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="932.5" y="125.5" width="60" height="105" viewBox="0 0 20 35" overflow="hidden">
+<title>Rücklauffühler, Anschluss oben, Rücklaufbegrenzung aktiv</title>
+  <path d="M10,0 L10,16.6" fill="none" stroke="#808080" stroke-width="1.2"/><defs><linearGradient id="k2_gR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD29A"/><stop offset="1" stop-color="#E8861E"/></linearGradient></defs><g><animate attributeName="opacity" values="1;0.45;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><circle cx="10" cy="25" r="8.4" fill="url(#k2_gR)"/></g><circle cx="10" cy="25" r="8.4" fill="none" stroke="#808080" stroke-width="1.2"/><path transform="translate(-15,15)" d="M25.65 6.43V15H24.35V6.43H21.04V5.37H28.95V6.43Z" fill="#FFFFFF"/>
+</svg>
+<text x="962.5" y="287" class="name">Ruecklaufbegrenzung</text>
+<text x="962.5" y="305" class="name">Fuehler_oben_aktiv</text>
+<text x="962.5" y="326" class="mass">20 × 35 px</text>
+</g>
+<g id="Ruecklaufbegrenzung_Fuehler_oben_aus">
+<rect x="1159" y="69" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="70" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1312.5" y="125.5" width="60" height="105" viewBox="0 0 20 35" overflow="hidden">
+<title>Rücklauffühler, Anschluss oben, Normal</title>
+  <path d="M10,0 L10,16.6" fill="none" stroke="#808080" stroke-width="1.2"/><circle cx="10" cy="25" r="8.4" fill="#F2F2F2" stroke="#808080" stroke-width="1.2"/><path transform="translate(-15,15)" d="M25.65 6.43V15H24.35V6.43H21.04V5.37H28.95V6.43Z" fill="#666666"/>
+</svg>
+<text x="1342.5" y="287" class="name">Ruecklaufbegrenzung</text>
+<text x="1342.5" y="305" class="name">Fuehler_oben_aus</text>
+<text x="1342.5" y="326" class="mass">20 × 35 px</text>
+</g>
+<g id="Ruecklaufbegrenzung_Fuehler_rechts_aktiv">
+<rect x="19" y="357" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="358" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="150" y="436" width="105" height="60" viewBox="0 0 35 20" overflow="hidden">
+<title>Rücklauffühler, Anschluss rechts, Rücklaufbegrenzung aktiv</title>
+  <path d="M35,10 L18.4,10" fill="none" stroke="#808080" stroke-width="1.2"/><defs><linearGradient id="k4_gR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD29A"/><stop offset="1" stop-color="#E8861E"/></linearGradient></defs><g><animate attributeName="opacity" values="1;0.45;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><circle cx="10" cy="10" r="8.4" fill="url(#k4_gR)"/></g><circle cx="10" cy="10" r="8.4" fill="none" stroke="#808080" stroke-width="1.2"/><path transform="translate(-15,0)" d="M25.65 6.43V15H24.35V6.43H21.04V5.37H28.95V6.43Z" fill="#FFFFFF"/>
+</svg>
+<text x="202.5" y="575" class="name">Ruecklaufbegrenzung</text>
+<text x="202.5" y="593" class="name">Fuehler_rechts_aktiv</text>
+<text x="202.5" y="614" class="mass">35 × 20 px</text>
+</g>
+<g id="Ruecklaufbegrenzung_Fuehler_rechts_aus">
+<rect x="399" y="357" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="358" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="530" y="436" width="105" height="60" viewBox="0 0 35 20" overflow="hidden">
+<title>Rücklauffühler, Anschluss rechts, Normal</title>
+  <path d="M35,10 L18.4,10" fill="none" stroke="#808080" stroke-width="1.2"/><circle cx="10" cy="10" r="8.4" fill="#F2F2F2" stroke="#808080" stroke-width="1.2"/><path transform="translate(-15,0)" d="M25.65 6.43V15H24.35V6.43H21.04V5.37H28.95V6.43Z" fill="#666666"/>
+</svg>
+<text x="582.5" y="575" class="name">Ruecklaufbegrenzung</text>
+<text x="582.5" y="593" class="name">Fuehler_rechts_aus</text>
+<text x="582.5" y="614" class="mass">35 × 20 px</text>
+</g>
+<g id="Ruecklaufbegrenzung_Fuehler_unten_aktiv">
+<rect x="779" y="357" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="358" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="932.5" y="413.5" width="60" height="105" viewBox="0 0 20 35" overflow="hidden">
+<title>Rücklauffühler, Anschluss unten, Rücklaufbegrenzung aktiv</title>
+  <path d="M10,35 L10,18.4" fill="none" stroke="#808080" stroke-width="1.2"/><defs><linearGradient id="k6_gR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD29A"/><stop offset="1" stop-color="#E8861E"/></linearGradient></defs><g><animate attributeName="opacity" values="1;0.45;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><circle cx="10" cy="10" r="8.4" fill="url(#k6_gR)"/></g><circle cx="10" cy="10" r="8.4" fill="none" stroke="#808080" stroke-width="1.2"/><path transform="translate(-15,0)" d="M25.65 6.43V15H24.35V6.43H21.04V5.37H28.95V6.43Z" fill="#FFFFFF"/>
+</svg>
+<text x="962.5" y="575" class="name">Ruecklaufbegrenzung</text>
+<text x="962.5" y="593" class="name">Fuehler_unten_aktiv</text>
+<text x="962.5" y="614" class="mass">20 × 35 px</text>
+</g>
+<g id="Ruecklaufbegrenzung_Fuehler_unten_aus">
+<rect x="1159" y="357" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="358" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1312.5" y="413.5" width="60" height="105" viewBox="0 0 20 35" overflow="hidden">
+<title>Rücklauffühler, Anschluss unten, Normal</title>
+  <path d="M10,35 L10,18.4" fill="none" stroke="#808080" stroke-width="1.2"/><circle cx="10" cy="10" r="8.4" fill="#F2F2F2" stroke="#808080" stroke-width="1.2"/><path transform="translate(-15,0)" d="M25.65 6.43V15H24.35V6.43H21.04V5.37H28.95V6.43Z" fill="#666666"/>
+</svg>
+<text x="1342.5" y="575" class="name">Ruecklaufbegrenzung</text>
+<text x="1342.5" y="593" class="name">Fuehler_unten_aus</text>
+<text x="1342.5" y="614" class="mass">20 × 35 px</text>
+</g>
+<g id="Ruecklaufbegrenzung_Ventil_aktiv">
+<rect x="19" y="645" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="646" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="172.5" y="724" width="60" height="60" viewBox="0 0 20 20" overflow="hidden">
+<title>Ventilhub begrenzt, Rücklaufbegrenzung aktiv</title>
+  <defs><linearGradient id="k8_gR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD29A"/><stop offset="1" stop-color="#E8861E"/></linearGradient></defs><g><animate attributeName="opacity" values="1;0.45;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><circle cx="10" cy="10" r="8.4" fill="url(#k8_gR)"/></g><circle cx="10" cy="10" r="8.4" fill="none" stroke="#808080" stroke-width="1.2"/><path d="M5.6,5.6 H14.4" stroke="#FFFFFF" stroke-width="1.6"/><path d="M10,15.4 V9.6" stroke="#FFFFFF" stroke-width="1.4"/><path d="M10,6.6 L7.1,10 H12.9 Z" fill="#FFFFFF"/>
+</svg>
+<text x="202.5" y="863" class="name">Ruecklaufbegrenzung</text>
+<text x="202.5" y="881" class="name">Ventil_aktiv</text>
+<text x="202.5" y="902" class="mass">20 × 20 px</text>
+</g>
+<g id="Ruecklaufbegrenzung_Ventil_aus">
+<rect x="399" y="645" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="646" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="552.5" y="724" width="60" height="60" viewBox="0 0 20 20" overflow="hidden">
+<title>Ventilhub begrenzt, Normal</title>
+  <circle cx="10" cy="10" r="8.4" fill="#F2F2F2" stroke="#808080" stroke-width="1.2"/><path d="M5.6,5.6 H14.4" stroke="#666666" stroke-width="1.6"/><path d="M10,15.4 V9.6" stroke="#666666" stroke-width="1.4"/><path d="M10,6.6 L7.1,10 H12.9 Z" fill="#666666"/>
+</svg>
+<text x="582.5" y="863" class="name">Ruecklaufbegrenzung</text>
+<text x="582.5" y="881" class="name">Ventil_aus</text>
+<text x="582.5" y="902" class="mass">20 × 20 px</text>
+</g>
+</svg>

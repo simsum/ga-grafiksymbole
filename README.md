@@ -33,6 +33,7 @@ symbole/                 nur SVG-Dateien, immer in symbole/<Fachbereich>/<Gruppe
     erzeuger/            Kessel, Gastherme, Brenner (Flamme, Rauch), Wärmepumpe, Mehrleitermaschine
     speicher/            Pufferspeicher, Schichtspeicher
     zaehler/             Wärme-, Kälte-, Wasser-, Gas- und Elektrozähler, auch mit Messrad oder Ultraschall
+    sensoren/            Differenzdrucksensor rund (Kreis, Manometer; normal, Störung), Wirkleitungen für Fühler, Leckagesensor (Plakette, Boden)
     kreise/              Heiz- und Kältekreis (Ring), plastisch und flach, statisch und animiert
     anschluesse/         Einzelne Flanschanschlüsse: Geräteflansch (6 Farben, 4 Richtungen), Flanschplatte, Flanschpaar
   anzeigen/
@@ -83,6 +84,8 @@ tools/
   kanalrauchmelder.py    Erzeugt die Kanalrauchmelder unter symbole/lueftung/rauchmelder/
   frostschutz.py         Erzeugt die Frostschutzwächter unter symbole/lueftung/frostschutz/
   volumenstrommesser.py  Erzeugt die Volumenstrommesser unter symbole/lueftung/volumenstrommesser/
+  differenzdrucksensor.py  Erzeugt die Differenzdrucksensoren unter symbole/hydraulik/sensoren/ (danach text_zu_pfad.ps1)
+  leckagesensor.py       Erzeugt die Leckagesensoren unter symbole/hydraulik/sensoren/
   monatsleiste.py        Erzeugt symbole/fun/navigation/Fun_Monatsleiste.svg (Schrift Chewy als Pfade, fonttools)
   zip_erstellen.py       Packt symbole/ und LICENSE in dist/ga-grafiksymbole.zip (von der Action genutzt)
   freigabe.py            Erzeugt die Freigabe-Anzeigen unter symbole/anzeigen/freigabe/
@@ -184,6 +187,9 @@ Raster für Displays, die nur seitenverhältnistreu skalieren (z. B. LOYTEC): [F
 
 **Zähler** (`zaehler`)
 ![Zähler](docs/uebersicht/Uebersicht_hydraulik_zaehler.svg)
+
+**Sensoren** (`sensoren`)
+![Sensoren](docs/uebersicht/Uebersicht_hydraulik_sensoren.svg)
 
 **Anschlüsse** (`anschluesse`)
 ![Anschlüsse](docs/uebersicht/Uebersicht_hydraulik_anschluesse.svg)

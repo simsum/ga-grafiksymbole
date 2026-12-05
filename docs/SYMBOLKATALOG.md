@@ -331,6 +331,21 @@ Kopf und Wirkleitungen sind getrennte Dateien und werden in Niagara übereinande
 
 „Kopf … bei“ = linke obere Ecke des Kopfs relativ zur Wirkleitungs-Grafik.
 
+### Temperatur-, Druck- und Feuchtefühler (`symbole/hydraulik/sensoren/`)
+
+Köpfe wie beim Differenzdrucksensor (gleiche Größe und gleicher Stil), nur mit anderem Kennzeichen; Kopf und Leitung sind getrennte Dateien. Erzeugt mit `tools/fuehler.py`, Kennzeichen danach mit `tools/text_zu_pfad.ps1` in Pfade umgewandelt.
+
+| Datei | Größe | Kennzeichen |
+|---|---|---|
+| `Temperaturfuehler_Kreis_{normal,stoerung}` | 30 × 30 | „T“ |
+| `Drucksensor_Kreis_{normal,stoerung}` | 30 × 30 | „p“ |
+| `Drucksensor_Manometer_{normal,stoerung}` | 34 × 34 | Manometer mit kleinem „p“ |
+| `Feuchtefuehler_Kreis_{normal,stoerung}` | 30 × 30 | „rF“ |
+
+- `_normal` / `_stoerung` wie beim Differenzdrucksensor.
+- `Fuehlerleitung_{oben,unten,links,rechts}`: eine einzelne Leitung (grau, 1,2 px) für Fühler mit einem Anschluss. Rahmen und Kopfmitte wie bei den Wirkleitungen, die Köpfe sitzen also an derselben Stelle (Tabelle beim Differenzdrucksensor). Die Leitung beginnt 14 px neben der Kopfmitte unter dem Kopfrand und läuft zur Mitte der Rohrseite: `oben`/`unten` bei x = 50, `links`/`rechts` bei y = 50.
+- Für Fühler mit zwei Anschlüssen passen auch die Wirkleitungen.
+
 ### Leckagesensor (`symbole/hydraulik/sensoren/`)
 
 Wassermelder im Stil des Kanalrauchmelders: Fläche in Zustandsfarbe (senkrechter Verlauf), fester grauer Rand 1,2 px, Inhalt dunkelgrau; nur die Füllung pulsiert. Erzeugt mit `tools/leckagesensor.py`.

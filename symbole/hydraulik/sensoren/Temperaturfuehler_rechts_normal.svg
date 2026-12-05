@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="35" height="20" viewBox="0 0 35 20" role="img">
+  <title>Temperaturfühler, Anschluss rechts, Normal</title>
+  <path d="M35,10 L18.4,10" fill="none" stroke="#808080" stroke-width="1.2"/><circle cx="10" cy="10" r="8.4" fill="#F2F2F2" stroke="#808080" stroke-width="1.2"/><!-- Text: T --><path d="M10.65 6.43V15H9.35V6.43H6.04V5.37H13.95V6.43Z" fill="#666666"/>
+</svg>

@@ -47,10 +47,10 @@ def puls() -> str:
             'keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/>')
 
 
-def inhalt(variante: str, c: float, farbe: str, zeichen: str = "Δp") -> str:
+def inhalt(variante: str, c: float, farbe: str) -> str:
     if variante == "Kreis":
         return (f'<text x="{zahl(c)}" y="{zahl(c + 4.5)}" text-anchor="middle" font-family="Arial" font-size="12" '
-                f'fill="{farbe}">{zeichen}</text>')
+                f'fill="{farbe}">Δp</text>')
     hy = c - 1.5  # Zeigerdrehpunkt
     return (f'<path d="M{zahl(c - 8.5)},{zahl(hy)} A9,9 0 0 1 {zahl(c + 8.5)},{zahl(hy)}" fill="none" stroke="{farbe}" '
             'stroke-width="1" stroke-linecap="round"/>'
@@ -60,11 +60,10 @@ def inhalt(variante: str, c: float, farbe: str, zeichen: str = "Δp") -> str:
             'stroke-linecap="round"/>'
             f'<circle cx="{zahl(c)}" cy="{zahl(hy)}" r="1.3" fill="{farbe}"/>'
             f'<text x="{zahl(c)}" y="{zahl(c + 9)}" text-anchor="middle" font-family="Arial" font-size="7.5" '
-            f'fill="{farbe}">{zeichen}</text>')
+            f'fill="{farbe}">Δp</text>')
 
 
-def kopf(variante: str, zustand: str, zeichen: str = "Δp", name: str = "Differenzdrucksensor") -> str:
-    """Runder Kopf; auch von tools/fuehler.py für Temperatur-, Druck- und Feuchtefühler genutzt."""
+def kopf(variante: str, zustand: str) -> str:
     a, r = KOEPFE[variante]
     c = a / 2
     kreis = f'cx="{zahl(c)}" cy="{zahl(c)}" r="{r}"'
@@ -73,10 +72,10 @@ def kopf(variante: str, zustand: str, zeichen: str = "Δp", name: str = "Differe
         s = (f'<defs><linearGradient id="gD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{oben}"/>'
              f'<stop offset="1" stop-color="{unten}"/></linearGradient></defs>'
              f'<g>{puls()}<circle {kreis} fill="url(#gD)"/></g>'
-             f'<circle {kreis} fill="none" stroke="{GRAU}" stroke-width="2.4"/>' + inhalt(variante, c, "#FFFFFF", zeichen))
+             f'<circle {kreis} fill="none" stroke="{GRAU}" stroke-width="2.4"/>' + inhalt(variante, c, "#FFFFFF"))
     else:
-        s = f'<circle {kreis} fill="{HELL}" stroke="{GRAU}" stroke-width="2.4"/>' + inhalt(variante, c, DUNKEL, zeichen)
-    return rahmen(a, a, f"{name} ({variante}), {TITEL[zustand]}", s)
+        s = f'<circle {kreis} fill="{HELL}" stroke="{GRAU}" stroke-width="2.4"/>' + inhalt(variante, c, DUNKEL)
+    return rahmen(a, a, f"Differenzdrucksensor ({variante}), {TITEL[zustand]}", s)
 
 
 def leitung(lage: str) -> str:

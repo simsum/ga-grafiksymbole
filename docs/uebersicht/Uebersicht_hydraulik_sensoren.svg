@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="2394" viewBox="0 0 1560 2394">
-<title>symbole/hydraulik/sensoren: 30 Symbole</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="3258" viewBox="0 0 1560 3258">
+<title>symbole/hydraulik/sensoren: 42 Symbole</title>
 <style>text{font-family:Segoe UI, Arial, Helvetica, sans-serif}.name{font-size:15px;font-weight:700;fill:#20242A;text-anchor:middle}.mass{font-size:12px;fill:#69727A;text-anchor:middle}</style>
-<rect width="1560" height="2394" fill="#F4F5F7"/>
+<rect width="1560" height="3258" fill="#F4F5F7"/>
 <text x="20" y="42" font-size="26" font-weight="700" fill="#30343A">symbole/hydraulik/sensoren</text>
-<text x="1540" y="42" font-size="16" fill="#69727A" text-anchor="end">30 Symbole</text>
+<text x="1540" y="42" font-size="16" fill="#69727A" text-anchor="end">42 Symbole</text>
 <g id="Differenzdrucksensor_Kreis_normal">
 <rect x="19" y="69" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="20" y="70" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
@@ -48,275 +48,403 @@
 <text x="1342.5" y="305" class="name">Manometer_stoerung</text>
 <text x="1342.5" y="326" class="mass">34 × 34 px</text>
 </g>
-<g id="Drucksensor_Kreis_normal">
+<g id="Drucksensor_links_normal">
 <rect x="19" y="357" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="20" y="358" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="157.5" y="421" width="90" height="90" viewBox="0 0 30 30" overflow="hidden">
-<title>Drucksensor (Kreis), Normal</title>
-  <circle cx="15" cy="15" r="13" fill="#F2F2F2" stroke="#808080" stroke-width="2.4"/><path d="M17.83 16.3Q17.83 19.62 15.5 19.62Q14.04 19.62 13.53 18.52H13.5Q13.53 18.56 13.53 19.51V21.99H12.47V14.46Q12.47 13.48 12.44 13.16H13.46Q13.46 13.18 13.47 13.33Q13.49 13.47 13.5 13.77Q13.51 14.07 13.51 14.18H13.54Q13.82 13.59 14.28 13.32Q14.75 13.05 15.5 13.05Q16.67 13.05 17.25 13.83Q17.83 14.62 17.83 16.3ZM16.73 16.32Q16.73 15 16.37 14.43Q16.01 13.86 15.23 13.86Q14.6 13.86 14.25 14.13Q13.9 14.39 13.71 14.95Q13.53 15.51 13.53 16.41Q13.53 17.65 13.92 18.25Q14.32 18.84 15.22 18.84Q16 18.84 16.37 18.26Q16.73 17.68 16.73 16.32Z" fill="#666666"/>
+<svg x="150" y="436" width="105" height="60" viewBox="0 0 35 20" overflow="hidden">
+<title>Drucksensor, Anschluss links, Normal</title>
+  <path d="M0,10 L16.6,10" fill="none" stroke="#808080" stroke-width="1.2"/><circle cx="25" cy="10" r="8.4" fill="#F2F2F2" stroke="#808080" stroke-width="1.2"/><path d="M28.31 8.47Q28.31 12.34 25.58 12.34Q23.88 12.34 23.29 11.05H23.25Q23.28 11.11 23.28 12.21V15.11H22.05V6.31Q22.05 5.17 22.01 4.8H23.2Q23.21 4.83 23.22 5Q23.23 5.17 23.25 5.51Q23.27 5.86 23.27 5.99H23.29Q23.62 5.31 24.16 4.99Q24.7 4.67 25.58 4.67Q26.95 4.67 27.63 5.59Q28.31 6.51 28.31 8.47ZM27.01 8.49Q27.01 6.95 26.6 6.29Q26.18 5.62 25.27 5.62Q24.54 5.62 24.12 5.93Q23.71 6.24 23.5 6.89Q23.28 7.54 23.28 8.59Q23.28 10.05 23.75 10.74Q24.21 11.43 25.26 11.43Q26.17 11.43 26.59 10.75Q27.01 10.08 27.01 8.49Z" fill="#666666"/>
 </svg>
-<text x="202.5" y="575" class="name">Drucksensor_Kreis_normal</text>
-<text x="202.5" y="596" class="mass">30 × 30 px</text>
+<text x="202.5" y="575" class="name">Drucksensor_links_normal</text>
+<text x="202.5" y="596" class="mass">35 × 20 px</text>
 </g>
-<g id="Drucksensor_Kreis_stoerung">
+<g id="Drucksensor_links_stoerung">
 <rect x="399" y="357" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="400" y="358" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="537.5" y="421" width="90" height="90" viewBox="0 0 30 30" overflow="hidden">
-<title>Drucksensor (Kreis), Störung</title>
-  <defs><linearGradient id="k5_gD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A3A0"/><stop offset="1" stop-color="#D7302B"/></linearGradient></defs><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><circle cx="15" cy="15" r="13" fill="url(#k5_gD)"/></g><circle cx="15" cy="15" r="13" fill="none" stroke="#808080" stroke-width="2.4"/><path d="M17.83 16.3Q17.83 19.62 15.5 19.62Q14.04 19.62 13.53 18.52H13.5Q13.53 18.56 13.53 19.51V21.99H12.47V14.46Q12.47 13.48 12.44 13.16H13.46Q13.46 13.18 13.47 13.33Q13.49 13.47 13.5 13.77Q13.51 14.07 13.51 14.18H13.54Q13.82 13.59 14.28 13.32Q14.75 13.05 15.5 13.05Q16.67 13.05 17.25 13.83Q17.83 14.62 17.83 16.3ZM16.73 16.32Q16.73 15 16.37 14.43Q16.01 13.86 15.23 13.86Q14.6 13.86 14.25 14.13Q13.9 14.39 13.71 14.95Q13.53 15.51 13.53 16.41Q13.53 17.65 13.92 18.25Q14.32 18.84 15.22 18.84Q16 18.84 16.37 18.26Q16.73 17.68 16.73 16.32Z" fill="#FFFFFF"/>
+<svg x="530" y="436" width="105" height="60" viewBox="0 0 35 20" overflow="hidden">
+<title>Drucksensor, Anschluss links, Störung</title>
+  <path d="M0,10 L16.6,10" fill="none" stroke="#808080" stroke-width="1.2"/><defs><linearGradient id="k5_gF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A3A0"/><stop offset="1" stop-color="#D7302B"/></linearGradient></defs><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><circle cx="25" cy="10" r="8.4" fill="url(#k5_gF)"/></g><circle cx="25" cy="10" r="8.4" fill="none" stroke="#808080" stroke-width="1.2"/><path d="M28.31 8.47Q28.31 12.34 25.58 12.34Q23.88 12.34 23.29 11.05H23.25Q23.28 11.11 23.28 12.21V15.11H22.05V6.31Q22.05 5.17 22.01 4.8H23.2Q23.21 4.83 23.22 5Q23.23 5.17 23.25 5.51Q23.27 5.86 23.27 5.99H23.29Q23.62 5.31 24.16 4.99Q24.7 4.67 25.58 4.67Q26.95 4.67 27.63 5.59Q28.31 6.51 28.31 8.47ZM27.01 8.49Q27.01 6.95 26.6 6.29Q26.18 5.62 25.27 5.62Q24.54 5.62 24.12 5.93Q23.71 6.24 23.5 6.89Q23.28 7.54 23.28 8.59Q23.28 10.05 23.75 10.74Q24.21 11.43 25.26 11.43Q26.17 11.43 26.59 10.75Q27.01 10.08 27.01 8.49Z" fill="#FFFFFF"/>
 </svg>
-<text x="582.5" y="575" class="name">Drucksensor_Kreis_stoerung</text>
-<text x="582.5" y="596" class="mass">30 × 30 px</text>
+<text x="582.5" y="575" class="name">Drucksensor_links_stoerung</text>
+<text x="582.5" y="596" class="mass">35 × 20 px</text>
 </g>
-<g id="Drucksensor_Manometer_normal">
+<g id="Drucksensor_oben_normal">
 <rect x="779" y="357" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="780" y="358" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="911.5" y="415" width="102" height="102" viewBox="0 0 34 34" overflow="hidden">
-<title>Drucksensor (Manometer), Normal</title>
-  <circle cx="17" cy="17" r="15" fill="#F2F2F2" stroke="#808080" stroke-width="2.4"/><path d="M8.5,15.5 A9,9 0 0 1 25.5,15.5" fill="none" stroke="#666666" stroke-width="1" stroke-linecap="round"/><path d="M11,10.1 l1,1 M17,7.5 v1.4 M23,10.1 l-1,1" stroke="#666666" stroke-width="0.8"/><line x1="17" y1="15.5" x2="22" y2="9.5" stroke="#666666" stroke-width="1.2" stroke-linecap="round"/><circle cx="17" cy="15.5" r="1.3" fill="#666666"/><path d="M18.77 24Q18.77 26.07 17.31 26.07Q16.4 26.07 16.08 25.38H16.06Q16.08 25.41 16.08 26.01V27.56H15.42V22.85Q15.42 22.24 15.4 22.04H16.04Q16.04 22.05 16.05 22.14Q16.05 22.23 16.06 22.42Q16.07 22.61 16.07 22.67H16.09Q16.26 22.31 16.55 22.14Q16.84 21.97 17.31 21.97Q18.05 21.97 18.41 22.46Q18.77 22.95 18.77 24ZM18.08 24.02Q18.08 23.19 17.86 22.83Q17.63 22.48 17.14 22.48Q16.75 22.48 16.53 22.64Q16.31 22.81 16.19 23.16Q16.08 23.51 16.08 24.07Q16.08 24.85 16.33 25.22Q16.58 25.59 17.14 25.59Q17.63 25.59 17.85 25.23Q18.08 24.86 18.08 24.02Z" fill="#666666"/>
+<svg x="932.5" y="413.5" width="60" height="105" viewBox="0 0 20 35" overflow="hidden">
+<title>Drucksensor, Anschluss oben, Normal</title>
+  <path d="M10,0 L10,16.6" fill="none" stroke="#808080" stroke-width="1.2"/><circle cx="10" cy="25" r="8.4" fill="#F2F2F2" stroke="#808080" stroke-width="1.2"/><path d="M13.31 23.47Q13.31 27.34 10.58 27.34Q8.88 27.34 8.29 26.05H8.25Q8.28 26.11 8.28 27.21V30.11H7.05V21.31Q7.05 20.17 7.01 19.8H8.2Q8.21 19.83 8.22 20Q8.23 20.17 8.25 20.51Q8.27 20.86 8.27 20.99H8.29Q8.62 20.31 9.16 19.99Q9.7 19.67 10.58 19.67Q11.95 19.67 12.63 20.59Q13.31 21.51 13.31 23.47ZM12.01 23.49Q12.01 21.95 11.6 21.29Q11.18 20.62 10.27 20.62Q9.54 20.62 9.12 20.93Q8.71 21.24 8.5 21.89Q8.28 22.54 8.28 23.59Q8.28 25.05 8.75 25.74Q9.21 26.43 10.26 26.43Q11.17 26.43 11.59 25.75Q12.01 25.08 12.01 23.49Z" fill="#666666"/>
 </svg>
-<text x="962.5" y="575" class="name">Drucksensor</text>
-<text x="962.5" y="593" class="name">Manometer_normal</text>
-<text x="962.5" y="614" class="mass">34 × 34 px</text>
+<text x="962.5" y="575" class="name">Drucksensor_oben_normal</text>
+<text x="962.5" y="596" class="mass">20 × 35 px</text>
 </g>
-<g id="Drucksensor_Manometer_stoerung">
+<g id="Drucksensor_oben_stoerung">
 <rect x="1159" y="357" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="1160" y="358" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="1291.5" y="415" width="102" height="102" viewBox="0 0 34 34" overflow="hidden">
-<title>Drucksensor (Manometer), Störung</title>
-  <defs><linearGradient id="k7_gD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A3A0"/><stop offset="1" stop-color="#D7302B"/></linearGradient></defs><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><circle cx="17" cy="17" r="15" fill="url(#k7_gD)"/></g><circle cx="17" cy="17" r="15" fill="none" stroke="#808080" stroke-width="2.4"/><path d="M8.5,15.5 A9,9 0 0 1 25.5,15.5" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round"/><path d="M11,10.1 l1,1 M17,7.5 v1.4 M23,10.1 l-1,1" stroke="#FFFFFF" stroke-width="0.8"/><line x1="17" y1="15.5" x2="22" y2="9.5" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round"/><circle cx="17" cy="15.5" r="1.3" fill="#FFFFFF"/><path d="M18.77 24Q18.77 26.07 17.31 26.07Q16.4 26.07 16.08 25.38H16.06Q16.08 25.41 16.08 26.01V27.56H15.42V22.85Q15.42 22.24 15.4 22.04H16.04Q16.04 22.05 16.05 22.14Q16.05 22.23 16.06 22.42Q16.07 22.61 16.07 22.67H16.09Q16.26 22.31 16.55 22.14Q16.84 21.97 17.31 21.97Q18.05 21.97 18.41 22.46Q18.77 22.95 18.77 24ZM18.08 24.02Q18.08 23.19 17.86 22.83Q17.63 22.48 17.14 22.48Q16.75 22.48 16.53 22.64Q16.31 22.81 16.19 23.16Q16.08 23.51 16.08 24.07Q16.08 24.85 16.33 25.22Q16.58 25.59 17.14 25.59Q17.63 25.59 17.85 25.23Q18.08 24.86 18.08 24.02Z" fill="#FFFFFF"/>
+<svg x="1312.5" y="413.5" width="60" height="105" viewBox="0 0 20 35" overflow="hidden">
+<title>Drucksensor, Anschluss oben, Störung</title>
+  <path d="M10,0 L10,16.6" fill="none" stroke="#808080" stroke-width="1.2"/><defs><linearGradient id="k7_gF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A3A0"/><stop offset="1" stop-color="#D7302B"/></linearGradient></defs><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><circle cx="10" cy="25" r="8.4" fill="url(#k7_gF)"/></g><circle cx="10" cy="25" r="8.4" fill="none" stroke="#808080" stroke-width="1.2"/><path d="M13.31 23.47Q13.31 27.34 10.58 27.34Q8.88 27.34 8.29 26.05H8.25Q8.28 26.11 8.28 27.21V30.11H7.05V21.31Q7.05 20.17 7.01 19.8H8.2Q8.21 19.83 8.22 20Q8.23 20.17 8.25 20.51Q8.27 20.86 8.27 20.99H8.29Q8.62 20.31 9.16 19.99Q9.7 19.67 10.58 19.67Q11.95 19.67 12.63 20.59Q13.31 21.51 13.31 23.47ZM12.01 23.49Q12.01 21.95 11.6 21.29Q11.18 20.62 10.27 20.62Q9.54 20.62 9.12 20.93Q8.71 21.24 8.5 21.89Q8.28 22.54 8.28 23.59Q8.28 25.05 8.75 25.74Q9.21 26.43 10.26 26.43Q11.17 26.43 11.59 25.75Q12.01 25.08 12.01 23.49Z" fill="#FFFFFF"/>
 </svg>
-<text x="1342.5" y="575" class="name">Drucksensor</text>
-<text x="1342.5" y="593" class="name">Manometer_stoerung</text>
-<text x="1342.5" y="614" class="mass">34 × 34 px</text>
+<text x="1342.5" y="575" class="name">Drucksensor_oben_stoerung</text>
+<text x="1342.5" y="596" class="mass">20 × 35 px</text>
 </g>
-<g id="Feuchtefuehler_Kreis_normal">
+<g id="Drucksensor_rechts_normal">
 <rect x="19" y="645" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="20" y="646" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="157.5" y="709" width="90" height="90" viewBox="0 0 30 30" overflow="hidden">
-<title>Feuchtefühler (Kreis), Normal</title>
-  <circle cx="15" cy="15" r="13" fill="#F2F2F2" stroke="#808080" stroke-width="2.4"/><path d="M10.17 19.5V14.64Q10.17 13.97 10.13 13.16H11.13Q11.18 14.24 11.18 14.46H11.2Q11.45 13.64 11.78 13.34Q12.11 13.04 12.71 13.04Q12.92 13.04 13.13 13.1V14.07Q12.92 14.01 12.57 14.01Q11.92 14.01 11.57 14.58Q11.22 15.14 11.22 16.2V19.5ZM15.44 12.16V15.23H20.04V16.15H15.44V19.5H14.32V11.24H20.18V12.16Z" fill="#666666"/>
+<svg x="150" y="724" width="105" height="60" viewBox="0 0 35 20" overflow="hidden">
+<title>Drucksensor, Anschluss rechts, Normal</title>
+  <path d="M35,10 L18.4,10" fill="none" stroke="#808080" stroke-width="1.2"/><circle cx="10" cy="10" r="8.4" fill="#F2F2F2" stroke="#808080" stroke-width="1.2"/><path d="M13.31 8.47Q13.31 12.34 10.58 12.34Q8.88 12.34 8.29 11.05H8.25Q8.28 11.11 8.28 12.21V15.11H7.05V6.31Q7.05 5.17 7.01 4.8H8.2Q8.21 4.83 8.22 5Q8.23 5.17 8.25 5.51Q8.27 5.86 8.27 5.99H8.29Q8.62 5.31 9.16 4.99Q9.7 4.67 10.58 4.67Q11.95 4.67 12.63 5.59Q13.31 6.51 13.31 8.47ZM12.01 8.49Q12.01 6.95 11.6 6.29Q11.18 5.62 10.27 5.62Q9.54 5.62 9.12 5.93Q8.71 6.24 8.5 6.89Q8.28 7.54 8.28 8.59Q8.28 10.05 8.75 10.74Q9.21 11.43 10.26 11.43Q11.17 11.43 11.59 10.75Q12.01 10.08 12.01 8.49Z" fill="#666666"/>
 </svg>
-<text x="202.5" y="863" class="name">Feuchtefuehler_Kreis_normal</text>
-<text x="202.5" y="884" class="mass">30 × 30 px</text>
+<text x="202.5" y="863" class="name">Drucksensor_rechts_normal</text>
+<text x="202.5" y="884" class="mass">35 × 20 px</text>
 </g>
-<g id="Feuchtefuehler_Kreis_stoerung">
+<g id="Drucksensor_rechts_stoerung">
 <rect x="399" y="645" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="400" y="646" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="537.5" y="709" width="90" height="90" viewBox="0 0 30 30" overflow="hidden">
-<title>Feuchtefühler (Kreis), Störung</title>
-  <defs><linearGradient id="k9_gD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A3A0"/><stop offset="1" stop-color="#D7302B"/></linearGradient></defs><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><circle cx="15" cy="15" r="13" fill="url(#k9_gD)"/></g><circle cx="15" cy="15" r="13" fill="none" stroke="#808080" stroke-width="2.4"/><path d="M10.17 19.5V14.64Q10.17 13.97 10.13 13.16H11.13Q11.18 14.24 11.18 14.46H11.2Q11.45 13.64 11.78 13.34Q12.11 13.04 12.71 13.04Q12.92 13.04 13.13 13.1V14.07Q12.92 14.01 12.57 14.01Q11.92 14.01 11.57 14.58Q11.22 15.14 11.22 16.2V19.5ZM15.44 12.16V15.23H20.04V16.15H15.44V19.5H14.32V11.24H20.18V12.16Z" fill="#FFFFFF"/>
+<svg x="530" y="724" width="105" height="60" viewBox="0 0 35 20" overflow="hidden">
+<title>Drucksensor, Anschluss rechts, Störung</title>
+  <path d="M35,10 L18.4,10" fill="none" stroke="#808080" stroke-width="1.2"/><defs><linearGradient id="k9_gF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A3A0"/><stop offset="1" stop-color="#D7302B"/></linearGradient></defs><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><circle cx="10" cy="10" r="8.4" fill="url(#k9_gF)"/></g><circle cx="10" cy="10" r="8.4" fill="none" stroke="#808080" stroke-width="1.2"/><path d="M13.31 8.47Q13.31 12.34 10.58 12.34Q8.88 12.34 8.29 11.05H8.25Q8.28 11.11 8.28 12.21V15.11H7.05V6.31Q7.05 5.17 7.01 4.8H8.2Q8.21 4.83 8.22 5Q8.23 5.17 8.25 5.51Q8.27 5.86 8.27 5.99H8.29Q8.62 5.31 9.16 4.99Q9.7 4.67 10.58 4.67Q11.95 4.67 12.63 5.59Q13.31 6.51 13.31 8.47ZM12.01 8.49Q12.01 6.95 11.6 6.29Q11.18 5.62 10.27 5.62Q9.54 5.62 9.12 5.93Q8.71 6.24 8.5 6.89Q8.28 7.54 8.28 8.59Q8.28 10.05 8.75 10.74Q9.21 11.43 10.26 11.43Q11.17 11.43 11.59 10.75Q12.01 10.08 12.01 8.49Z" fill="#FFFFFF"/>
 </svg>
-<text x="582.5" y="863" class="name">Feuchtefuehler</text>
-<text x="582.5" y="881" class="name">Kreis_stoerung</text>
-<text x="582.5" y="902" class="mass">30 × 30 px</text>
+<text x="582.5" y="863" class="name">Drucksensor_rechts_stoerung</text>
+<text x="582.5" y="884" class="mass">35 × 20 px</text>
 </g>
-<g id="Fuehlerleitung_links">
+<g id="Drucksensor_unten_normal">
 <rect x="779" y="645" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="780" y="646" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="904.75" y="671.5" width="115.5" height="165" viewBox="0 0 70 100" overflow="hidden">
-<title>Fühlerleitung, Sensor links</title>
-  <path d="M34,50 L70,50" fill="none" stroke="#808080" stroke-width="1.2"/>
+<svg x="932.5" y="701.5" width="60" height="105" viewBox="0 0 20 35" overflow="hidden">
+<title>Drucksensor, Anschluss unten, Normal</title>
+  <path d="M10,35 L10,18.4" fill="none" stroke="#808080" stroke-width="1.2"/><circle cx="10" cy="10" r="8.4" fill="#F2F2F2" stroke="#808080" stroke-width="1.2"/><path d="M13.31 8.47Q13.31 12.34 10.58 12.34Q8.88 12.34 8.29 11.05H8.25Q8.28 11.11 8.28 12.21V15.11H7.05V6.31Q7.05 5.17 7.01 4.8H8.2Q8.21 4.83 8.22 5Q8.23 5.17 8.25 5.51Q8.27 5.86 8.27 5.99H8.29Q8.62 5.31 9.16 4.99Q9.7 4.67 10.58 4.67Q11.95 4.67 12.63 5.59Q13.31 6.51 13.31 8.47ZM12.01 8.49Q12.01 6.95 11.6 6.29Q11.18 5.62 10.27 5.62Q9.54 5.62 9.12 5.93Q8.71 6.24 8.5 6.89Q8.28 7.54 8.28 8.59Q8.28 10.05 8.75 10.74Q9.21 11.43 10.26 11.43Q11.17 11.43 11.59 10.75Q12.01 10.08 12.01 8.49Z" fill="#666666"/>
 </svg>
-<text x="962.5" y="863" class="name">Fuehlerleitung_links</text>
-<text x="962.5" y="884" class="mass">70 × 100 px</text>
+<text x="962.5" y="863" class="name">Drucksensor_unten_normal</text>
+<text x="962.5" y="884" class="mass">20 × 35 px</text>
 </g>
-<g id="Fuehlerleitung_oben">
+<g id="Drucksensor_unten_stoerung">
 <rect x="1159" y="645" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="1160" y="646" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="1224.64" y="671.5" width="235.71" height="165" viewBox="0 0 100 70" overflow="hidden">
-<title>Fühlerleitung, Sensor oben</title>
-  <path d="M50,34 L50,70" fill="none" stroke="#808080" stroke-width="1.2"/>
+<svg x="1312.5" y="701.5" width="60" height="105" viewBox="0 0 20 35" overflow="hidden">
+<title>Drucksensor, Anschluss unten, Störung</title>
+  <path d="M10,35 L10,18.4" fill="none" stroke="#808080" stroke-width="1.2"/><defs><linearGradient id="k11_gF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A3A0"/><stop offset="1" stop-color="#D7302B"/></linearGradient></defs><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><circle cx="10" cy="10" r="8.4" fill="url(#k11_gF)"/></g><circle cx="10" cy="10" r="8.4" fill="none" stroke="#808080" stroke-width="1.2"/><path d="M13.31 8.47Q13.31 12.34 10.58 12.34Q8.88 12.34 8.29 11.05H8.25Q8.28 11.11 8.28 12.21V15.11H7.05V6.31Q7.05 5.17 7.01 4.8H8.2Q8.21 4.83 8.22 5Q8.23 5.17 8.25 5.51Q8.27 5.86 8.27 5.99H8.29Q8.62 5.31 9.16 4.99Q9.7 4.67 10.58 4.67Q11.95 4.67 12.63 5.59Q13.31 6.51 13.31 8.47ZM12.01 8.49Q12.01 6.95 11.6 6.29Q11.18 5.62 10.27 5.62Q9.54 5.62 9.12 5.93Q8.71 6.24 8.5 6.89Q8.28 7.54 8.28 8.59Q8.28 10.05 8.75 10.74Q9.21 11.43 10.26 11.43Q11.17 11.43 11.59 10.75Q12.01 10.08 12.01 8.49Z" fill="#FFFFFF"/>
 </svg>
-<text x="1342.5" y="863" class="name">Fuehlerleitung_oben</text>
-<text x="1342.5" y="884" class="mass">100 × 70 px</text>
+<text x="1342.5" y="863" class="name">Drucksensor_unten_stoerung</text>
+<text x="1342.5" y="884" class="mass">20 × 35 px</text>
 </g>
-<g id="Fuehlerleitung_rechts">
+<g id="Feuchtefuehler_links_normal">
 <rect x="19" y="933" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="20" y="934" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="144.75" y="959.5" width="115.5" height="165" viewBox="0 0 70 100" overflow="hidden">
-<title>Fühlerleitung, Sensor rechts</title>
-  <path d="M36,50 L0,50" fill="none" stroke="#808080" stroke-width="1.2"/>
+<svg x="150" y="1012" width="105" height="60" viewBox="0 0 35 20" overflow="hidden">
+<title>Feuchtefühler, Anschluss links, Normal</title>
+  <path d="M0,10 L16.6,10" fill="none" stroke="#808080" stroke-width="1.2"/><circle cx="25" cy="10" r="8.4" fill="#F2F2F2" stroke="#808080" stroke-width="1.2"/><path d="M20.17 14.3V9.44Q20.17 8.77 20.13 7.96H21.13Q21.18 9.04 21.18 9.26H21.2Q21.45 8.44 21.78 8.14Q22.11 7.84 22.71 7.84Q22.92 7.84 23.13 7.9V8.87Q22.92 8.81 22.57 8.81Q21.92 8.81 21.57 9.38Q21.22 9.94 21.22 11V14.3ZM25.44 6.96V10.03H30.04V10.95H25.44V14.3H24.32V6.04H30.18V6.96Z" fill="#666666"/>
 </svg>
-<text x="202.5" y="1151" class="name">Fuehlerleitung_rechts</text>
-<text x="202.5" y="1172" class="mass">70 × 100 px</text>
+<text x="202.5" y="1151" class="name">Feuchtefuehler_links_normal</text>
+<text x="202.5" y="1172" class="mass">35 × 20 px</text>
 </g>
-<g id="Fuehlerleitung_unten">
+<g id="Feuchtefuehler_links_stoerung">
 <rect x="399" y="933" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="400" y="934" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="464.64" y="959.5" width="235.71" height="165" viewBox="0 0 100 70" overflow="hidden">
-<title>Fühlerleitung, Sensor unten</title>
-  <path d="M50,36 L50,0" fill="none" stroke="#808080" stroke-width="1.2"/>
+<svg x="530" y="1012" width="105" height="60" viewBox="0 0 35 20" overflow="hidden">
+<title>Feuchtefühler, Anschluss links, Störung</title>
+  <path d="M0,10 L16.6,10" fill="none" stroke="#808080" stroke-width="1.2"/><defs><linearGradient id="k13_gF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A3A0"/><stop offset="1" stop-color="#D7302B"/></linearGradient></defs><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><circle cx="25" cy="10" r="8.4" fill="url(#k13_gF)"/></g><circle cx="25" cy="10" r="8.4" fill="none" stroke="#808080" stroke-width="1.2"/><path d="M20.17 14.3V9.44Q20.17 8.77 20.13 7.96H21.13Q21.18 9.04 21.18 9.26H21.2Q21.45 8.44 21.78 8.14Q22.11 7.84 22.71 7.84Q22.92 7.84 23.13 7.9V8.87Q22.92 8.81 22.57 8.81Q21.92 8.81 21.57 9.38Q21.22 9.94 21.22 11V14.3ZM25.44 6.96V10.03H30.04V10.95H25.44V14.3H24.32V6.04H30.18V6.96Z" fill="#FFFFFF"/>
 </svg>
-<text x="582.5" y="1151" class="name">Fuehlerleitung_unten</text>
-<text x="582.5" y="1172" class="mass">100 × 70 px</text>
+<text x="582.5" y="1151" class="name">Feuchtefuehler</text>
+<text x="582.5" y="1169" class="name">links_stoerung</text>
+<text x="582.5" y="1190" class="mass">35 × 20 px</text>
 </g>
-<g id="Leckagesensor_Boden_alarm">
+<g id="Feuchtefuehler_oben_normal">
 <rect x="779" y="933" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="780" y="934" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="896.5" y="1006" width="132" height="72" viewBox="0 0 44 24" overflow="hidden">
-<title>Leckagesensor Boden, Leckage-Alarm</title>
-  <defs><linearGradient id="k14_gL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A3A0"/><stop offset="1" stop-color="#D7302B"/></linearGradient></defs><ellipse cx="22" cy="22.5" rx="20" ry="2" fill="#3D79C6" opacity="0.7"><animate attributeName="rx" values="7;20;20" keyTimes="0;0.6;1" dur="1.8s" repeatCount="indefinite"/></ellipse><path d="M16,19 V22 M28,19 V22" stroke="#808080" stroke-width="1.6"/><line x1="2" y1="22.5" x2="42" y2="22.5" stroke="#9AA0A6" stroke-width="1"/><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="0.6s" repeatCount="indefinite"/><rect x="7" y="6" width="30" height="13" rx="4" fill="url(#k14_gL)"/></g><rect x="7" y="6" width="30" height="13" rx="4" fill="none" stroke="#808080" stroke-width="1.2"/><circle cx="16" cy="12.5" r="1.6" fill="#FFFFFF"/><circle cx="28" cy="12.5" r="1.6" fill="#FFFFFF"/><g fill="none" stroke="#D7302B" stroke-width="1.4" stroke-linecap="round"><animate attributeName="opacity" values="1;0.15" dur="0.5s" calcMode="discrete" repeatCount="indefinite"/><path d="M4.5,8.5 q-2,4 0,8"/><path d="M2,6.5 q-2.5,6 0,12" stroke-opacity="0.6"/><path d="M39.5,8.5 q2,4 0,8"/><path d="M42,6.5 q2.5,6 0,12" stroke-opacity="0.6"/></g>
+<svg x="932.5" y="989.5" width="60" height="105" viewBox="0 0 20 35" overflow="hidden">
+<title>Feuchtefühler, Anschluss oben, Normal</title>
+  <path d="M10,0 L10,16.6" fill="none" stroke="#808080" stroke-width="1.2"/><circle cx="10" cy="25" r="8.4" fill="#F2F2F2" stroke="#808080" stroke-width="1.2"/><path d="M5.17 29.3V24.44Q5.17 23.77 5.13 22.96H6.13Q6.18 24.04 6.18 24.26H6.2Q6.45 23.44 6.78 23.14Q7.11 22.84 7.71 22.84Q7.92 22.84 8.13 22.9V23.87Q7.92 23.81 7.57 23.81Q6.92 23.81 6.57 24.38Q6.22 24.94 6.22 26V29.3ZM10.44 21.96V25.03H15.04V25.95H10.44V29.3H9.32V21.04H15.18V21.96Z" fill="#666666"/>
 </svg>
-<text x="962.5" y="1151" class="name">Leckagesensor_Boden_alarm</text>
-<text x="962.5" y="1172" class="mass">44 × 24 px</text>
+<text x="962.5" y="1151" class="name">Feuchtefuehler_oben_normal</text>
+<text x="962.5" y="1172" class="mass">20 × 35 px</text>
 </g>
-<g id="Leckagesensor_Boden_normal">
+<g id="Feuchtefuehler_oben_stoerung">
 <rect x="1159" y="933" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="1160" y="934" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="1276.5" y="1006" width="132" height="72" viewBox="0 0 44 24" overflow="hidden">
-<title>Leckagesensor Boden, Normal</title>
-  <defs><linearGradient id="k15_gL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EDEDED"/><stop offset="1" stop-color="#A6A6A6"/></linearGradient></defs><path d="M16,19 V22 M28,19 V22" stroke="#808080" stroke-width="1.6"/><line x1="2" y1="22.5" x2="42" y2="22.5" stroke="#9AA0A6" stroke-width="1"/><rect x="7" y="6" width="30" height="13" rx="4" fill="url(#k15_gL)"/><rect x="7" y="6" width="30" height="13" rx="4" fill="none" stroke="#808080" stroke-width="1.2"/><circle cx="16" cy="12.5" r="1.6" fill="#666666"/><circle cx="28" cy="12.5" r="1.6" fill="#666666"/>
+<svg x="1312.5" y="989.5" width="60" height="105" viewBox="0 0 20 35" overflow="hidden">
+<title>Feuchtefühler, Anschluss oben, Störung</title>
+  <path d="M10,0 L10,16.6" fill="none" stroke="#808080" stroke-width="1.2"/><defs><linearGradient id="k15_gF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A3A0"/><stop offset="1" stop-color="#D7302B"/></linearGradient></defs><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><circle cx="10" cy="25" r="8.4" fill="url(#k15_gF)"/></g><circle cx="10" cy="25" r="8.4" fill="none" stroke="#808080" stroke-width="1.2"/><path d="M5.17 29.3V24.44Q5.17 23.77 5.13 22.96H6.13Q6.18 24.04 6.18 24.26H6.2Q6.45 23.44 6.78 23.14Q7.11 22.84 7.71 22.84Q7.92 22.84 8.13 22.9V23.87Q7.92 23.81 7.57 23.81Q6.92 23.81 6.57 24.38Q6.22 24.94 6.22 26V29.3ZM10.44 21.96V25.03H15.04V25.95H10.44V29.3H9.32V21.04H15.18V21.96Z" fill="#FFFFFF"/>
 </svg>
-<text x="1342.5" y="1151" class="name">Leckagesensor_Boden_normal</text>
-<text x="1342.5" y="1172" class="mass">44 × 24 px</text>
+<text x="1342.5" y="1151" class="name">Feuchtefuehler</text>
+<text x="1342.5" y="1169" class="name">oben_stoerung</text>
+<text x="1342.5" y="1190" class="mass">20 × 35 px</text>
 </g>
-<g id="Leckagesensor_Boden_stoerung">
+<g id="Feuchtefuehler_rechts_normal">
 <rect x="19" y="1221" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="20" y="1222" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="136.5" y="1294" width="132" height="72" viewBox="0 0 44 24" overflow="hidden">
-<title>Leckagesensor Boden, Störung</title>
-  <defs><linearGradient id="k16_gL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A3A0"/><stop offset="1" stop-color="#D7302B"/></linearGradient></defs><path d="M16,19 V22 M28,19 V22" stroke="#808080" stroke-width="1.6"/><line x1="2" y1="22.5" x2="42" y2="22.5" stroke="#9AA0A6" stroke-width="1"/><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><rect x="7" y="6" width="30" height="13" rx="4" fill="url(#k16_gL)"/></g><rect x="7" y="6" width="30" height="13" rx="4" fill="none" stroke="#808080" stroke-width="1.2"/><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><path d="M22,7.4 L27.76,17.12 L16.24,17.12 Z" fill="#E2231A" stroke="#FFFFFF" stroke-width="1.008" stroke-linejoin="round"/><rect x="21.424" y="10.064" width="1.152" height="4.032" rx="0.576" fill="#FFFFFF"/><circle cx="22" cy="15.392" r="0.648" fill="#FFFFFF"/></g>
+<svg x="150" y="1300" width="105" height="60" viewBox="0 0 35 20" overflow="hidden">
+<title>Feuchtefühler, Anschluss rechts, Normal</title>
+  <path d="M35,10 L18.4,10" fill="none" stroke="#808080" stroke-width="1.2"/><circle cx="10" cy="10" r="8.4" fill="#F2F2F2" stroke="#808080" stroke-width="1.2"/><path d="M5.17 14.3V9.44Q5.17 8.77 5.13 7.96H6.13Q6.18 9.04 6.18 9.26H6.2Q6.45 8.44 6.78 8.14Q7.11 7.84 7.71 7.84Q7.92 7.84 8.13 7.9V8.87Q7.92 8.81 7.57 8.81Q6.92 8.81 6.57 9.38Q6.22 9.94 6.22 11V14.3ZM10.44 6.96V10.03H15.04V10.95H10.44V14.3H9.32V6.04H15.18V6.96Z" fill="#666666"/>
 </svg>
-<text x="202.5" y="1439" class="name">Leckagesensor</text>
-<text x="202.5" y="1457" class="name">Boden_stoerung</text>
-<text x="202.5" y="1478" class="mass">44 × 24 px</text>
+<text x="202.5" y="1439" class="name">Feuchtefuehler</text>
+<text x="202.5" y="1457" class="name">rechts_normal</text>
+<text x="202.5" y="1478" class="mass">35 × 20 px</text>
 </g>
-<g id="Leckagesensor_Boden_trocken">
+<g id="Feuchtefuehler_rechts_stoerung">
 <rect x="399" y="1221" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="400" y="1222" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="516.5" y="1294" width="132" height="72" viewBox="0 0 44 24" overflow="hidden">
-<title>Leckagesensor Boden, Trocken</title>
-  <defs><linearGradient id="k17_gL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A8DC96"/><stop offset="1" stop-color="#3E9A3A"/></linearGradient></defs><path d="M16,19 V22 M28,19 V22" stroke="#808080" stroke-width="1.6"/><line x1="2" y1="22.5" x2="42" y2="22.5" stroke="#9AA0A6" stroke-width="1"/><rect x="7" y="6" width="30" height="13" rx="4" fill="url(#k17_gL)"/><rect x="7" y="6" width="30" height="13" rx="4" fill="none" stroke="#808080" stroke-width="1.2"/><circle cx="16" cy="12.5" r="1.6" fill="#666666"/><circle cx="28" cy="12.5" r="1.6" fill="#666666"/>
+<svg x="530" y="1300" width="105" height="60" viewBox="0 0 35 20" overflow="hidden">
+<title>Feuchtefühler, Anschluss rechts, Störung</title>
+  <path d="M35,10 L18.4,10" fill="none" stroke="#808080" stroke-width="1.2"/><defs><linearGradient id="k17_gF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A3A0"/><stop offset="1" stop-color="#D7302B"/></linearGradient></defs><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><circle cx="10" cy="10" r="8.4" fill="url(#k17_gF)"/></g><circle cx="10" cy="10" r="8.4" fill="none" stroke="#808080" stroke-width="1.2"/><path d="M5.17 14.3V9.44Q5.17 8.77 5.13 7.96H6.13Q6.18 9.04 6.18 9.26H6.2Q6.45 8.44 6.78 8.14Q7.11 7.84 7.71 7.84Q7.92 7.84 8.13 7.9V8.87Q7.92 8.81 7.57 8.81Q6.92 8.81 6.57 9.38Q6.22 9.94 6.22 11V14.3ZM10.44 6.96V10.03H15.04V10.95H10.44V14.3H9.32V6.04H15.18V6.96Z" fill="#FFFFFF"/>
 </svg>
-<text x="582.5" y="1439" class="name">Leckagesensor_Boden_trocken</text>
-<text x="582.5" y="1460" class="mass">44 × 24 px</text>
+<text x="582.5" y="1439" class="name">Feuchtefuehler</text>
+<text x="582.5" y="1457" class="name">rechts_stoerung</text>
+<text x="582.5" y="1478" class="mass">35 × 20 px</text>
 </g>
-<g id="Leckagesensor_Boden_wartung">
+<g id="Feuchtefuehler_unten_normal">
 <rect x="779" y="1221" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="780" y="1222" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="896.5" y="1294" width="132" height="72" viewBox="0 0 44 24" overflow="hidden">
-<title>Leckagesensor Boden, Wartung</title>
-  <defs><linearGradient id="k18_gL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFEB8F"/><stop offset="1" stop-color="#E3B200"/></linearGradient></defs><path d="M16,19 V22 M28,19 V22" stroke="#808080" stroke-width="1.6"/><line x1="2" y1="22.5" x2="42" y2="22.5" stroke="#9AA0A6" stroke-width="1"/><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><rect x="7" y="6" width="30" height="13" rx="4" fill="url(#k18_gL)"/></g><rect x="7" y="6" width="30" height="13" rx="4" fill="none" stroke="#808080" stroke-width="1.2"/><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><path d="M22,7.4 L27.76,17.12 L16.24,17.12 Z" fill="#4D4D4D" stroke="#FFFFFF" stroke-width="1.008" stroke-linejoin="round"/><rect x="21.424" y="10.064" width="1.152" height="4.032" rx="0.576" fill="#FFFFFF"/><circle cx="22" cy="15.392" r="0.648" fill="#FFFFFF"/></g>
+<svg x="932.5" y="1277.5" width="60" height="105" viewBox="0 0 20 35" overflow="hidden">
+<title>Feuchtefühler, Anschluss unten, Normal</title>
+  <path d="M10,35 L10,18.4" fill="none" stroke="#808080" stroke-width="1.2"/><circle cx="10" cy="10" r="8.4" fill="#F2F2F2" stroke="#808080" stroke-width="1.2"/><path d="M5.17 14.3V9.44Q5.17 8.77 5.13 7.96H6.13Q6.18 9.04 6.18 9.26H6.2Q6.45 8.44 6.78 8.14Q7.11 7.84 7.71 7.84Q7.92 7.84 8.13 7.9V8.87Q7.92 8.81 7.57 8.81Q6.92 8.81 6.57 9.38Q6.22 9.94 6.22 11V14.3ZM10.44 6.96V10.03H15.04V10.95H10.44V14.3H9.32V6.04H15.18V6.96Z" fill="#666666"/>
 </svg>
-<text x="962.5" y="1439" class="name">Leckagesensor_Boden_wartung</text>
-<text x="962.5" y="1460" class="mass">44 × 24 px</text>
+<text x="962.5" y="1439" class="name">Feuchtefuehler_unten_normal</text>
+<text x="962.5" y="1460" class="mass">20 × 35 px</text>
 </g>
-<g id="Leckagesensor_Plakette_alarm">
+<g id="Feuchtefuehler_unten_stoerung">
 <rect x="1159" y="1221" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="1160" y="1222" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="1282.5" y="1270" width="120" height="120" viewBox="0 0 40 40" overflow="hidden">
-<title>Leckagesensor mit Elektroden, Leckage-Alarm</title>
-  <defs><linearGradient id="k19_gL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A3A0"/><stop offset="1" stop-color="#D7302B"/></linearGradient></defs><ellipse cx="20" cy="38.5" rx="16" ry="2" fill="#3D79C6" opacity="0.7"><animate attributeName="rx" values="5.6;16;16" keyTimes="0;0.6;1" dur="1.8s" repeatCount="indefinite"/></ellipse><path d="M14,23 V36 M26,23 V36" stroke="#808080" stroke-width="2.2" stroke-linecap="round"/><line x1="4" y1="38.5" x2="36" y2="38.5" stroke="#9AA0A6" stroke-width="1"/><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="0.6s" repeatCount="indefinite"/><rect x="9.5" y="1.5" width="21" height="21" rx="4" fill="url(#k19_gL)"/></g><rect x="9.5" y="1.5" width="21" height="21" rx="4" fill="none" stroke="#808080" stroke-width="1.2"/><path d="M20,4.5 C20,4.5 16.5,8.8 16.5,11 a3.5,3.5 0 0 0 7,0 C23.5,8.8 20,4.5 20,4.5z" fill="#FFFFFF"/><path d="M13,18 q1.75,-1.5 3.5,0 t3.5,0 t3.5,0 t3.5,0" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"/><circle cx="20" cy="24" r="1.3" fill="#3D79C6" opacity="0"><animate attributeName="cy" values="24;37" dur="0.9s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0" keyTimes="0;0.8;1" dur="0.9s" begin="0s" repeatCount="indefinite"/></circle><circle cx="20" cy="24" r="1.3" fill="#3D79C6" opacity="0"><animate attributeName="cy" values="24;37" dur="0.9s" begin="0.45s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0" keyTimes="0;0.8;1" dur="0.9s" begin="0.45s" repeatCount="indefinite"/></circle><g fill="none" stroke="#D7302B" stroke-width="1.4" stroke-linecap="round"><animate attributeName="opacity" values="1;0.15" dur="0.5s" calcMode="discrete" repeatCount="indefinite"/><path d="M8,7 q-2,5 0,10"/><path d="M5.5,4.5 q-2.5,7.5 0,15" stroke-opacity="0.6"/><path d="M32,7 q2,5 0,10"/><path d="M34.5,4.5 q2.5,7.5 0,15" stroke-opacity="0.6"/></g>
+<svg x="1312.5" y="1277.5" width="60" height="105" viewBox="0 0 20 35" overflow="hidden">
+<title>Feuchtefühler, Anschluss unten, Störung</title>
+  <path d="M10,35 L10,18.4" fill="none" stroke="#808080" stroke-width="1.2"/><defs><linearGradient id="k19_gF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A3A0"/><stop offset="1" stop-color="#D7302B"/></linearGradient></defs><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><circle cx="10" cy="10" r="8.4" fill="url(#k19_gF)"/></g><circle cx="10" cy="10" r="8.4" fill="none" stroke="#808080" stroke-width="1.2"/><path d="M5.17 14.3V9.44Q5.17 8.77 5.13 7.96H6.13Q6.18 9.04 6.18 9.26H6.2Q6.45 8.44 6.78 8.14Q7.11 7.84 7.71 7.84Q7.92 7.84 8.13 7.9V8.87Q7.92 8.81 7.57 8.81Q6.92 8.81 6.57 9.38Q6.22 9.94 6.22 11V14.3ZM10.44 6.96V10.03H15.04V10.95H10.44V14.3H9.32V6.04H15.18V6.96Z" fill="#FFFFFF"/>
 </svg>
-<text x="1342.5" y="1439" class="name">Leckagesensor</text>
-<text x="1342.5" y="1457" class="name">Plakette_alarm</text>
-<text x="1342.5" y="1478" class="mass">40 × 40 px</text>
+<text x="1342.5" y="1439" class="name">Feuchtefuehler</text>
+<text x="1342.5" y="1457" class="name">unten_stoerung</text>
+<text x="1342.5" y="1478" class="mass">20 × 35 px</text>
 </g>
-<g id="Leckagesensor_Plakette_normal">
+<g id="Leckagesensor_Boden_alarm">
 <rect x="19" y="1509" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="20" y="1510" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="142.5" y="1558" width="120" height="120" viewBox="0 0 40 40" overflow="hidden">
-<title>Leckagesensor mit Elektroden, Normal</title>
-  <defs><linearGradient id="k20_gL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EDEDED"/><stop offset="1" stop-color="#A6A6A6"/></linearGradient></defs><path d="M14,23 V36 M26,23 V36" stroke="#808080" stroke-width="2.2" stroke-linecap="round"/><line x1="4" y1="38.5" x2="36" y2="38.5" stroke="#9AA0A6" stroke-width="1"/><rect x="9.5" y="1.5" width="21" height="21" rx="4" fill="url(#k20_gL)"/><rect x="9.5" y="1.5" width="21" height="21" rx="4" fill="none" stroke="#808080" stroke-width="1.2"/><path d="M20,4.5 C20,4.5 16.5,8.8 16.5,11 a3.5,3.5 0 0 0 7,0 C23.5,8.8 20,4.5 20,4.5z" fill="#4D4D4D"/><path d="M13,18 q1.75,-1.5 3.5,0 t3.5,0 t3.5,0 t3.5,0" fill="none" stroke="#4D4D4D" stroke-width="1.6" stroke-linecap="round"/>
+<svg x="136.5" y="1582" width="132" height="72" viewBox="0 0 44 24" overflow="hidden">
+<title>Leckagesensor Boden, Leckage-Alarm</title>
+  <defs><linearGradient id="k20_gL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A3A0"/><stop offset="1" stop-color="#D7302B"/></linearGradient></defs><ellipse cx="22" cy="22.5" rx="20" ry="2" fill="#3D79C6" opacity="0.7"><animate attributeName="rx" values="7;20;20" keyTimes="0;0.6;1" dur="1.8s" repeatCount="indefinite"/></ellipse><path d="M16,19 V22 M28,19 V22" stroke="#808080" stroke-width="1.6"/><line x1="2" y1="22.5" x2="42" y2="22.5" stroke="#9AA0A6" stroke-width="1"/><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="0.6s" repeatCount="indefinite"/><rect x="7" y="6" width="30" height="13" rx="4" fill="url(#k20_gL)"/></g><rect x="7" y="6" width="30" height="13" rx="4" fill="none" stroke="#808080" stroke-width="1.2"/><circle cx="16" cy="12.5" r="1.6" fill="#FFFFFF"/><circle cx="28" cy="12.5" r="1.6" fill="#FFFFFF"/><g fill="none" stroke="#D7302B" stroke-width="1.4" stroke-linecap="round"><animate attributeName="opacity" values="1;0.15" dur="0.5s" calcMode="discrete" repeatCount="indefinite"/><path d="M4.5,8.5 q-2,4 0,8"/><path d="M2,6.5 q-2.5,6 0,12" stroke-opacity="0.6"/><path d="M39.5,8.5 q2,4 0,8"/><path d="M42,6.5 q2.5,6 0,12" stroke-opacity="0.6"/></g>
 </svg>
-<text x="202.5" y="1727" class="name">Leckagesensor</text>
-<text x="202.5" y="1745" class="name">Plakette_normal</text>
-<text x="202.5" y="1766" class="mass">40 × 40 px</text>
+<text x="202.5" y="1727" class="name">Leckagesensor_Boden_alarm</text>
+<text x="202.5" y="1748" class="mass">44 × 24 px</text>
 </g>
-<g id="Leckagesensor_Plakette_stoerung">
+<g id="Leckagesensor_Boden_normal">
 <rect x="399" y="1509" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="400" y="1510" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="522.5" y="1558" width="120" height="120" viewBox="0 0 40 40" overflow="hidden">
-<title>Leckagesensor mit Elektroden, Störung</title>
-  <defs><linearGradient id="k21_gL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A3A0"/><stop offset="1" stop-color="#D7302B"/></linearGradient></defs><path d="M14,23 V36 M26,23 V36" stroke="#808080" stroke-width="2.2" stroke-linecap="round"/><line x1="4" y1="38.5" x2="36" y2="38.5" stroke="#9AA0A6" stroke-width="1"/><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><rect x="9.5" y="1.5" width="21" height="21" rx="4" fill="url(#k21_gL)"/></g><rect x="9.5" y="1.5" width="21" height="21" rx="4" fill="none" stroke="#808080" stroke-width="1.2"/><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><path d="M20,4.5 L28,18 L12,18 Z" fill="#E2231A" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round"/><rect x="19.2" y="8.2" width="1.6" height="5.6" rx="0.8" fill="#FFFFFF"/><circle cx="20" cy="15.6" r="0.9" fill="#FFFFFF"/></g>
+<svg x="516.5" y="1582" width="132" height="72" viewBox="0 0 44 24" overflow="hidden">
+<title>Leckagesensor Boden, Normal</title>
+  <defs><linearGradient id="k21_gL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EDEDED"/><stop offset="1" stop-color="#A6A6A6"/></linearGradient></defs><path d="M16,19 V22 M28,19 V22" stroke="#808080" stroke-width="1.6"/><line x1="2" y1="22.5" x2="42" y2="22.5" stroke="#9AA0A6" stroke-width="1"/><rect x="7" y="6" width="30" height="13" rx="4" fill="url(#k21_gL)"/><rect x="7" y="6" width="30" height="13" rx="4" fill="none" stroke="#808080" stroke-width="1.2"/><circle cx="16" cy="12.5" r="1.6" fill="#666666"/><circle cx="28" cy="12.5" r="1.6" fill="#666666"/>
 </svg>
-<text x="582.5" y="1727" class="name">Leckagesensor</text>
-<text x="582.5" y="1745" class="name">Plakette_stoerung</text>
-<text x="582.5" y="1766" class="mass">40 × 40 px</text>
+<text x="582.5" y="1727" class="name">Leckagesensor_Boden_normal</text>
+<text x="582.5" y="1748" class="mass">44 × 24 px</text>
 </g>
-<g id="Leckagesensor_Plakette_trocken">
+<g id="Leckagesensor_Boden_stoerung">
 <rect x="779" y="1509" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="780" y="1510" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="902.5" y="1558" width="120" height="120" viewBox="0 0 40 40" overflow="hidden">
-<title>Leckagesensor mit Elektroden, Trocken</title>
-  <defs><linearGradient id="k22_gL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A8DC96"/><stop offset="1" stop-color="#3E9A3A"/></linearGradient></defs><path d="M14,23 V36 M26,23 V36" stroke="#808080" stroke-width="2.2" stroke-linecap="round"/><line x1="4" y1="38.5" x2="36" y2="38.5" stroke="#9AA0A6" stroke-width="1"/><rect x="9.5" y="1.5" width="21" height="21" rx="4" fill="url(#k22_gL)"/><rect x="9.5" y="1.5" width="21" height="21" rx="4" fill="none" stroke="#808080" stroke-width="1.2"/><path d="M20,4.5 C20,4.5 16.5,8.8 16.5,11 a3.5,3.5 0 0 0 7,0 C23.5,8.8 20,4.5 20,4.5z" fill="#4D4D4D"/><path d="M13,18 q1.75,-1.5 3.5,0 t3.5,0 t3.5,0 t3.5,0" fill="none" stroke="#4D4D4D" stroke-width="1.6" stroke-linecap="round"/>
+<svg x="896.5" y="1582" width="132" height="72" viewBox="0 0 44 24" overflow="hidden">
+<title>Leckagesensor Boden, Störung</title>
+  <defs><linearGradient id="k22_gL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A3A0"/><stop offset="1" stop-color="#D7302B"/></linearGradient></defs><path d="M16,19 V22 M28,19 V22" stroke="#808080" stroke-width="1.6"/><line x1="2" y1="22.5" x2="42" y2="22.5" stroke="#9AA0A6" stroke-width="1"/><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><rect x="7" y="6" width="30" height="13" rx="4" fill="url(#k22_gL)"/></g><rect x="7" y="6" width="30" height="13" rx="4" fill="none" stroke="#808080" stroke-width="1.2"/><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><path d="M22,7.4 L27.76,17.12 L16.24,17.12 Z" fill="#E2231A" stroke="#FFFFFF" stroke-width="1.008" stroke-linejoin="round"/><rect x="21.424" y="10.064" width="1.152" height="4.032" rx="0.576" fill="#FFFFFF"/><circle cx="22" cy="15.392" r="0.648" fill="#FFFFFF"/></g>
 </svg>
 <text x="962.5" y="1727" class="name">Leckagesensor</text>
-<text x="962.5" y="1745" class="name">Plakette_trocken</text>
-<text x="962.5" y="1766" class="mass">40 × 40 px</text>
+<text x="962.5" y="1745" class="name">Boden_stoerung</text>
+<text x="962.5" y="1766" class="mass">44 × 24 px</text>
 </g>
-<g id="Leckagesensor_Plakette_wartung">
+<g id="Leckagesensor_Boden_trocken">
 <rect x="1159" y="1509" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="1160" y="1510" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="1282.5" y="1558" width="120" height="120" viewBox="0 0 40 40" overflow="hidden">
-<title>Leckagesensor mit Elektroden, Wartung</title>
-  <defs><linearGradient id="k23_gL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFEB8F"/><stop offset="1" stop-color="#E3B200"/></linearGradient></defs><path d="M14,23 V36 M26,23 V36" stroke="#808080" stroke-width="2.2" stroke-linecap="round"/><line x1="4" y1="38.5" x2="36" y2="38.5" stroke="#9AA0A6" stroke-width="1"/><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><rect x="9.5" y="1.5" width="21" height="21" rx="4" fill="url(#k23_gL)"/></g><rect x="9.5" y="1.5" width="21" height="21" rx="4" fill="none" stroke="#808080" stroke-width="1.2"/><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><path d="M20,4.5 L28,18 L12,18 Z" fill="#4D4D4D" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round"/><rect x="19.2" y="8.2" width="1.6" height="5.6" rx="0.8" fill="#FFFFFF"/><circle cx="20" cy="15.6" r="0.9" fill="#FFFFFF"/></g>
+<svg x="1276.5" y="1582" width="132" height="72" viewBox="0 0 44 24" overflow="hidden">
+<title>Leckagesensor Boden, Trocken</title>
+  <defs><linearGradient id="k23_gL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A8DC96"/><stop offset="1" stop-color="#3E9A3A"/></linearGradient></defs><path d="M16,19 V22 M28,19 V22" stroke="#808080" stroke-width="1.6"/><line x1="2" y1="22.5" x2="42" y2="22.5" stroke="#9AA0A6" stroke-width="1"/><rect x="7" y="6" width="30" height="13" rx="4" fill="url(#k23_gL)"/><rect x="7" y="6" width="30" height="13" rx="4" fill="none" stroke="#808080" stroke-width="1.2"/><circle cx="16" cy="12.5" r="1.6" fill="#666666"/><circle cx="28" cy="12.5" r="1.6" fill="#666666"/>
 </svg>
-<text x="1342.5" y="1727" class="name">Leckagesensor</text>
-<text x="1342.5" y="1745" class="name">Plakette_wartung</text>
-<text x="1342.5" y="1766" class="mass">40 × 40 px</text>
+<text x="1342.5" y="1727" class="name">Leckagesensor_Boden_trocken</text>
+<text x="1342.5" y="1748" class="mass">44 × 24 px</text>
 </g>
-<g id="Temperaturfuehler_Kreis_normal">
+<g id="Leckagesensor_Boden_wartung">
 <rect x="19" y="1797" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="20" y="1798" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="157.5" y="1861" width="90" height="90" viewBox="0 0 30 30" overflow="hidden">
-<title>Temperaturfühler (Kreis), Normal</title>
-  <circle cx="15" cy="15" r="13" fill="#F2F2F2" stroke="#808080" stroke-width="2.4"/><path d="M15.55 12.16V19.5H14.44V12.16H11.6V11.24H18.39V12.16Z" fill="#666666"/>
+<svg x="136.5" y="1870" width="132" height="72" viewBox="0 0 44 24" overflow="hidden">
+<title>Leckagesensor Boden, Wartung</title>
+  <defs><linearGradient id="k24_gL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFEB8F"/><stop offset="1" stop-color="#E3B200"/></linearGradient></defs><path d="M16,19 V22 M28,19 V22" stroke="#808080" stroke-width="1.6"/><line x1="2" y1="22.5" x2="42" y2="22.5" stroke="#9AA0A6" stroke-width="1"/><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><rect x="7" y="6" width="30" height="13" rx="4" fill="url(#k24_gL)"/></g><rect x="7" y="6" width="30" height="13" rx="4" fill="none" stroke="#808080" stroke-width="1.2"/><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><path d="M22,7.4 L27.76,17.12 L16.24,17.12 Z" fill="#4D4D4D" stroke="#FFFFFF" stroke-width="1.008" stroke-linejoin="round"/><rect x="21.424" y="10.064" width="1.152" height="4.032" rx="0.576" fill="#FFFFFF"/><circle cx="22" cy="15.392" r="0.648" fill="#FFFFFF"/></g>
 </svg>
-<text x="202.5" y="2015" class="name">Temperaturfuehler</text>
-<text x="202.5" y="2033" class="name">Kreis_normal</text>
-<text x="202.5" y="2054" class="mass">30 × 30 px</text>
+<text x="202.5" y="2015" class="name">Leckagesensor_Boden_wartung</text>
+<text x="202.5" y="2036" class="mass">44 × 24 px</text>
 </g>
-<g id="Temperaturfuehler_Kreis_stoerung">
+<g id="Leckagesensor_Plakette_alarm">
 <rect x="399" y="1797" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="400" y="1798" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="537.5" y="1861" width="90" height="90" viewBox="0 0 30 30" overflow="hidden">
-<title>Temperaturfühler (Kreis), Störung</title>
-  <defs><linearGradient id="k25_gD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A3A0"/><stop offset="1" stop-color="#D7302B"/></linearGradient></defs><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><circle cx="15" cy="15" r="13" fill="url(#k25_gD)"/></g><circle cx="15" cy="15" r="13" fill="none" stroke="#808080" stroke-width="2.4"/><path d="M15.55 12.16V19.5H14.44V12.16H11.6V11.24H18.39V12.16Z" fill="#FFFFFF"/>
+<svg x="522.5" y="1846" width="120" height="120" viewBox="0 0 40 40" overflow="hidden">
+<title>Leckagesensor mit Elektroden, Leckage-Alarm</title>
+  <defs><linearGradient id="k25_gL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A3A0"/><stop offset="1" stop-color="#D7302B"/></linearGradient></defs><ellipse cx="20" cy="38.5" rx="16" ry="2" fill="#3D79C6" opacity="0.7"><animate attributeName="rx" values="5.6;16;16" keyTimes="0;0.6;1" dur="1.8s" repeatCount="indefinite"/></ellipse><path d="M14,23 V36 M26,23 V36" stroke="#808080" stroke-width="2.2" stroke-linecap="round"/><line x1="4" y1="38.5" x2="36" y2="38.5" stroke="#9AA0A6" stroke-width="1"/><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="0.6s" repeatCount="indefinite"/><rect x="9.5" y="1.5" width="21" height="21" rx="4" fill="url(#k25_gL)"/></g><rect x="9.5" y="1.5" width="21" height="21" rx="4" fill="none" stroke="#808080" stroke-width="1.2"/><path d="M20,4.5 C20,4.5 16.5,8.8 16.5,11 a3.5,3.5 0 0 0 7,0 C23.5,8.8 20,4.5 20,4.5z" fill="#FFFFFF"/><path d="M13,18 q1.75,-1.5 3.5,0 t3.5,0 t3.5,0 t3.5,0" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"/><circle cx="20" cy="24" r="1.3" fill="#3D79C6" opacity="0"><animate attributeName="cy" values="24;37" dur="0.9s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0" keyTimes="0;0.8;1" dur="0.9s" begin="0s" repeatCount="indefinite"/></circle><circle cx="20" cy="24" r="1.3" fill="#3D79C6" opacity="0"><animate attributeName="cy" values="24;37" dur="0.9s" begin="0.45s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0" keyTimes="0;0.8;1" dur="0.9s" begin="0.45s" repeatCount="indefinite"/></circle><g fill="none" stroke="#D7302B" stroke-width="1.4" stroke-linecap="round"><animate attributeName="opacity" values="1;0.15" dur="0.5s" calcMode="discrete" repeatCount="indefinite"/><path d="M8,7 q-2,5 0,10"/><path d="M5.5,4.5 q-2.5,7.5 0,15" stroke-opacity="0.6"/><path d="M32,7 q2,5 0,10"/><path d="M34.5,4.5 q2.5,7.5 0,15" stroke-opacity="0.6"/></g>
 </svg>
-<text x="582.5" y="2015" class="name">Temperaturfuehler</text>
-<text x="582.5" y="2033" class="name">Kreis_stoerung</text>
-<text x="582.5" y="2054" class="mass">30 × 30 px</text>
+<text x="582.5" y="2015" class="name">Leckagesensor</text>
+<text x="582.5" y="2033" class="name">Plakette_alarm</text>
+<text x="582.5" y="2054" class="mass">40 × 40 px</text>
 </g>
-<g id="Wirkleitungen_links">
+<g id="Leckagesensor_Plakette_normal">
 <rect x="779" y="1797" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="780" y="1798" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="904.75" y="1823.5" width="115.5" height="165" viewBox="0 0 70 100" overflow="hidden">
+<svg x="902.5" y="1846" width="120" height="120" viewBox="0 0 40 40" overflow="hidden">
+<title>Leckagesensor mit Elektroden, Normal</title>
+  <defs><linearGradient id="k26_gL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EDEDED"/><stop offset="1" stop-color="#A6A6A6"/></linearGradient></defs><path d="M14,23 V36 M26,23 V36" stroke="#808080" stroke-width="2.2" stroke-linecap="round"/><line x1="4" y1="38.5" x2="36" y2="38.5" stroke="#9AA0A6" stroke-width="1"/><rect x="9.5" y="1.5" width="21" height="21" rx="4" fill="url(#k26_gL)"/><rect x="9.5" y="1.5" width="21" height="21" rx="4" fill="none" stroke="#808080" stroke-width="1.2"/><path d="M20,4.5 C20,4.5 16.5,8.8 16.5,11 a3.5,3.5 0 0 0 7,0 C23.5,8.8 20,4.5 20,4.5z" fill="#4D4D4D"/><path d="M13,18 q1.75,-1.5 3.5,0 t3.5,0 t3.5,0 t3.5,0" fill="none" stroke="#4D4D4D" stroke-width="1.6" stroke-linecap="round"/>
+</svg>
+<text x="962.5" y="2015" class="name">Leckagesensor</text>
+<text x="962.5" y="2033" class="name">Plakette_normal</text>
+<text x="962.5" y="2054" class="mass">40 × 40 px</text>
+</g>
+<g id="Leckagesensor_Plakette_stoerung">
+<rect x="1159" y="1797" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="1798" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1282.5" y="1846" width="120" height="120" viewBox="0 0 40 40" overflow="hidden">
+<title>Leckagesensor mit Elektroden, Störung</title>
+  <defs><linearGradient id="k27_gL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A3A0"/><stop offset="1" stop-color="#D7302B"/></linearGradient></defs><path d="M14,23 V36 M26,23 V36" stroke="#808080" stroke-width="2.2" stroke-linecap="round"/><line x1="4" y1="38.5" x2="36" y2="38.5" stroke="#9AA0A6" stroke-width="1"/><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><rect x="9.5" y="1.5" width="21" height="21" rx="4" fill="url(#k27_gL)"/></g><rect x="9.5" y="1.5" width="21" height="21" rx="4" fill="none" stroke="#808080" stroke-width="1.2"/><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><path d="M20,4.5 L28,18 L12,18 Z" fill="#E2231A" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round"/><rect x="19.2" y="8.2" width="1.6" height="5.6" rx="0.8" fill="#FFFFFF"/><circle cx="20" cy="15.6" r="0.9" fill="#FFFFFF"/></g>
+</svg>
+<text x="1342.5" y="2015" class="name">Leckagesensor</text>
+<text x="1342.5" y="2033" class="name">Plakette_stoerung</text>
+<text x="1342.5" y="2054" class="mass">40 × 40 px</text>
+</g>
+<g id="Leckagesensor_Plakette_trocken">
+<rect x="19" y="2085" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="2086" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="142.5" y="2134" width="120" height="120" viewBox="0 0 40 40" overflow="hidden">
+<title>Leckagesensor mit Elektroden, Trocken</title>
+  <defs><linearGradient id="k28_gL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A8DC96"/><stop offset="1" stop-color="#3E9A3A"/></linearGradient></defs><path d="M14,23 V36 M26,23 V36" stroke="#808080" stroke-width="2.2" stroke-linecap="round"/><line x1="4" y1="38.5" x2="36" y2="38.5" stroke="#9AA0A6" stroke-width="1"/><rect x="9.5" y="1.5" width="21" height="21" rx="4" fill="url(#k28_gL)"/><rect x="9.5" y="1.5" width="21" height="21" rx="4" fill="none" stroke="#808080" stroke-width="1.2"/><path d="M20,4.5 C20,4.5 16.5,8.8 16.5,11 a3.5,3.5 0 0 0 7,0 C23.5,8.8 20,4.5 20,4.5z" fill="#4D4D4D"/><path d="M13,18 q1.75,-1.5 3.5,0 t3.5,0 t3.5,0 t3.5,0" fill="none" stroke="#4D4D4D" stroke-width="1.6" stroke-linecap="round"/>
+</svg>
+<text x="202.5" y="2303" class="name">Leckagesensor</text>
+<text x="202.5" y="2321" class="name">Plakette_trocken</text>
+<text x="202.5" y="2342" class="mass">40 × 40 px</text>
+</g>
+<g id="Leckagesensor_Plakette_wartung">
+<rect x="399" y="2085" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="2086" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="522.5" y="2134" width="120" height="120" viewBox="0 0 40 40" overflow="hidden">
+<title>Leckagesensor mit Elektroden, Wartung</title>
+  <defs><linearGradient id="k29_gL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFEB8F"/><stop offset="1" stop-color="#E3B200"/></linearGradient></defs><path d="M14,23 V36 M26,23 V36" stroke="#808080" stroke-width="2.2" stroke-linecap="round"/><line x1="4" y1="38.5" x2="36" y2="38.5" stroke="#9AA0A6" stroke-width="1"/><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><rect x="9.5" y="1.5" width="21" height="21" rx="4" fill="url(#k29_gL)"/></g><rect x="9.5" y="1.5" width="21" height="21" rx="4" fill="none" stroke="#808080" stroke-width="1.2"/><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><path d="M20,4.5 L28,18 L12,18 Z" fill="#4D4D4D" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round"/><rect x="19.2" y="8.2" width="1.6" height="5.6" rx="0.8" fill="#FFFFFF"/><circle cx="20" cy="15.6" r="0.9" fill="#FFFFFF"/></g>
+</svg>
+<text x="582.5" y="2303" class="name">Leckagesensor</text>
+<text x="582.5" y="2321" class="name">Plakette_wartung</text>
+<text x="582.5" y="2342" class="mass">40 × 40 px</text>
+</g>
+<g id="Temperaturfuehler_links_normal">
+<rect x="779" y="2085" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="2086" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="910" y="2164" width="105" height="60" viewBox="0 0 35 20" overflow="hidden">
+<title>Temperaturfühler, Anschluss links, Normal</title>
+  <path d="M0,10 L16.6,10" fill="none" stroke="#808080" stroke-width="1.2"/><circle cx="25" cy="10" r="8.4" fill="#F2F2F2" stroke="#808080" stroke-width="1.2"/><path d="M25.65 6.43V15H24.35V6.43H21.04V5.37H28.95V6.43Z" fill="#666666"/>
+</svg>
+<text x="962.5" y="2303" class="name">Temperaturfuehler</text>
+<text x="962.5" y="2321" class="name">links_normal</text>
+<text x="962.5" y="2342" class="mass">35 × 20 px</text>
+</g>
+<g id="Temperaturfuehler_links_stoerung">
+<rect x="1159" y="2085" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="2086" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1290" y="2164" width="105" height="60" viewBox="0 0 35 20" overflow="hidden">
+<title>Temperaturfühler, Anschluss links, Störung</title>
+  <path d="M0,10 L16.6,10" fill="none" stroke="#808080" stroke-width="1.2"/><defs><linearGradient id="k31_gF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A3A0"/><stop offset="1" stop-color="#D7302B"/></linearGradient></defs><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><circle cx="25" cy="10" r="8.4" fill="url(#k31_gF)"/></g><circle cx="25" cy="10" r="8.4" fill="none" stroke="#808080" stroke-width="1.2"/><path d="M25.65 6.43V15H24.35V6.43H21.04V5.37H28.95V6.43Z" fill="#FFFFFF"/>
+</svg>
+<text x="1342.5" y="2303" class="name">Temperaturfuehler</text>
+<text x="1342.5" y="2321" class="name">links_stoerung</text>
+<text x="1342.5" y="2342" class="mass">35 × 20 px</text>
+</g>
+<g id="Temperaturfuehler_oben_normal">
+<rect x="19" y="2373" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="2374" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="172.5" y="2429.5" width="60" height="105" viewBox="0 0 20 35" overflow="hidden">
+<title>Temperaturfühler, Anschluss oben, Normal</title>
+  <path d="M10,0 L10,16.6" fill="none" stroke="#808080" stroke-width="1.2"/><circle cx="10" cy="25" r="8.4" fill="#F2F2F2" stroke="#808080" stroke-width="1.2"/><path d="M10.65 21.43V30H9.35V21.43H6.04V20.37H13.95V21.43Z" fill="#666666"/>
+</svg>
+<text x="202.5" y="2591" class="name">Temperaturfuehler</text>
+<text x="202.5" y="2609" class="name">oben_normal</text>
+<text x="202.5" y="2630" class="mass">20 × 35 px</text>
+</g>
+<g id="Temperaturfuehler_oben_stoerung">
+<rect x="399" y="2373" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="2374" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="552.5" y="2429.5" width="60" height="105" viewBox="0 0 20 35" overflow="hidden">
+<title>Temperaturfühler, Anschluss oben, Störung</title>
+  <path d="M10,0 L10,16.6" fill="none" stroke="#808080" stroke-width="1.2"/><defs><linearGradient id="k33_gF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A3A0"/><stop offset="1" stop-color="#D7302B"/></linearGradient></defs><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><circle cx="10" cy="25" r="8.4" fill="url(#k33_gF)"/></g><circle cx="10" cy="25" r="8.4" fill="none" stroke="#808080" stroke-width="1.2"/><path d="M10.65 21.43V30H9.35V21.43H6.04V20.37H13.95V21.43Z" fill="#FFFFFF"/>
+</svg>
+<text x="582.5" y="2591" class="name">Temperaturfuehler</text>
+<text x="582.5" y="2609" class="name">oben_stoerung</text>
+<text x="582.5" y="2630" class="mass">20 × 35 px</text>
+</g>
+<g id="Temperaturfuehler_rechts_normal">
+<rect x="779" y="2373" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="2374" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="910" y="2452" width="105" height="60" viewBox="0 0 35 20" overflow="hidden">
+<title>Temperaturfühler, Anschluss rechts, Normal</title>
+  <path d="M35,10 L18.4,10" fill="none" stroke="#808080" stroke-width="1.2"/><circle cx="10" cy="10" r="8.4" fill="#F2F2F2" stroke="#808080" stroke-width="1.2"/><path d="M10.65 6.43V15H9.35V6.43H6.04V5.37H13.95V6.43Z" fill="#666666"/>
+</svg>
+<text x="962.5" y="2591" class="name">Temperaturfuehler</text>
+<text x="962.5" y="2609" class="name">rechts_normal</text>
+<text x="962.5" y="2630" class="mass">35 × 20 px</text>
+</g>
+<g id="Temperaturfuehler_rechts_stoerung">
+<rect x="1159" y="2373" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="2374" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1290" y="2452" width="105" height="60" viewBox="0 0 35 20" overflow="hidden">
+<title>Temperaturfühler, Anschluss rechts, Störung</title>
+  <path d="M35,10 L18.4,10" fill="none" stroke="#808080" stroke-width="1.2"/><defs><linearGradient id="k35_gF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A3A0"/><stop offset="1" stop-color="#D7302B"/></linearGradient></defs><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><circle cx="10" cy="10" r="8.4" fill="url(#k35_gF)"/></g><circle cx="10" cy="10" r="8.4" fill="none" stroke="#808080" stroke-width="1.2"/><path d="M10.65 6.43V15H9.35V6.43H6.04V5.37H13.95V6.43Z" fill="#FFFFFF"/>
+</svg>
+<text x="1342.5" y="2591" class="name">Temperaturfuehler</text>
+<text x="1342.5" y="2609" class="name">rechts_stoerung</text>
+<text x="1342.5" y="2630" class="mass">35 × 20 px</text>
+</g>
+<g id="Temperaturfuehler_unten_normal">
+<rect x="19" y="2661" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="2662" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="172.5" y="2717.5" width="60" height="105" viewBox="0 0 20 35" overflow="hidden">
+<title>Temperaturfühler, Anschluss unten, Normal</title>
+  <path d="M10,35 L10,18.4" fill="none" stroke="#808080" stroke-width="1.2"/><circle cx="10" cy="10" r="8.4" fill="#F2F2F2" stroke="#808080" stroke-width="1.2"/><path d="M10.65 6.43V15H9.35V6.43H6.04V5.37H13.95V6.43Z" fill="#666666"/>
+</svg>
+<text x="202.5" y="2879" class="name">Temperaturfuehler</text>
+<text x="202.5" y="2897" class="name">unten_normal</text>
+<text x="202.5" y="2918" class="mass">20 × 35 px</text>
+</g>
+<g id="Temperaturfuehler_unten_stoerung">
+<rect x="399" y="2661" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="2662" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="552.5" y="2717.5" width="60" height="105" viewBox="0 0 20 35" overflow="hidden">
+<title>Temperaturfühler, Anschluss unten, Störung</title>
+  <path d="M10,35 L10,18.4" fill="none" stroke="#808080" stroke-width="1.2"/><defs><linearGradient id="k37_gF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A3A0"/><stop offset="1" stop-color="#D7302B"/></linearGradient></defs><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><circle cx="10" cy="10" r="8.4" fill="url(#k37_gF)"/></g><circle cx="10" cy="10" r="8.4" fill="none" stroke="#808080" stroke-width="1.2"/><path d="M10.65 6.43V15H9.35V6.43H6.04V5.37H13.95V6.43Z" fill="#FFFFFF"/>
+</svg>
+<text x="582.5" y="2879" class="name">Temperaturfuehler</text>
+<text x="582.5" y="2897" class="name">unten_stoerung</text>
+<text x="582.5" y="2918" class="mass">20 × 35 px</text>
+</g>
+<g id="Wirkleitungen_links">
+<rect x="779" y="2661" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="2662" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="904.75" y="2687.5" width="115.5" height="165" viewBox="0 0 70 100" overflow="hidden">
 <title>Wirkleitungen, Sensor links</title>
   <path d="M70,20 L20,20 L20,80 L70,80" fill="none" stroke="#808080" stroke-width="1.2"/>
 </svg>
-<text x="962.5" y="2015" class="name">Wirkleitungen_links</text>
-<text x="962.5" y="2036" class="mass">70 × 100 px</text>
+<text x="962.5" y="2879" class="name">Wirkleitungen_links</text>
+<text x="962.5" y="2900" class="mass">70 × 100 px</text>
 </g>
 <g id="Wirkleitungen_oben">
-<rect x="1159" y="1797" width="366" height="275" rx="11" fill="#D1D3D7"/>
-<rect x="1160" y="1798" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="1224.64" y="1823.5" width="235.71" height="165" viewBox="0 0 100 70" overflow="hidden">
+<rect x="1159" y="2661" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="2662" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1224.64" y="2687.5" width="235.71" height="165" viewBox="0 0 100 70" overflow="hidden">
 <title>Wirkleitungen, Sensor oben</title>
   <path d="M20,70 L20,20 L80,20 L80,70" fill="none" stroke="#808080" stroke-width="1.2"/>
 </svg>
-<text x="1342.5" y="2015" class="name">Wirkleitungen_oben</text>
-<text x="1342.5" y="2036" class="mass">100 × 70 px</text>
+<text x="1342.5" y="2879" class="name">Wirkleitungen_oben</text>
+<text x="1342.5" y="2900" class="mass">100 × 70 px</text>
 </g>
 <g id="Wirkleitungen_rechts">
-<rect x="19" y="2085" width="366" height="275" rx="11" fill="#D1D3D7"/>
-<rect x="20" y="2086" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="144.75" y="2111.5" width="115.5" height="165" viewBox="0 0 70 100" overflow="hidden">
+<rect x="19" y="2949" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="2950" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="144.75" y="2975.5" width="115.5" height="165" viewBox="0 0 70 100" overflow="hidden">
 <title>Wirkleitungen, Sensor rechts</title>
   <path d="M0,20 L50,20 L50,80 L0,80" fill="none" stroke="#808080" stroke-width="1.2"/>
 </svg>
-<text x="202.5" y="2303" class="name">Wirkleitungen_rechts</text>
-<text x="202.5" y="2324" class="mass">70 × 100 px</text>
+<text x="202.5" y="3167" class="name">Wirkleitungen_rechts</text>
+<text x="202.5" y="3188" class="mass">70 × 100 px</text>
 </g>
 <g id="Wirkleitungen_unten">
-<rect x="399" y="2085" width="366" height="275" rx="11" fill="#D1D3D7"/>
-<rect x="400" y="2086" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="464.64" y="2111.5" width="235.71" height="165" viewBox="0 0 100 70" overflow="hidden">
+<rect x="399" y="2949" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="2950" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="464.64" y="2975.5" width="235.71" height="165" viewBox="0 0 100 70" overflow="hidden">
 <title>Wirkleitungen, Sensor unten</title>
   <path d="M20,0 L20,50 L80,50 L80,0" fill="none" stroke="#808080" stroke-width="1.2"/>
 </svg>
-<text x="582.5" y="2303" class="name">Wirkleitungen_unten</text>
-<text x="582.5" y="2324" class="mass">100 × 70 px</text>
+<text x="582.5" y="3167" class="name">Wirkleitungen_unten</text>
+<text x="582.5" y="3188" class="mass">100 × 70 px</text>
 </g>
 </svg>

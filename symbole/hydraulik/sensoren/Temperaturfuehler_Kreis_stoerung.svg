@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30" role="img">
-  <title>Temperaturfühler (Kreis), Störung</title>
-  <defs><linearGradient id="gD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A3A0"/><stop offset="1" stop-color="#D7302B"/></linearGradient></defs><g><animate attributeName="opacity" values="1;0.4;1" keyTimes="0;0.5;1" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/><circle cx="15" cy="15" r="13" fill="url(#gD)"/></g><circle cx="15" cy="15" r="13" fill="none" stroke="#808080" stroke-width="2.4"/><!-- Text: T --><path d="M15.55 12.16V19.5H14.44V12.16H11.6V11.24H18.39V12.16Z" fill="#FFFFFF"/>
-</svg>

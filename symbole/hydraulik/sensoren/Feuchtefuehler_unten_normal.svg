@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="35" viewBox="0 0 20 35" role="img">
+  <title>Feuchtefühler, Anschluss unten, Normal</title>
+  <path d="M10,35 L10,18.4" fill="none" stroke="#808080" stroke-width="1.2"/><circle cx="10" cy="10" r="8.4" fill="#F2F2F2" stroke="#808080" stroke-width="1.2"/><!-- Text: rF --><path d="M5.17 14.3V9.44Q5.17 8.77 5.13 7.96H6.13Q6.18 9.04 6.18 9.26H6.2Q6.45 8.44 6.78 8.14Q7.11 7.84 7.71 7.84Q7.92 7.84 8.13 7.9V8.87Q7.92 8.81 7.57 8.81Q6.92 8.81 6.57 9.38Q6.22 9.94 6.22 11V14.3ZM10.44 6.96V10.03H15.04V10.95H10.44V14.3H9.32V6.04H15.18V6.96Z" fill="#666666"/>
+</svg>

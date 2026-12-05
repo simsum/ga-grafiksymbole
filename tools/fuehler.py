@@ -1,58 +1,69 @@
 #!/usr/bin/env python3
-"""Erzeugt Temperatur-, Druck- und Feuchtefühler unter symbole/hydraulik/sensoren/, Kopf und Leitung getrennt.
+"""Erzeugt Temperatur-, Druck- und Feuchtefühler unter symbole/hydraulik/sensoren/ im 35 × 20-Format.
 
 Aufruf: python tools/fuehler.py
 Danach die Kennbuchstaben in Pfade umwandeln:
   powershell -ExecutionPolicy Bypass -File tools/text_zu_pfad.ps1 symbole/hydraulik/sensoren/Temperaturfuehler_*.svg symbole/hydraulik/sensoren/Drucksensor_*.svg symbole/hydraulik/sensoren/Feuchtefuehler_*.svg
 
-Köpfe wie beim Differenzdrucksensor (gleiche Größe, gleicher Stil, Funktion kopf() aus tools/differenzdrucksensor.py),
-nur mit anderem Kennbuchstaben:
-  Temperaturfuehler_Kreis_{zustand}    30 × 30, „T“
-  Drucksensor_Kreis_{zustand}          30 × 30, „p“
-  Drucksensor_Manometer_{zustand}      34 × 34, Manometer mit kleinem „p“
-  Feuchtefuehler_Kreis_{zustand}       30 × 30, „rF“
-  _normal / _stoerung wie beim Differenzdrucksensor
-
-Leitungen: Fuehlerleitung_{lage}.svg, eine einzelne Leitung für Fühler mit nur einem Anschluss
-(Tauchfühler, Druckanschluss). Rahmen und Kopfmitte genau wie bei Wirkleitungen_{lage}.svg, damit die Köpfe an
-derselben Stelle sitzen. Die Leitung beginnt 14 px neben der Kopfmitte unter dem Kopfrand (scheint so auch beim
-pulsierenden Störungskopf nicht durch) und läuft senkrecht bzw. waagerecht zum Rand.
-  oben    100 × 70, Kopfmitte (50, 20), Leitung (50, 34)–(50, 70)
-  unten   100 × 70, Kopfmitte (50, 50), Leitung (50, 36)–(50, 0)
-  links   70 × 100, Kopfmitte (20, 50), Leitung (34, 50)–(70, 50)
-  rechts  70 × 100, Kopfmitte (50, 50), Leitung (36, 50)–(0, 50)
-Für Fühler mit zwei Anschlüssen bleiben die Wirkleitungen aus tools/differenzdrucksensor.py nutzbar.
+Aufbau wie die bestehenden Fühler: kurze graue Leitung zum Rohr, daran ein Kreis mit Kennbuchstabe.
+  {Fuehler}_{lage}_{zustand}.svg
+  Fühler    Temperaturfuehler „T“, Drucksensor „p“, Feuchtefuehler „rF“
+  Lage      Seite der Leitung (= Anschluss ans Rohr); Kennbuchstabe bleibt immer aufrecht
+            links   35 × 20, Leitung (0, 10)–(16,6, 10), Kreismitte (25, 10)
+            rechts  35 × 20, Leitung (35, 10)–(18,4, 10), Kreismitte (10, 10)
+            oben    20 × 35, Leitung (10, 0)–(10, 16,6), Kreismitte (10, 25)
+            unten   20 × 35, Leitung (10, 35)–(10, 18,4), Kreismitte (10, 10)
+  Kreis     r = 8,4, Füllung #F2F2F2, Kontur #808080 1,2 px, Buchstabe #666666 (Arial)
+  Leitung   #808080 1,2 px, endet am Kreisrand (scheint beim pulsierenden Störungskopf nicht durch)
+  _normal   hellgrau
+  _stoerung rote Füllung pulsiert weich (1,4 s), grauer Rand und Leitung bleiben fest, Buchstabe weiß
 """
-from differenzdrucksensor import GRAU, KOEPFE, LEITUNGEN, TITEL, kopf, rahmen, schreiben, zahl, ZIEL
+from differenzdrucksensor import DUNKEL, GRAU, HELL, TITEL, ZIEL, puls, rahmen, schreiben, zahl
+from zustandsfarben import STOERUNG
 
-START = 14  # Abstand Leitungsanfang–Kopfmitte: liegt unter dem Rand beider Köpfe (Kreis 11,8–14,2, Manometer 13,8–16,2)
-# Dateiname: (Titel, Kennzeichen, Varianten)
-FUEHLER = {"Temperaturfuehler": ("Temperaturfühler", "T", ["Kreis"]),
-           "Drucksensor": ("Drucksensor", "p", ["Kreis", "Manometer"]),
-           "Feuchtefuehler": ("Feuchtefühler", "rF", ["Kreis"])}
+R, STRICH = 8.4, 1.2
+LANG, KURZ = 35, 20
+# Dateiname: (Titel, Kennzeichen, Schriftgröße, Grundlinie unter Kreismitte)
+FUEHLER = {"Temperaturfuehler": ("Temperaturfühler", "T", 14, 5),
+           "Drucksensor": ("Drucksensor", "p", 14, 2.2),
+           "Feuchtefuehler": ("Feuchtefühler", "rF", 12, 4.3)}
+# Lage: (Breite, Höhe, Kreismitte, Leitungsende am Rand)
+LAGEN = {"links": (LANG, KURZ, (LANG - 10, 10), (0, 10)),
+         "rechts": (LANG, KURZ, (10, 10), (LANG, 10)),
+         "oben": (KURZ, LANG, (10, LANG - 10), (10, 0)),
+         "unten": (KURZ, LANG, (10, 10), (10, LANG))}
 
 
-def leitung(lage: str) -> str:
-    """Einzelleitung von der Kopfmitte der Wirkleitungen zum Rand in Richtung Rohr."""
-    (w, h), punkte = LEITUNGEN[lage]
-    mx = (punkte[1][0] + punkte[2][0]) / 2
-    my = (punkte[1][1] + punkte[2][1]) / 2
-    dx, dy, ende = {"oben": (0, 1, (mx, h)), "unten": (0, -1, (mx, 0)),
-                    "links": (1, 0, (w, my)), "rechts": (-1, 0, (0, my))}[lage]
-    d = f"M{zahl(mx + dx * START)},{zahl(my + dy * START)} L{zahl(ende[0])},{zahl(ende[1])}"
-    return rahmen(w, h, f"Fühlerleitung, Sensor {lage}",
-                  f'<path d="{d}" fill="none" stroke="{GRAU}" stroke-width="1.2"/>')
+def fuehler(datei: str, lage: str, zustand: str) -> str:
+    titel, zeichen, groesse, grund = FUEHLER[datei]
+    w, h, (cx, cy), (ex, ey) = LAGEN[lage]
+    # Leitung vom Rand bis zum Kreisrand
+    sx = cx + (R if ex > cx else -R if ex < cx else 0)
+    sy = cy + (R if ey > cy else -R if ey < cy else 0)
+    s = (f'<path d="M{zahl(ex)},{zahl(ey)} L{zahl(sx)},{zahl(sy)}" fill="none" stroke="{GRAU}" '
+         f'stroke-width="{zahl(STRICH)}"/>')
+    kreis = f'cx="{zahl(cx)}" cy="{zahl(cy)}" r="{zahl(R)}"'
+    if zustand == "stoerung":
+        oben, unten, _ = STOERUNG
+        s += (f'<defs><linearGradient id="gF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{oben}"/>'
+              f'<stop offset="1" stop-color="{unten}"/></linearGradient></defs>'
+              f'<g>{puls()}<circle {kreis} fill="url(#gF)"/></g>'
+              f'<circle {kreis} fill="none" stroke="{GRAU}" stroke-width="{zahl(STRICH)}"/>')
+        farbe = "#FFFFFF"
+    else:
+        s += f'<circle {kreis} fill="{HELL}" stroke="{GRAU}" stroke-width="{zahl(STRICH)}"/>'
+        farbe = DUNKEL
+    s += (f'<text x="{zahl(cx)}" y="{zahl(cy + grund)}" text-anchor="middle" font-family="Arial" '
+          f'font-size="{groesse}" fill="{farbe}">{zeichen}</text>')
+    return rahmen(w, h, f"{titel}, Anschluss {lage}, {TITEL[zustand]}", s)
 
 
 def main() -> None:
     ZIEL.mkdir(parents=True, exist_ok=True)
-    for datei, (titel, zeichen, varianten) in FUEHLER.items():
-        for variante in varianten:
-            assert variante in KOEPFE
+    for datei in FUEHLER:
+        for lage in LAGEN:
             for zustand in TITEL:
-                schreiben(f"{datei}_{variante}_{zustand}.svg", kopf(variante, zustand, zeichen, titel))
-    for lage in LEITUNGEN:
-        schreiben(f"Fuehlerleitung_{lage}.svg", leitung(lage))
+                schreiben(f"{datei}_{lage}_{zustand}.svg", fuehler(datei, lage, zustand))
 
 
 if __name__ == "__main__":

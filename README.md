@@ -51,6 +51,7 @@ symbole/                 nur SVG-Dateien, immer in symbole/<Fachbereich>/<Gruppe
     hydraulik/anschluesse/  Fun-Flansche, undicht (tropfen)
     hydraulik/erzeuger/  Fun-Wärmepumpe mit Gesicht im Lüfter (aus, Betrieb, Störung, Abtauen), Fun-Gastherme
     navigation/          Navigationsbuttons 280 × 72 (normal/aktiv), Zeitprogramm-Buttons in Blau, Monatsleiste
+    schriftzuege/        Reine Schriftzüge im Stil der Buttons (Wärmepumpe, Pufferspeicher, Gastherme, Heizkreis)
   bedienung/
     tableau/             Tasten (Dimmen, Jalousie, Licht, Multimedia, leer) und Wertfeld für Bedientableaus
   topologie/
@@ -94,6 +95,7 @@ tools/
   fun_waermepumpe.py     Erzeugt die Fun-Wärmepumpe unter symbole/fun/hydraulik/erzeuger/ (baut auf waermepumpe.py auf)
   fun_gastherme.py       Erzeugt die Fun-Gastherme unter symbole/fun/hydraulik/erzeuger/ (baut auf gastherme.py auf)
   fun_datum_zeit.py      Erzeugt die Fun-Symbole zu Datum, Uhrzeit und Sonnenstand unter symbole/fun/anzeigen/
+  schriftzuege.py        Erzeugt die Fun-Schriftzüge unter symbole/fun/schriftzuege/ (Schrift Chewy als Pfade, fonttools)
   flansche.py            Erzeugt die Flanschanschlüsse unter symbole/hydraulik/anschluesse/ und die Fun-Varianten
   aufstellplatten.py     Erzeugt die Aufstellplatten unter symbole/allgemein/aufstellung/
   flusspfeile_diagonal.py  Erzeugt die diagonalen Flusspfeile (45°) unter symbole/allgemein/flusspfeile/
@@ -230,6 +232,9 @@ Raster für Displays, die nur seitenverhältnistreu skalieren (z. B. LOYTEC): [F
 
 **Navigation** (`navigation`)
 ![Fun-Navigation](docs/uebersicht/Uebersicht_fun_navigation.svg)
+
+**Schriftzüge** (`schriftzuege`)
+![Fun-Schriftzüge](docs/uebersicht/Uebersicht_fun_schriftzuege.svg)
 
 ### Bedienung – `symbole/bedienung`
 

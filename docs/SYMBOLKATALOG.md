@@ -246,6 +246,7 @@ Flanschfarben: VL `#D7302B`, Gas `#F2C230`, RL `#2E6BC2`. Erzeugt mit `tools/gas
 
 - `Brenner_Rauch_animiert`: 64 × 96, transparent, ein Symbol für beide Kessel. Sechs weiche graue Rauchwolken steigen versetzt vom Abgasstutzen auf, wachsen, schwanken leicht und blenden aus (SMIL, keine Filter). Zusammen mit der Flamme bei „Brenner an“ einblenden.
 - Statische Variante ohne Zusatz, `Brenner_Rauch` (gleiche Größe, Wolken über die Aufstiegshöhe verteilt).
+- Brenner aus: `Brenner_Rauch_leer` (und gleichlautend `Brenner_Rauch_leer_animiert`), leeres transparentes SVG in derselben Größe 64 × 96. So kann ein Boolean-Binding zwischen `leer` und Rauch umschalten, ohne das Bild auszublenden.
 - Position relativ zur linken oberen Ecke des Kessel-Symbols (240 × 143): `Kessel_Brenner_links` bei x = 180, y = −92; `Kessel_Brenner_rechts` bei x = −4, y = −92. Die Mündung liegt im Symbol bei (32, 92), der Rauch ragt über die Oberkante des Kessels hinaus.
 - Erzeugt mit `tools/rauch.py`.
 

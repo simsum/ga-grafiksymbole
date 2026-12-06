@@ -312,6 +312,41 @@ Mit angedeutetem Rollenzählwerk (fünf Rollen, letzte rot).
 - `Ultraschall`: zwei schräge Schallköpfe, V-förmiger Schallweg über den Rohrboden; `_an` Köpfe leuchten abwechselnd auf, Schallimpulse laufen den Weg entlang (1,6 s).
 - `_aus`: steht. Umschalten bei Durchfluss per `image`-Binding. Erzeugt mit `tools/zaehler_messrad_ultraschall.py`.
 
+### Differenzdrucksensor (`symbole/hydraulik/sensoren/`)
+
+Kopf und Wirkleitungen sind getrennte Dateien und werden in Niagara übereinandergelegt. Erzeugt mit `tools/differenzdrucksensor.py`, „Δp“ danach mit `tools/text_zu_pfad.ps1` in Pfade umgewandelt.
+
+- Kopf `Differenzdrucksensor_{Kreis,Manometer}_{normal,stoerung}` (ohne Lage, Inhalt immer aufrecht):
+  - `Kreis` 30 × 30: Kreis r = 13 mit „Δp“, Stil wie der Antriebskreis der Ventile (Füllung `#F2F2F2`, Kontur `#808080` 2,4 px, Schrift `#666666`).
+  - `Manometer` 34 × 34: Kreis r = 15 mit Skalenbogen, Zeiger und kleinem „Δp“.
+  - `_normal`: hellgrau. `_stoerung`: rote Füllung (Zustandsfarbe Störung) pulsiert weich (1,4 s), grauer Rand bleibt fest, Inhalt weiß. Beide Zustände gleich groß.
+- Wirkleitungen `Wirkleitungen_{oben,unten,links,rechts}` (grau, 1,2 px), für beide Köpfe gleich und auch für andere Fühler nutzbar. Lage = Seite, auf der der Kopf sitzt; die Leitung läuft durch die Kopfmitte, der Kopf deckt sie ab.
+
+| Lage | Größe | Kopfmitte | Leitungsenden | Kopf Kreis bei | Kopf Manometer bei |
+|---|---|---|---|---|---|
+| `oben` | 100 × 70 | (50, 20) | (20, 70), (80, 70) | (35, 5) | (33, 3) |
+| `unten` | 100 × 70 | (50, 50) | (20, 0), (80, 0) | (35, 35) | (33, 33) |
+| `links` | 70 × 100 | (20, 50) | (70, 20), (70, 80) | (5, 35) | (3, 33) |
+| `rechts` | 70 × 100 | (50, 50) | (0, 20), (0, 80) | (35, 35) | (33, 33) |
+
+„Kopf … bei“ = linke obere Ecke des Kopfs relativ zur Wirkleitungs-Grafik.
+
+### Leckagesensor (`symbole/hydraulik/sensoren/`)
+
+Wassermelder im Stil des Kanalrauchmelders: Fläche in Zustandsfarbe (senkrechter Verlauf), fester grauer Rand 1,2 px, Inhalt dunkelgrau; nur die Füllung pulsiert. Erzeugt mit `tools/leckagesensor.py`.
+
+- `Leckagesensor_Plakette_<zustand>` 40 × 40: Plakette 21 × 21 (rx 4) bei (9,5 | 1,5) mit Tropfen und Wellenlinie, zwei Elektroden (x = 14 und x = 26) führen zur Bodenlinie (y = 38,5).
+- `Leckagesensor_Boden_<zustand>` 44 × 24: flacher Bodensensor (30 × 13, rx 4) mit zwei Kontaktpunkten, kurze Füße auf der Bodenlinie (y = 22,5).
+- Beide Formen sind in jedem Zustand gleich groß.
+
+| Zustand | Suffix | Darstellung |
+|---|---|---|
+| Normal | `_normal` | hellgrau, statisch |
+| Trocken | `_trocken` | grün, kein Wasser erkannt, statisch |
+| Wartung | `_wartung` | gelb, Füllung pulsiert weich (1,4 s), dunkles Warndreieck |
+| Leckage-Alarm | `_alarm` | rot, Füllung pulsiert schnell (0,6 s), Inhalt weiß, Tropfen fallen, blaue Pfütze breitet sich aus, Alarmwellen blinken (2 Hz) |
+| Störung | `_stoerung` | rot wie alle Störungen, Füllung pulsiert weich (1,4 s), rotes Warndreieck (z. B. Kabelbruch) |
+
 ### Heiz- und Kältekreis (`symbole/hydraulik/kreise/`)
 
 - `{Heizkreis,Kaeltekreis}_{plastisch,flach}_{aus,an_punkte,an_verlauf,an_beides}`: Ring 70 × 70, Mitte transparent, graue Konturen innen und außen. Rohre setzen links und rechts auf halber Höhe (y = 35) an und gehören nicht zum Symbol. Alle Varianten gleich groß. Erzeugt mit `tools/heiz_kaeltekreis.py`.

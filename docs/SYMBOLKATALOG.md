@@ -246,6 +246,7 @@ Flanschfarben: VL `#D7302B`, Gas `#F2C230`, RL `#2E6BC2`. Erzeugt mit `tools/gas
 
 - `Brenner_Rauch_animiert`: 64 × 96, transparent, ein Symbol für beide Kessel. Sechs weiche graue Rauchwolken steigen versetzt vom Abgasstutzen auf, wachsen, schwanken leicht und blenden aus (SMIL, keine Filter). Zusammen mit der Flamme bei „Brenner an“ einblenden.
 - Statische Variante ohne Zusatz, `Brenner_Rauch` (gleiche Größe, Wolken über die Aufstiegshöhe verteilt).
+- Brenner aus: `Brenner_Rauch_leer` (und gleichlautend `Brenner_Rauch_leer_animiert`), leeres transparentes SVG in derselben Größe 64 × 96. So kann ein Boolean-Binding zwischen `leer` und Rauch umschalten, ohne das Bild auszublenden.
 - Position relativ zur linken oberen Ecke des Kessel-Symbols (240 × 143): `Kessel_Brenner_links` bei x = 180, y = −92; `Kessel_Brenner_rechts` bei x = −4, y = −92. Die Mündung liegt im Symbol bei (32, 92), der Rauch ragt über die Oberkante des Kessels hinaus.
 - Erzeugt mit `tools/rauch.py`.
 
@@ -513,10 +514,10 @@ Passend zu den Ausgängen des Niagara-Bausteins `date-time-info` (Modul `niagara
 
 ### Fun-Gastherme (`symbole/fun/hydraulik/erzeuger/`)
 
-- `Fun_Gastherme_vorne_{aus,an,stoerung}_animiert`: 120 × 166, gleiche Größe und Anschlusspunkte wie `Gastherme_vorne_*` (VL 30, Gas 60, RL 90; y = 166), daher per `image`-Binding austauschbar.
+- `Fun_Gastherme_vorne_{aus,freigabe,an,stoerung}_animiert`: 120 × 166, gleiche Größe und Anschlusspunkte wie `Gastherme_vorne_*` (VL 30, Gas 60, RL 90; y = 166), daher per `image`-Binding austauschbar.
 - Gehäuse, Bedienfeld und Flansche wie die normale Gastherme; die Frontplatte bekommt ein Gesicht, das Schauglas sitzt darunter.
-- `_aus`: Augen zu, „Zzz“ steigt auf, Schauglas dunkel. `_an`: große Augen (blinzeln), Lächeln, Bäckchen, Flammen flackern, LED grün. `_stoerung`: X-Augen, Zickzack-Mund, Therme wackelt, Rauch steigt auf, Warndreieck im Schauglas, rote LED blinkt.
-- Ohne Animation bleiben Gesicht und Zustandsanzeigen sichtbar. Erzeugt mit `tools/fun_gastherme.py` (baut auf `tools/gastherme.py` und `tools/fun_waermepumpe.py` auf).
+- `_aus`: Augen zu, „Zzz“ steigt auf, Schauglas dunkel. `_an`: große Augen (blinzeln), Lächeln, Bäckchen, Flammen flackern, LED grün. `_freigabe`: Zündvorgang als Schleife (4 s): ein Streichholz wird angerissen, an das Schauglas gehalten, „Puff“, die Flammen gehen an, das Streichholz wird ausgepustet, die Flammen gehen wieder aus; Gesicht erst gespannt, dann strahlend, LED gelb pulsierend. `_stoerung`: X-Augen, Zickzack-Mund, Therme wackelt, Rauch steigt auf, Warndreieck im Schauglas, rote LED blinkt.
+- Ohne Animation bleiben Gesicht und Zustandsanzeigen sichtbar (`_freigabe`: brennendes Streichholz neben dem dunklen Schauglas). Erzeugt mit `tools/fun_gastherme.py` (baut auf `tools/gastherme.py` und `tools/fun_waermepumpe.py` auf).
 
 ### Fun-Pumpen
 

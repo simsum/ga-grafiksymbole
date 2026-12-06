@@ -5,7 +5,8 @@ steigen versetzt auf, wachsen, schwanken leicht und blenden aus (SMIL, nur Verl�
 sind die Wolken über die Aufstiegshöhe verteilt sichtbar.
 
 Dateinamen wie bei den übrigen Symbolen: `Brenner_Rauch_animiert` ist die animierte Variante, `Brenner_Rauch`
-(ohne Animation, gleiche Größe) die statische.
+(ohne Animation, gleiche Größe) die statische. `Brenner_Rauch_leer` und gleichlautend `Brenner_Rauch_leer_animiert`
+sind leer und transparent (gleiche Größe 64 × 96), damit ein Boolean-Binding zwischen leer und Rauch umschalten kann.
 
 Position (linke obere Ecke des Rauch-Symbols relativ zur linken oberen Ecke des Kessel-Symbols 240 × 143):
   Kessel_Brenner_links:  x = 180, y = -92   (Abgasstutzen bei x = 204 … 220, Oberkante y = 0)
@@ -77,3 +78,9 @@ if __name__ == "__main__":
     s = ziel / "Brenner_Rauch.svg"
     s.write_text(re.sub(r"<animate(?:Transform)?\b[^>]*/>", "", svg()), encoding="utf-8")
     print(s)
+    # leer = Brenner aus: transparentes Bild in derselben Größe (statisch und als _animiert, wie Flamme Stufe 0)
+    leer = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{B}" height="{H}" viewBox="0 0 {B} {H}">\n'
+            f'  <!-- Rauch für den Kamin: Brenner aus, leer (transparent) -->\n</svg>\n')
+    for name in ("Brenner_Rauch_leer.svg", "Brenner_Rauch_leer_animiert.svg"):
+        (ziel / name).write_bytes(leer.encode("utf-8"))
+        print(ziel / name)

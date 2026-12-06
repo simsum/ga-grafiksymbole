@@ -30,7 +30,7 @@ symbole/                 nur SVG-Dateien, immer in symbole/<Fachbereich>/<Gruppe
   hydraulik/
     armaturen/           Absperrklappe, Energieventil, Endlagen
     pumpen/              Pumpen in vier Richtungen und vier Zuständen
-    erzeuger/            Kessel, Gastherme, Brenner (Flamme, Rauch), Wärmepumpe, Mehrleitermaschine
+    erzeuger/            Kessel, Gastherme, Brenner (Flamme, Rauch, je auch leer), Wärmepumpe, Mehrleitermaschine
     speicher/            Pufferspeicher, Schichtspeicher
     zaehler/             Wärme-, Kälte-, Wasser-, Gas- und Elektrozähler, auch mit Messrad oder Ultraschall
     kreise/              Heiz- und Kältekreis (Ring), plastisch und flach, statisch und animiert
@@ -49,7 +49,7 @@ symbole/                 nur SVG-Dateien, immer in symbole/<Fachbereich>/<Gruppe
     hydraulik/pumpen/    Fun-Pumpen
     hydraulik/speicher/  Fun-Pufferspeicher
     hydraulik/anschluesse/  Fun-Flansche, undicht (tropfen)
-    hydraulik/erzeuger/  Fun-Wärmepumpe mit Gesicht im Lüfter (aus, Betrieb, Störung, Abtauen), Fun-Gastherme
+    hydraulik/erzeuger/  Fun-Wärmepumpe mit Gesicht im Lüfter (aus, Betrieb, Störung, Abtauen), Fun-Gastherme (auch Freigabe mit Zündvorgang)
     navigation/          Navigationsbuttons 280 × 72 (normal/aktiv), Zeitprogramm-Buttons in Blau, Monatsleiste
     schriftzuege/        Reine Schriftzüge im Stil der Buttons (Wärmepumpe, Pufferspeicher, Gastherme, Heizkreis)
   bedienung/
@@ -72,7 +72,7 @@ tools/
   reparaturschalter.py   Erzeugt den Reparaturschalter unter symbole/anzeigen/schalter/
   zaehler_messrad_ultraschall.py  Erzeugt die Zähler mit Messrad und Ultraschall unter symbole/hydraulik/zaehler/
   heiz_kaeltekreis.py    Erzeugt Heiz- und Kältekreis unter symbole/hydraulik/kreise/
-  rauch.py               Erzeugt den Brennerrauch unter symbole/hydraulik/erzeuger/ (animiert + statisch)
+  rauch.py               Erzeugt den Brennerrauch unter symbole/hydraulik/erzeuger/ (animiert, statisch, leer)
   flamme.py              Erzeugt die Brennerflammen unter symbole/hydraulik/erzeuger/ (animiert + statisch)
   fun_pumpe.py           Erzeugt die Fun-Pumpen unter symbole/fun/hydraulik/pumpen/ (baut auf pumpe.py auf)
   waermepumpe.py         Erzeugt die Wärmepumpen-Symbole unter symbole/hydraulik/erzeuger/

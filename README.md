@@ -49,7 +49,7 @@ symbole/                 nur SVG-Dateien, immer in symbole/<Fachbereich>/<Gruppe
     hydraulik/pumpen/    Fun-Pumpen
     hydraulik/speicher/  Fun-Pufferspeicher
     hydraulik/anschluesse/  Fun-Flansche, undicht (tropfen)
-    hydraulik/erzeuger/  Fun-Wärmepumpe mit Gesicht im Lüfter (aus, Betrieb, Störung, Abtauen), Fun-Gastherme (auch Freigabe mit Zündvorgang)
+    hydraulik/erzeuger/  Fun-Wärmepumpe mit Gesicht im Lüfter (aus, Betrieb, Störung, Abtauen), Fun-Gastherme (auch Freigabe mit Zündvorgang), Fun-Ölwannenheizung (Anbau unter die Wärmepumpe)
     navigation/          Navigationsbuttons 280 × 72 (normal/aktiv), Zeitprogramm-Buttons in Blau, Monatsleiste
     schriftzuege/        Reine Schriftzüge im Stil der Buttons (Wärmepumpe, Pufferspeicher, Gastherme, Heizkreis)
   bedienung/
@@ -94,6 +94,7 @@ tools/
   zustandsfarben.py      Einheitliche Zustandsfarben (aus, Freigabe, Betrieb, Störung) für alle Erzeuger
   fun_waermepumpe.py     Erzeugt die Fun-Wärmepumpe unter symbole/fun/hydraulik/erzeuger/ (baut auf waermepumpe.py auf)
   fun_gastherme.py       Erzeugt die Fun-Gastherme unter symbole/fun/hydraulik/erzeuger/ (baut auf gastherme.py auf)
+  fun_oelwannenheizung.py  Erzeugt die Fun-Ölwannenheizung unter symbole/fun/hydraulik/erzeuger/ (Anbau unter die Fun-Wärmepumpe)
   fun_datum_zeit.py      Erzeugt die Fun-Symbole zu Datum, Uhrzeit und Sonnenstand unter symbole/fun/anzeigen/
   schriftzuege.py        Erzeugt die Fun-Schriftzüge unter symbole/fun/schriftzuege/ (Schrift Chewy als Pfade, fonttools)
   flansche.py            Erzeugt die Flanschanschlüsse unter symbole/hydraulik/anschluesse/ und die Fun-Varianten

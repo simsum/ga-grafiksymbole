@@ -547,6 +547,12 @@ Passend zu den Ausgängen des Niagara-Bausteins `date-time-info` (Modul `niagara
 
 - Ohne Animation bleiben Gesicht und Zustandsanzeigen sichtbar. Erzeugt mit `tools/fun_waermepumpe.py` (baut auf `tools/waermepumpe.py` auf).
 
+### Fun-Ölwannenheizung (`symbole/fun/hydraulik/erzeuger/`)
+
+- `Fun_Oelwannenheizung_{aus,freigabe,an,stoerung}_animiert`: 116 × 46, Ölwanne mit Gesicht, darunter ein kleines Lagerfeuer. Anbau unter die Fun-Wärmepumpe (Breite = Lüfterfeld, die Anschlüsse bleiben frei): bei `_rechts` an x = 10, y = 156, bei `_links` an x = 54, y = 156 (relativ zur Wärmepumpe).
+- `_aus`: Scheite kalt, dünner Rauchfaden, Wanne schläft („z“), Öl dunkel. `_freigabe`: Glut glimmt, Funken springen, Wanne schaut gespannt nach unten. `_an`: Feuer flackert, Öl goldgelb mit Blasen, Wanne grinst zufrieden. `_stoerung`: Feuer viel zu groß, schwarzer Qualm, Öl spritzt über, X-Augen, Wanne wackelt.
+- Ohne Animation bleiben Gesicht, Feuer und Glut sichtbar. Erzeugt mit `tools/fun_oelwannenheizung.py` (Gesichtszüge aus `tools/fun_waermepumpe.py`).
+
 ### Monatsleiste
 
 - `Fun_Monatsleiste`: 1200 × 64, statisch, Stil der Fun-Buttons (Kontur `#2b1600`, Glanzstreifen, Schatten, abgerundete Enden).

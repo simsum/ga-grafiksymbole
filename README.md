@@ -41,6 +41,7 @@ symbole/                 nur SVG-Dateien, immer in symbole/<Fachbereich>/<Gruppe
     punkte/              Dezent blinkende Punkte
     betriebsart/         Betriebsart Normal/Leise
     freigabe/            Freigabe / keine Freigabe, 24 × 24, fünf Varianten, Haken und Ein auch gedrückt
+    schaltpunkte/        Marken für Ein- und Ausschaltpunkt an Fühlern, 20 × 20, vier Varianten, je mit leerer Datei
     alarm/               Brandalarm (normal, Alarm), Heizungs-Notschalter (normal, ausgelöst)
     aussenwerte/         Thermometer und Tropfen vor Außentemperatur und -feuchte (grau, flach, plastisch, zustandsabhängig)
     ruecklaufbegrenzung/ Rücklaufbegrenzung aktiv: Rücklauffühler (35 × 20, 4 Lagen) und Ventilhub-Badge (20 × 20), je aus/aktiv, Badge auch leer
@@ -87,6 +88,7 @@ tools/
   monatsleiste.py        Erzeugt symbole/fun/navigation/Fun_Monatsleiste.svg (Schrift Chewy als Pfade, fonttools)
   zip_erstellen.py       Packt symbole/ und LICENSE in dist/ga-grafiksymbole.zip (von der Action genutzt)
   freigabe.py            Erzeugt die Freigabe-Anzeigen unter symbole/anzeigen/freigabe/
+  schaltpunkt.py         Erzeugt die Schaltpunkt-Marken unter symbole/anzeigen/schaltpunkte/
   brandalarm.py          Erzeugt die Brandalarm-Anzeige unter symbole/anzeigen/alarm/
   heizungsnotschalter.py Erzeugt die Heizungs-Notschalter-Anzeige unter symbole/anzeigen/alarm/
   aussenwerte.py         Erzeugt die Außenwert-Symbole unter symbole/anzeigen/aussenwerte/
@@ -207,6 +209,9 @@ Raster für Displays, die nur seitenverhältnistreu skalieren (z. B. LOYTEC): [F
 
 **Freigabe** (`freigabe`)
 ![Freigabe](docs/uebersicht/Uebersicht_anzeigen_freigabe.svg)
+
+**Schaltpunkte** (`schaltpunkte`)
+![Schaltpunkte](docs/uebersicht/Uebersicht_anzeigen_schaltpunkte.svg)
 
 **Alarm** (`alarm`)
 ![Alarm](docs/uebersicht/Uebersicht_anzeigen_alarm.svg)

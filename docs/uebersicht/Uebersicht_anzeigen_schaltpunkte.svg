@@ -1,0 +1,222 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1818" viewBox="0 0 1560 1818">
+<title>symbole/anzeigen/schaltpunkte: 21 Symbole</title>
+<style>text{font-family:Segoe UI, Arial, Helvetica, sans-serif}.name{font-size:15px;font-weight:700;fill:#20242A;text-anchor:middle}.mass{font-size:12px;fill:#69727A;text-anchor:middle}</style>
+<rect width="1560" height="1818" fill="#F4F5F7"/>
+<text x="20" y="42" font-size="26" font-weight="700" fill="#30343A">symbole/anzeigen/schaltpunkte</text>
+<text x="1540" y="42" font-size="16" fill="#69727A" text-anchor="end">21 Symbole</text>
+<g id="Schaltpunkt_IO_aus">
+<rect x="19" y="69" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="70" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="172.5" y="148" width="60" height="60" viewBox="0 0 20 20" overflow="hidden">
+<title id="k0_title">Ausschaltpunkt (IO)</title>
+  <rect width="20" height="20" fill="none"/><circle cx="10" cy="10" r="8.2" fill="#808080" stroke="#FFFFFF" stroke-width="1.4"/><circle cx="10" cy="10" r="3.5" fill="none" stroke="#FFFFFF" stroke-width="1.9"/>
+</svg>
+<text x="202.5" y="287" class="name">Schaltpunkt_IO_aus</text>
+<text x="202.5" y="308" class="mass">20 × 20 px</text>
+</g>
+<g id="Schaltpunkt_IO_ein">
+<rect x="399" y="69" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="70" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="552.5" y="148" width="60" height="60" viewBox="0 0 20 20" overflow="hidden">
+<title id="k1_title">Einschaltpunkt (IO)</title>
+  <rect width="20" height="20" fill="none"/><circle cx="10" cy="10" r="8.2" fill="#3E9A3A" stroke="#FFFFFF" stroke-width="1.4"/><rect x="9" y="5.4" width="2" height="9.2" rx="1" fill="#FFFFFF"/>
+</svg>
+<text x="582.5" y="287" class="name">Schaltpunkt_IO_ein</text>
+<text x="582.5" y="308" class="mass">20 × 20 px</text>
+</g>
+<g id="Schaltpunkt_IO_leer">
+<rect x="779" y="69" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="70" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="932.5" y="148" width="60" height="60" viewBox="0 0 20 20" overflow="hidden">
+<title id="k2_title">kein Schaltpunkt (IO)</title>
+  <rect width="20" height="20" fill="none"/>
+</svg>
+<text x="962.5" y="287" class="name">Schaltpunkt_IO_leer</text>
+<text x="962.5" y="308" class="mass">20 × 20 px</text>
+</g>
+<g id="Schaltpunkt_Pfeil_links_aus">
+<rect x="1159" y="69" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="70" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1312.5" y="148" width="60" height="60" viewBox="0 0 20 20" overflow="hidden">
+<title id="k3_title">Ausschaltpunkt (Pfeil links)</title>
+  <rect width="20" height="20" fill="none"/><g transform="rotate(180 10 10)"><path d="M4,3.5 L17,10 L4,16.5 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" opacity=".9"/><path d="M4,3.5 L17,10 L4,16.5 Z" fill="#4D4D4D"/></g>
+</svg>
+<text x="1342.5" y="287" class="name">Schaltpunkt_Pfeil_links_aus</text>
+<text x="1342.5" y="308" class="mass">20 × 20 px</text>
+</g>
+<g id="Schaltpunkt_Pfeil_links_ein">
+<rect x="19" y="357" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="358" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="172.5" y="436" width="60" height="60" viewBox="0 0 20 20" overflow="hidden">
+<title id="k4_title">Einschaltpunkt (Pfeil links)</title>
+  <rect width="20" height="20" fill="none"/><g transform="rotate(180 10 10)"><path d="M4,3.5 L17,10 L4,16.5 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" opacity=".9"/><path d="M4,3.5 L17,10 L4,16.5 Z" fill="#E0463C"/></g>
+</svg>
+<text x="202.5" y="575" class="name">Schaltpunkt_Pfeil_links_ein</text>
+<text x="202.5" y="596" class="mass">20 × 20 px</text>
+</g>
+<g id="Schaltpunkt_Pfeil_links_leer">
+<rect x="399" y="357" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="358" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="552.5" y="436" width="60" height="60" viewBox="0 0 20 20" overflow="hidden">
+<title id="k5_title">kein Schaltpunkt (Pfeil links)</title>
+  <rect width="20" height="20" fill="none"/>
+</svg>
+<text x="582.5" y="575" class="name">Schaltpunkt</text>
+<text x="582.5" y="593" class="name">Pfeil_links_leer</text>
+<text x="582.5" y="614" class="mass">20 × 20 px</text>
+</g>
+<g id="Schaltpunkt_Pfeil_oben_aus">
+<rect x="779" y="357" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="358" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="932.5" y="436" width="60" height="60" viewBox="0 0 20 20" overflow="hidden">
+<title id="k6_title">Ausschaltpunkt (Pfeil oben)</title>
+  <rect width="20" height="20" fill="none"/><g transform="rotate(270 10 10)"><path d="M4,3.5 L17,10 L4,16.5 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" opacity=".9"/><path d="M4,3.5 L17,10 L4,16.5 Z" fill="#4D4D4D"/></g>
+</svg>
+<text x="962.5" y="575" class="name">Schaltpunkt_Pfeil_oben_aus</text>
+<text x="962.5" y="596" class="mass">20 × 20 px</text>
+</g>
+<g id="Schaltpunkt_Pfeil_oben_ein">
+<rect x="1159" y="357" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="358" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1312.5" y="436" width="60" height="60" viewBox="0 0 20 20" overflow="hidden">
+<title id="k7_title">Einschaltpunkt (Pfeil oben)</title>
+  <rect width="20" height="20" fill="none"/><g transform="rotate(270 10 10)"><path d="M4,3.5 L17,10 L4,16.5 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" opacity=".9"/><path d="M4,3.5 L17,10 L4,16.5 Z" fill="#E0463C"/></g>
+</svg>
+<text x="1342.5" y="575" class="name">Schaltpunkt_Pfeil_oben_ein</text>
+<text x="1342.5" y="596" class="mass">20 × 20 px</text>
+</g>
+<g id="Schaltpunkt_Pfeil_oben_leer">
+<rect x="19" y="645" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="646" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="172.5" y="724" width="60" height="60" viewBox="0 0 20 20" overflow="hidden">
+<title id="k8_title">kein Schaltpunkt (Pfeil oben)</title>
+  <rect width="20" height="20" fill="none"/>
+</svg>
+<text x="202.5" y="863" class="name">Schaltpunkt_Pfeil_oben_leer</text>
+<text x="202.5" y="884" class="mass">20 × 20 px</text>
+</g>
+<g id="Schaltpunkt_Pfeil_rechts_aus">
+<rect x="399" y="645" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="646" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="552.5" y="724" width="60" height="60" viewBox="0 0 20 20" overflow="hidden">
+<title id="k9_title">Ausschaltpunkt (Pfeil rechts)</title>
+  <rect width="20" height="20" fill="none"/><path d="M4,3.5 L17,10 L4,16.5 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" opacity=".9"/><path d="M4,3.5 L17,10 L4,16.5 Z" fill="#4D4D4D"/>
+</svg>
+<text x="582.5" y="863" class="name">Schaltpunkt</text>
+<text x="582.5" y="881" class="name">Pfeil_rechts_aus</text>
+<text x="582.5" y="902" class="mass">20 × 20 px</text>
+</g>
+<g id="Schaltpunkt_Pfeil_rechts_ein">
+<rect x="779" y="645" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="646" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="932.5" y="724" width="60" height="60" viewBox="0 0 20 20" overflow="hidden">
+<title id="k10_title">Einschaltpunkt (Pfeil rechts)</title>
+  <rect width="20" height="20" fill="none"/><path d="M4,3.5 L17,10 L4,16.5 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" opacity=".9"/><path d="M4,3.5 L17,10 L4,16.5 Z" fill="#E0463C"/>
+</svg>
+<text x="962.5" y="863" class="name">Schaltpunkt</text>
+<text x="962.5" y="881" class="name">Pfeil_rechts_ein</text>
+<text x="962.5" y="902" class="mass">20 × 20 px</text>
+</g>
+<g id="Schaltpunkt_Pfeil_rechts_leer">
+<rect x="1159" y="645" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="646" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1312.5" y="724" width="60" height="60" viewBox="0 0 20 20" overflow="hidden">
+<title id="k11_title">kein Schaltpunkt (Pfeil rechts)</title>
+  <rect width="20" height="20" fill="none"/>
+</svg>
+<text x="1342.5" y="863" class="name">Schaltpunkt</text>
+<text x="1342.5" y="881" class="name">Pfeil_rechts_leer</text>
+<text x="1342.5" y="902" class="mass">20 × 20 px</text>
+</g>
+<g id="Schaltpunkt_Pfeil_unten_aus">
+<rect x="19" y="933" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="934" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="172.5" y="1012" width="60" height="60" viewBox="0 0 20 20" overflow="hidden">
+<title id="k12_title">Ausschaltpunkt (Pfeil unten)</title>
+  <rect width="20" height="20" fill="none"/><g transform="rotate(90 10 10)"><path d="M4,3.5 L17,10 L4,16.5 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" opacity=".9"/><path d="M4,3.5 L17,10 L4,16.5 Z" fill="#4D4D4D"/></g>
+</svg>
+<text x="202.5" y="1151" class="name">Schaltpunkt_Pfeil_unten_aus</text>
+<text x="202.5" y="1172" class="mass">20 × 20 px</text>
+</g>
+<g id="Schaltpunkt_Pfeil_unten_ein">
+<rect x="399" y="933" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="934" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="552.5" y="1012" width="60" height="60" viewBox="0 0 20 20" overflow="hidden">
+<title id="k13_title">Einschaltpunkt (Pfeil unten)</title>
+  <rect width="20" height="20" fill="none"/><g transform="rotate(90 10 10)"><path d="M4,3.5 L17,10 L4,16.5 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" opacity=".9"/><path d="M4,3.5 L17,10 L4,16.5 Z" fill="#E0463C"/></g>
+</svg>
+<text x="582.5" y="1151" class="name">Schaltpunkt_Pfeil_unten_ein</text>
+<text x="582.5" y="1172" class="mass">20 × 20 px</text>
+</g>
+<g id="Schaltpunkt_Pfeil_unten_leer">
+<rect x="779" y="933" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="934" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="932.5" y="1012" width="60" height="60" viewBox="0 0 20 20" overflow="hidden">
+<title id="k14_title">kein Schaltpunkt (Pfeil unten)</title>
+  <rect width="20" height="20" fill="none"/>
+</svg>
+<text x="962.5" y="1151" class="name">Schaltpunkt</text>
+<text x="962.5" y="1169" class="name">Pfeil_unten_leer</text>
+<text x="962.5" y="1190" class="mass">20 × 20 px</text>
+</g>
+<g id="Schaltpunkt_Plakette_aus">
+<rect x="1159" y="933" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="934" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1312.5" y="1012" width="60" height="60" viewBox="0 0 20 20" overflow="hidden">
+<title id="k15_title">Ausschaltpunkt (Plakette)</title>
+  <rect width="20" height="20" fill="none"/><defs><linearGradient id="k15_g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EDEDED"/><stop offset="1" stop-color="#A6A6A6"/></linearGradient></defs><circle cx="10" cy="10" r="8.4" fill="url(#k15_g)" stroke="#808080" stroke-width="1.2"/><path d="M7.2,7.2 a4.1,4.1 0 1 0 5.6,0" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/><path d="M10,5.2 V9.6" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+</svg>
+<text x="1342.5" y="1151" class="name">Schaltpunkt_Plakette_aus</text>
+<text x="1342.5" y="1172" class="mass">20 × 20 px</text>
+</g>
+<g id="Schaltpunkt_Plakette_ein">
+<rect x="19" y="1221" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="1222" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="172.5" y="1300" width="60" height="60" viewBox="0 0 20 20" overflow="hidden">
+<title id="k16_title">Einschaltpunkt (Plakette)</title>
+  <rect width="20" height="20" fill="none"/><defs><linearGradient id="k16_g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A8DC96"/><stop offset="1" stop-color="#3E9A3A"/></linearGradient></defs><circle cx="10" cy="10" r="8.4" fill="url(#k16_g)" stroke="#2F7A2C" stroke-width="1.2"/><path d="M7.2,7.2 a4.1,4.1 0 1 0 5.6,0" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/><path d="M10,5.2 V9.6" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+</svg>
+<text x="202.5" y="1439" class="name">Schaltpunkt_Plakette_ein</text>
+<text x="202.5" y="1460" class="mass">20 × 20 px</text>
+</g>
+<g id="Schaltpunkt_Plakette_leer">
+<rect x="399" y="1221" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="1222" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="552.5" y="1300" width="60" height="60" viewBox="0 0 20 20" overflow="hidden">
+<title id="k17_title">kein Schaltpunkt (Plakette)</title>
+  <rect width="20" height="20" fill="none"/>
+</svg>
+<text x="582.5" y="1439" class="name">Schaltpunkt_Plakette_leer</text>
+<text x="582.5" y="1460" class="mass">20 × 20 px</text>
+</g>
+<g id="Schaltpunkt_Punkt_aus">
+<rect x="779" y="1221" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="1222" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="932.5" y="1300" width="60" height="60" viewBox="0 0 20 20" overflow="hidden">
+<title id="k18_title">Ausschaltpunkt (Punkt)</title>
+  <rect width="20" height="20" fill="none"/><defs><linearGradient id="k18_g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EDEDED"/><stop offset="1" stop-color="#A6A6A6"/></linearGradient></defs><circle cx="10" cy="10" r="6.4" fill="url(#k18_g)" stroke="#FFFFFF" stroke-width="1.4"/><ellipse cx="8.4" cy="7.8" rx="2.4" ry="1.4" fill="#FFFFFF" opacity=".5"/>
+</svg>
+<text x="962.5" y="1439" class="name">Schaltpunkt_Punkt_aus</text>
+<text x="962.5" y="1460" class="mass">20 × 20 px</text>
+</g>
+<g id="Schaltpunkt_Punkt_ein">
+<rect x="1159" y="1221" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="1222" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1312.5" y="1300" width="60" height="60" viewBox="0 0 20 20" overflow="hidden">
+<title id="k19_title">Einschaltpunkt (Punkt)</title>
+  <rect width="20" height="20" fill="none"/><defs><linearGradient id="k19_g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A8DC96"/><stop offset="1" stop-color="#3E9A3A"/></linearGradient></defs><circle cx="10" cy="10" r="6.4" fill="url(#k19_g)" stroke="#FFFFFF" stroke-width="1.4"/><ellipse cx="8.4" cy="7.8" rx="2.4" ry="1.4" fill="#FFFFFF" opacity=".5"/>
+</svg>
+<text x="1342.5" y="1439" class="name">Schaltpunkt_Punkt_ein</text>
+<text x="1342.5" y="1460" class="mass">20 × 20 px</text>
+</g>
+<g id="Schaltpunkt_Punkt_leer">
+<rect x="19" y="1509" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="1510" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="172.5" y="1588" width="60" height="60" viewBox="0 0 20 20" overflow="hidden">
+<title id="k20_title">kein Schaltpunkt (Punkt)</title>
+  <rect width="20" height="20" fill="none"/>
+</svg>
+<text x="202.5" y="1727" class="name">Schaltpunkt_Punkt_leer</text>
+<text x="202.5" y="1748" class="mass">20 × 20 px</text>
+</g>
+</svg>

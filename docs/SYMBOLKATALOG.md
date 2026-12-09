@@ -421,6 +421,21 @@ Einzelne Flanschanschlüsse zum Anlegen an Geräte oder Leitungen, alle 24 × 24
 - Für `Freigabe_Haken` und `Freigabe_Ein` zusätzlich `_an_gedrueckt` und `_aus_gedrueckt`, z. B. als Taster-Rückmeldung oder für den gedrückten Zustand eines Buttons: Verlauf umgedreht (oben dunkel), Schattenbogen innen oben, Zeichen auf 90 % verkleinert und 0,7 px tiefer. Farben wie `_an` bzw. `_aus`.
 - Umschalten über Boolean-Binding auf `image`. Erzeugt mit `tools/freigabe.py`.
 
+### Schaltpunkte (`symbole/anzeigen/schaltpunkte/`)
+
+- Marken für den Einschalt- und den Ausschaltpunkt an Speicher- oder Kreisfühlern (z. B. Pufferspeicher T1 … T7), zum Danebenlegen an den Fühler.
+- Alle Dateien 20 × 20, Marke mittig bei (10 | 10). Zu jeder Variante (und Richtung) gibt es `_leer`: gleich groß, ohne Inhalt, für Fühler, die gerade kein Schaltpunkt sind. So kann jeder Fühler ein eigenes Picture bekommen, das per Enum- oder Boolean-Binding auf `image` zwischen `_ein`, `_aus` und `_leer` umschaltet, ohne zu springen.
+- Farben nach Styleguide „Zustandsfarben“ (ein = Betrieb grün, aus = grau), beim Pfeil die Farben der Umschaltpfeile.
+
+| Variante | Einschaltpunkt (`_ein`) | Ausschaltpunkt (`_aus`) |
+| --- | --- | --- |
+| `Schaltpunkt_Plakette` | runde Plakette grün mit weißem Ein-Symbol, wie `Freigabe_Ein` | dasselbe grau |
+| `Schaltpunkt_IO` | volle Fläche grün mit weißem Rand (Stil Endlage), weißes Normzeichen I | grau (`#808080`), weißes O |
+| `Schaltpunkt_Punkt` | großer Fühlerpunkt grün mit Glanz und weißem Rand; direkt auf den Fühlerpunkt legen | dasselbe grau; am dezentesten |
+| `Schaltpunkt_Pfeil_{rechts,links,oben,unten}` | Pfeil heizrot `#E0463C` mit weißem Halo, Spitze zeigt in Richtung (auf den Fühler) | neutral `#4D4D4D` |
+
+- Statisch. Erzeugt mit `tools/schaltpunkt.py`.
+
 ### Brandalarm (`symbole/anzeigen/alarm/`)
 
 - `Brandalarm_{normal,alarm}`: 40 × 24, eckige Plakette 24 × 24 (wie Kanalrauchmelder und Frostschutzwächter) mittig bei x = 8, links und rechts Platz für Alarmwellen. Beide Dateien gleich groß, Plakette immer an derselben Stelle.

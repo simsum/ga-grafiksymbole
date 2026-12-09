@@ -52,7 +52,7 @@ symbole/                 nur SVG-Dateien, immer in symbole/<Fachbereich>/<Gruppe
     hydraulik/anschluesse/  Fun-Flansche, undicht (tropfen)
     hydraulik/erzeuger/  Fun-Wärmepumpe mit Gesicht im Lüfter (aus, Betrieb, Störung, Abtauen), Fun-Gastherme (auch Freigabe mit Zündvorgang), Fun-Ölwannenheizung (Anbau unter die Wärmepumpe)
     navigation/          Navigationsbuttons 280 × 72 (normal/aktiv), Zeitprogramm-Buttons in Blau, Monatsleiste
-    schriftzuege/        Reine Schriftzüge im Stil der Buttons (Wärmepumpe, Pufferspeicher, Gastherme, Heizkreis)
+    schriftzuege/        Reine Schriftzüge im Stil der Buttons (Anlagenteile, Geschosse, Außenbereiche)
   bedienung/
     tableau/             Tasten (Dimmen, Jalousie, Licht, Multimedia, leer) und Wertfeld für Bedientableaus
   topologie/

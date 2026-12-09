@@ -17,7 +17,7 @@ symbole/                 nur SVG-Dateien, immer in symbole/<Fachbereich>/<Gruppe
       trennlinien_<design>/  Trennlinien in 34 Längen (40 … 1920) für seitenverhältnistreue Displays
       flaechen_{hell,dunkel}/ Bereichsflächen im Raster 100 … 1200 (225 Formate je Art)
   lueftung/
-    klimageraete/        Klimakonvektor
+    klimageraete/        Klimakonvektor, Gebläsekonvektor Truhe (Stufe 0 … 10, neutral/heizen/kühlen, Störung)
     ventilatoren/        Ventilatoren in vier Richtungen und fünf Zuständen, auch mit Lüfterflügel
     filter/              Luftfilter und Taschenfilter, sauber und verschmutzt
     rauchmelder/         Kanalrauchmelder (normal, Luftstrom, Wartung, Alarm, Störung)
@@ -89,6 +89,7 @@ tools/
   zip_erstellen.py       Packt symbole/ und LICENSE in dist/ga-grafiksymbole.zip (von der Action genutzt)
   freigabe.py            Erzeugt die Freigabe-Anzeigen unter symbole/anzeigen/freigabe/
   schaltpunkt.py         Erzeugt die Schaltpunkt-Marken unter symbole/anzeigen/schaltpunkte/
+  geblaesekonvektor.py   Erzeugt den Gebläsekonvektor (Truhe) unter symbole/lueftung/klimageraete/
   brandalarm.py          Erzeugt die Brandalarm-Anzeige unter symbole/anzeigen/alarm/
   heizungsnotschalter.py Erzeugt die Heizungs-Notschalter-Anzeige unter symbole/anzeigen/alarm/
   aussenwerte.py         Erzeugt die Außenwert-Symbole unter symbole/anzeigen/aussenwerte/

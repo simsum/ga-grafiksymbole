@@ -591,8 +591,11 @@ Unter `symbole/fun/navigation/`, 280 × 72, Cartoon-Stil passend zu den Fun-Symb
 
 ### Schriftzüge
 
-Unter `symbole/fun/schriftzuege/`, nur die Beschriftung im Stil der Fun-Buttons, ohne Knopf und Icon. Zum Beschriften von Anlagenteilen auf Fun-Seiten.
+Unter `symbole/fun/schriftzuege/`, nur die Beschriftung im Stil der Fun-Buttons, ohne Knopf und Icon. Zum Beschriften von Anlagenteilen und Gebäudebereichen auf Fun-Seiten.
 
-- `Fun_Schriftzug_{Waermepumpe,Pufferspeicher,Gastherme,Heizkreis}`: Chewy 38 px wie auf den Buttons, helle Füllung `#fffbe6` mit 5 px brauner Kontur `#2b1600`, als Pfade (kein `<text>`). Hintergrund transparent.
-- Einheitlich 48 px hoch mit gleicher Grundlinie, Breite nach Text (Wärmepumpe 206, Pufferspeicher 232, Gastherme 167, Heizkreis 143), damit die Schrift mit `scale=fitRatio` bei gleicher Höhe überall gleich groß ist.
-- Erzeugt mit `tools/schriftzuege.py` (benötigt fonttools, Schrift wie bei `tools/monatsleiste.py`). Weitere Begriffe in der Liste `SCHRIFTZUEGE` ergänzen.
+- Anlagenteile: `Fun_Schriftzug_{Waermepumpe,Pufferspeicher,Gastherme,Heizkreis}`.
+- Gebäudebereiche: `Fun_Schriftzug_{Keller,Erdgeschoss,Obergeschoss,Dachgeschoss,Spitzboden,Heizungsraum,Garage}`.
+- Außenbereiche: `Fun_Schriftzug_{Garten,Terrasse,Gartenhaus,Eingang}`.
+- Alle: Chewy 38 px wie auf den Buttons, helle Füllung `#fffbe6` mit 5 px brauner Kontur `#2b1600`, als Pfade (kein `<text>`). Hintergrund transparent.
+- Einheitlich 48 px hoch mit gleicher Grundlinie, Breite nach Text (z. B. Keller 97, Wärmepumpe 206, Pufferspeicher 232), damit die Schrift mit `scale=fitRatio` bei gleicher Höhe überall gleich groß ist.
+- Erzeugt mit `tools/schriftzuege.py` (benötigt fonttools, Schrift wie bei `tools/monatsleiste.py`). Weitere Begriffe in der Liste `SCHRIFTZUEGE` ergänzen; der Rahmen ist fest, damit vorhandene Schriftzüge beim Ergänzen gleich bleiben.

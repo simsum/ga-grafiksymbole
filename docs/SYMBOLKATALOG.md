@@ -471,6 +471,20 @@ Einzelne Flanschanschlüsse zum Anlegen an Geräte oder Leitungen, alle 24 × 24
 
 - Vorschlag Grenzwerte: Frost < 0 °C, kalt 0–10 °C, mild 10–20 °C, warm 20–28 °C, heiß > 28 °C; trocken < 35 %rF, normal 35–70 %rF, feucht > 70 %rF. Umschalten über `image`-Binding mit Konverter (siehe NIAGARA.md). Erzeugt mit `tools/aussenwerte.py`.
 
+### Raumliste (`symbole/anzeigen/raumliste/`)
+
+- Kleine Symbole als Spaltenköpfe über den Wert- und Sollwertfeldern einer Raumliste. Nur Icon, ohne Text. Statisch.
+- 16 × 16 (passt in die Zeilenhöhe der Wertfelder), dieselbe Zeichnung zusätzlich als 20 × 20 mit Zusatz `_20`. Kontur `#4F5A66` (etwas dunkler als sonst, damit sie auf farbigem Hintergrund trägt), Füllung weiß.
+
+| Datei | Spalte | Aussehen |
+| --- | --- | --- |
+| `Raumliste_Raumtemperatur` | Raumtemperatur | Haus mit rotem Thermometer |
+| `Raumliste_Ventil` | Ventilstellung | Ventil mit Antrieb |
+| `Raumliste_Luefter` | Lüfter | Ventilator mit blauen Flügeln |
+| `Raumliste_Sollwert` | Sollwert | Thermometer orange mit Soll-Pfeil |
+
+- Erzeugt mit `tools/raumliste.py`.
+
 ## Bedienung
 
 ### Tableau (`symbole/bedienung/tableau/`)

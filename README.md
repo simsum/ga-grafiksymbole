@@ -51,10 +51,10 @@ symbole/                 nur SVG-Dateien, immer in symbole/<Fachbereich>/<Gruppe
     hydraulik/speicher/  Fun-Pufferspeicher
     hydraulik/anschluesse/  Fun-Flansche, undicht (tropfen)
     hydraulik/erzeuger/  Fun-Wärmepumpe mit Gesicht im Lüfter (aus, Betrieb, Störung, Abtauen), Fun-Gastherme (auch Freigabe mit Zündvorgang), Fun-Ölwannenheizung (Anbau unter die Wärmepumpe)
-    navigation/          Navigationsbuttons 280 × 72 (normal/aktiv), Zeitprogramm-Buttons in Blau, Monatsleiste
+    navigation/          Navigationsbuttons 280 × 72 (normal/aktiv), Zeitprogramm- und Anwesenheits-Buttons in Blau, Monatsleiste
     schriftzuege/        Reine Schriftzüge im Stil der Buttons (Anlagenteile, Geschosse, Außenbereiche)
   bedienung/
-    tableau/             Tasten (Dimmen, Jalousie, Licht, Multimedia, leer) und Wertfeld für Bedientableaus
+    tableau/             Tasten (Dimmen, Jalousie, Licht, Multimedia, Anwesenheit, leer) und Wertfeld für Bedientableaus
   topologie/
     automation/          Controller, I/O-Module, GLT-Leitrechner
     netzwerk/            Ethernet-Switches
@@ -105,6 +105,7 @@ tools/
   flusspfeile_diagonal.py  Erzeugt die diagonalen Flusspfeile (45°) unter symbole/allgemein/flusspfeile/
   bereiche.py            Erzeugt Trennlinien, Bereichsflächen und Seitenhintergrund unter symbole/allgemein/bereiche/
   kopfzeilen.py          Erzeugt Kopfzeilen und Außenwert-Felder unter symbole/allgemein/kopfzeilen/
+  anwesenheit.py         Erzeugt die Anwesenheits-Tasten (Tableau klein/groß) und Fun-Buttons (blau)
   uebersichten.py        Erzeugt die Übersichtsgrafiken in docs/uebersicht/ aus den SVGs (ohne Zusatzpakete)
 ```
 

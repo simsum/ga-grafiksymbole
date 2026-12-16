@@ -51,10 +51,11 @@ symbole/                 nur SVG-Dateien, immer in symbole/<Fachbereich>/<Gruppe
     hydraulik/speicher/  Fun-Pufferspeicher
     hydraulik/anschluesse/  Fun-Flansche, undicht (tropfen)
     hydraulik/erzeuger/  Fun-Wärmepumpe mit Gesicht im Lüfter (aus, Betrieb, Störung, Abtauen), Fun-Gastherme (auch Freigabe mit Zündvorgang), Fun-Ölwannenheizung (Anbau unter die Wärmepumpe)
-    navigation/          Navigationsbuttons 280 × 72 (normal/aktiv), Zeitprogramm- und Anwesenheits-Buttons in Blau, Monatsleiste
+    navigation/          Navigationsbuttons 280 × 72 (normal/aktiv), Zeitprogramm-, Anwesenheits- und Betriebsarten-Buttons in Blau, Monatsleiste
     schriftzuege/        Reine Schriftzüge im Stil der Buttons (Anlagenteile, Geschosse, Außenbereiche)
   bedienung/
-    tableau/             Tasten (Dimmen, Jalousie, Licht, Multimedia, Anwesenheit, leer) und Wertfeld für Bedientableaus
+    dropdown/            Flache Dropdown-Einträge 240 × 48 (Betriebsarten: normal, ausgewählt, Kopf mit Pfeil)
+    tableau/             Tasten (Dimmen, Jalousie, Licht, Multimedia, Anwesenheit, Betriebsarten, leer) und Wertfeld für Bedientableaus
   topologie/
     automation/          Controller, I/O-Module, GLT-Leitrechner
     netzwerk/            Ethernet-Switches
@@ -106,6 +107,7 @@ tools/
   bereiche.py            Erzeugt Trennlinien, Bereichsflächen und Seitenhintergrund unter symbole/allgemein/bereiche/
   kopfzeilen.py          Erzeugt Kopfzeilen und Außenwert-Felder unter symbole/allgemein/kopfzeilen/
   anwesenheit.py         Erzeugt die Anwesenheits-Tasten (Tableau klein/groß) und Fun-Buttons (blau)
+  betriebsarten.py       Erzeugt die Betriebsarten-Dropdowns (Tableau, Fun-Button blau, flach)
   uebersichten.py        Erzeugt die Übersichtsgrafiken in docs/uebersicht/ aus den SVGs (ohne Zusatzpakete)
 ```
 
@@ -245,6 +247,9 @@ Raster für Displays, die nur seitenverhältnistreu skalieren (z. B. LOYTEC): [F
 ![Fun-Schriftzüge](docs/uebersicht/Uebersicht_fun_schriftzuege.svg)
 
 ### Bedienung – `symbole/bedienung`
+
+**Dropdown** (`dropdown`)
+![Dropdown](docs/uebersicht/Uebersicht_bedienung_dropdown.svg)
 
 **Tableau** (`tableau`)
 ![Tableau](docs/uebersicht/Uebersicht_bedienung_tableau.svg)

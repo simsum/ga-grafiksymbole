@@ -2,8 +2,8 @@
 """Erzeugt die Grafiken für ein Betriebsarten-Dropdown (z. B. Loytec-Display) in drei Ausführungen.
 
 Betriebsarten (Nummer = Reihenfolge in der Auswahl):
-  01 Automatik, 02 Bis abends weg, 03 Heute weg, 04 Wochenende weg, 05 2 Tage weg, 06 5 Tage weg,
-  07 7 Tage weg, 08 14 Tage weg, 09 Sommerbetrieb
+  01 Automatik, 02 Bis abends weg, 03 Heute weg, 04 WE weg (Wochenende), 05 2 Tage weg, 06 5 Tage weg,
+  07 7 Tage weg, 08 14 Tage weg, 09 Sommer (Sommerbetrieb)
 
 Je Betriebsart drei Dateien: Eintrag in der Liste (normal), Eintrag ausgewählt und Kopf (geschlossenes
 Dropdown mit Pfeil rechts, zeigt die aktuelle Betriebsart).
@@ -41,12 +41,12 @@ BETRIEBSARTEN = [
     ("Automatik", "Automatik", "automatik"),
     ("BisAbendsWeg", "Bis abends weg", "abends"),
     ("HeuteWeg", "Heute weg", "heute"),
-    ("WochenendeWeg", "Wochenende weg", "wochenende"),
+    ("WochenendeWeg", "WE weg", "wochenende"),
     ("2TageWeg", "2 Tage weg", "tage2"),
     ("5TageWeg", "5 Tage weg", "tage5"),
     ("7TageWeg", "7 Tage weg", "tage7"),
     ("14TageWeg", "14 Tage weg", "tage14"),
-    ("Sommerbetrieb", "Sommerbetrieb", "sommer"),
+    ("Sommerbetrieb", "Sommer", "sommer"),
 ]
 
 

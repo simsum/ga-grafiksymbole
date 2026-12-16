@@ -494,7 +494,7 @@ Tasten und Wertfeld für Bedientableaus (Raumbedienung), hellgrau mit Schatten, 
 Flache Einträge für Auswahllisten (z. B. Loytec-Display), 240 × 48: weiße Zeile mit grauem Rand, Piktogramm in einem Kreis links, Text Arial fett (als Pfad).
 
 - `Dropdown_Betriebsart_<NN>_<Betriebsart>_{normal,ausgewaehlt,kopf}`: `ausgewaehlt` blau (`#2C84DE`) mit weißer Schrift, `kopf` mit Trennstrich und blauem Pfeil rechts (geschlossenes Dropdown, zeigt die aktuelle Betriebsart).
-- Die Nummer gibt die Reihenfolge in der Auswahl vor, damit die Dateien sortiert in der richtigen Reihenfolge stehen: `01_Automatik` (A mit Kreispfeilen), `02_BisAbendsWeg` (Sonnenuntergang), `03_HeuteWeg` (offene Tür), `04_WochenendeWeg` (Kalender, Sa/So markiert), `05_2TageWeg`, `06_5TageWeg`, `07_7TageWeg`, `08_14TageWeg` (Koffer mit Zahl), `09_Sommerbetrieb` (Sonne, durchgestrichene Flamme). Die Zahl steht hier fest im SVG.
+- Die Nummer gibt die Reihenfolge in der Auswahl vor, damit die Dateien sortiert in der richtigen Reihenfolge stehen: `01_Automatik` (A mit Kreispfeilen), `02_BisAbendsWeg` (Sonnenuntergang), `03_HeuteWeg` (offene Tür), `04_WochenendeWeg` (Text „WE weg“, Kalender mit markiertem Sa/So), `05_2TageWeg`, `06_5TageWeg`, `07_7TageWeg`, `08_14TageWeg` (Koffer mit Zahl), `09_Sommerbetrieb` (Text „Sommer“, Sonne und durchgestrichene Flamme). Die Zahl steht hier fest im SVG.
 - Dieselben Betriebsarten gibt es als Tableau-Zeile (`symbole/bedienung/tableau/Taste_Betriebsart_*`) und als Fun-Button (`symbole/fun/navigation/Fun_Button_Betriebsart_*`). Erzeugt mit `tools/betriebsarten.py` (benötigt fonttools).
 
 ## Fun

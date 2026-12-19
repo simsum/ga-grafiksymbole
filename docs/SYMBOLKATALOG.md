@@ -627,7 +627,7 @@ Unter `symbole/fun/schriftzuege/`, nur die Beschriftung im Stil der Fun-Buttons,
 
 - Anlagenteile: `Fun_Schriftzug_{Waermepumpe,Pufferspeicher,Gastherme,Heizkreis,Heizung,PV_Anlage}`.
 - Seiten/Themen: `Fun_Schriftzug_{PV_Vorhersage,Allgemein}`.
-- Gebäudebereiche: `Fun_Schriftzug_{Keller,Erdgeschoss,Obergeschoss,Dachgeschoss,Spitzboden,Heizungsraum,Garage}`.
+- Gebäudebereiche: `Fun_Schriftzug_{Keller,Erdgeschoss,Obergeschoss,Dachgeschoss,Dachboden,Spitzboden,Heizungsraum,Garage}`.
 - Außenbereiche: `Fun_Schriftzug_{Garten,Terrasse,Gartenhaus,Eingang}`.
 - Alle: Chewy 38 px wie auf den Buttons, helle Füllung `#fffbe6` mit 5 px brauner Kontur `#2b1600`, als Pfade (kein `<text>`). Hintergrund transparent.
 - Einheitlich 48 px hoch mit gleicher Grundlinie, Breite nach Text (z. B. Keller 97, Wärmepumpe 206, Pufferspeicher 232), damit die Schrift mit `scale=fitRatio` bei gleicher Höhe überall gleich groß ist.

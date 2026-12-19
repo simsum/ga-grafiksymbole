@@ -45,6 +45,7 @@ symbole/                 nur SVG-Dateien, immer in symbole/<Fachbereich>/<Gruppe
     alarm/               Brandalarm (normal, Alarm), Heizungs-Notschalter (normal, ausgelöst)
     aussenwerte/         Thermometer und Tropfen vor Außentemperatur und -feuchte (grau, flach, plastisch, zustandsabhängig)
     ruecklaufbegrenzung/ Rücklaufbegrenzung aktiv: Rücklauffühler (35 × 20, 4 Lagen) und Ventilhub-Badge (20 × 20), je aus/aktiv, Badge auch leer
+    tueren_fenster/      Haustür, Schiebetür, Fenster, Dachfenster je auf/zu, 16 × 16 und 20 × 20 (grau, flach, plastisch)
   fun/                   Verspielte Cartoon-Symbole, animiert, Gruppen wie in der Hauptstruktur
     anzeigen/            Außentemperatur, -feuchte, CO₂; Tageszeit, Sonnenauf-/-untergang, Wochenende, Sommer-/Winterzeit, Jahreszeit, Kalenderwoche, Erdbahn, Silvester
     hydraulik/pumpen/    Fun-Pumpen
@@ -95,6 +96,7 @@ tools/
   heizungsnotschalter.py Erzeugt die Heizungs-Notschalter-Anzeige unter symbole/anzeigen/alarm/
   aussenwerte.py         Erzeugt die Außenwert-Symbole unter symbole/anzeigen/aussenwerte/
   ruecklaufbegrenzung.py Erzeugt die Anzeigen zur Rücklaufbegrenzung unter symbole/anzeigen/ruecklaufbegrenzung/
+  tueren_fenster.py      Erzeugt die Tür- und Fenstersymbole unter symbole/anzeigen/tueren_fenster/
   zustandsfarben.py      Einheitliche Zustandsfarben (aus, Freigabe, Betrieb, Störung) für alle Erzeuger
   fun_waermepumpe.py     Erzeugt die Fun-Wärmepumpe unter symbole/fun/hydraulik/erzeuger/ (baut auf waermepumpe.py auf)
   fun_gastherme.py       Erzeugt die Fun-Gastherme unter symbole/fun/hydraulik/erzeuger/ (baut auf gastherme.py auf)

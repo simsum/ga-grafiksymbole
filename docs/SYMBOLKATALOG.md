@@ -471,6 +471,26 @@ Einzelne Flanschanschlüsse zum Anlegen an Geräte oder Leitungen, alle 24 × 24
 
 - Vorschlag Grenzwerte: Frost < 0 °C, kalt 0–10 °C, mild 10–20 °C, warm 20–28 °C, heiß > 28 °C; trocken < 35 %rF, normal 35–70 %rF, feucht > 70 %rF. Umschalten über `image`-Binding mit Konverter (siehe NIAGARA.md). Erzeugt mit `tools/aussenwerte.py`.
 
+### Türen und Fenster (`symbole/anzeigen/tueren_fenster/`)
+
+- Kleine Zustandssymbole für Türen und Fenster, gleiche Machart wie die Außenwerte: 16 × 16, dieselbe Zeichnung zusätzlich als 20 × 20 mit Zusatz `_20`. Statisch, ohne `clipPath`, ohne Animation. `auf` und `zu` einer Art sind gleich groß und liegen an derselben Stelle.
+- Dateien: `<Symbol>_{zu,auf}_{grau,flach,plastisch}[_20]`
+
+| Symbol | zu | auf |
+| --- | --- | --- |
+| `Haustuer` | Türblatt mit Fenster und Griff | Türblatt aufgeschwenkt, heller Durchgang |
+| `Schiebetuer` | zwei Glasflügel | ein Flügel hinter den anderen geschoben, heller Durchgang |
+| `Fenster` | zwei Flügel, Fensterbank | rechter Flügel nach innen gedreht |
+| `Dachfenster` | Klappfenster mit Griffleiste oben | oben angeschlagen, unten nach außen geklappt |
+
+| Stil | Aussehen |
+| --- | --- |
+| grau | nur graue Konturen `#808080` |
+| flach | Türblatt blau `#4AA8F0` (wie die Tür bei den Anwesenheits-Tasten), Glas hellblau, offener Durchgang hellgelb |
+| plastisch | wie flach, mit Verläufen |
+
+- Umschalten über `image`-Binding (Boolean: `true` = auf). Erzeugt mit `tools/tueren_fenster.py`.
+
 ## Bedienung
 
 ### Tableau (`symbole/bedienung/tableau/`)

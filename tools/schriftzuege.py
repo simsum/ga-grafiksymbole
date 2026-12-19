@@ -46,6 +46,10 @@ SCHRIFTZUEGE = [
     ("Eingang", "Eingang"),
     ("Heizungsraum", "Heizungsraum"),
     ("Garage", "Garage"),
+    ("PV_Vorhersage", "PV Vorhersage"),
+    ("Allgemein", "Allgemein"),
+    ("Heizung", "Heizung"),
+    ("PV_Anlage", "PV Anlage"),
 ]
 
 

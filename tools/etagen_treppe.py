@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Erzeugt Etagen_Treppe.svg und Etagen_Huegel.svg unter symbole/anzeigen/etagen/.
+"""Erzeugt Etagen_Treppe.svg, Etagen_Sollwertfeld.svg und Etagen_Huegel.svg unter symbole/anzeigen/etagen/.
 
 Etagen_Treppe: Seitengrafik (1024 × 600) für eine Etagen-Seite auf kleinen Displays im Stil der 60er Jahre, passend zu den
 Radiotasten: vier Elfenbeinrahmen mit goldenem Schriftzug (Keller, Erd-, Ober-, Dachgeschoss), versetzt an
-einer durchgehenden Treppe mit Handlauf. Hintergrund transparent. Je Raum ist ein helles Sollwertfeld
-eingezeichnet, Raumnamen und Werte kommen als Label der Visualisierung darüber.
+einer durchgehenden Treppe mit Handlauf. Hintergrund transparent. Raumnamen und Werte
+kommen als Label der Visualisierung darüber.
+Etagen_Sollwertfeld: helles Feld (84 × 26) als Hintergrund für einen Sollwert, je Raum einmal einsetzen.
 Etagen_Huegel: drei grüne Hügelflächen in derselben Größe, liegen zwischen Seitenhintergrund und Treppe.
 
 Schrift als Pfad: Yellowtail, siehe Kopf von tools/radiotasten.py. Benötigt fonttools.
@@ -20,13 +21,9 @@ from radiotasten import YELLOWTAIL, emblem, verlauf
 ROOT = Path(__file__).resolve().parent.parent
 BREITE, HOEHE = 1024, 600
 RAHMEN_B, RAHMEN_H = 392, 122
-# (Schriftzug, x, y des Rahmens, Zeilenmitten der Räume ab Rahmenoberkante); im Erdgeschoss bleibt
-# unter den zwei Räumen Platz für eine Zeile ohne Sollwert (z. B. Lüfter)
-ETAGEN = [("Keller", 11, 467, (67,)),
-          ("Erdgeschoss", 218, 331, (44, 73)),
-          ("Obergeschoss", 419, 202, (44, 73, 102)),
-          ("Dachgeschoss", 618, 72, (53, 87))]
-FELD_X, FELD_B, FELD_H = 291, 84, 26        # Sollwertfeld ab linker Rahmenkante
+# (Schriftzug, x, y des Rahmens)
+ETAGEN = [("Keller", 11, 467), ("Erdgeschoss", 218, 331), ("Obergeschoss", 419, 202), ("Dachgeschoss", 618, 72)]
+FELD_B, FELD_H = 84, 26                     # Sollwertfeld
 SCHRIFTZUG_MASSSTAB = .8
 STUFEN = 27
 TREPPE_X = 16                               # linkes Ende der Treppe auf dem untersten Rahmen
@@ -57,20 +54,23 @@ def treppe() -> list[str]:
     return s
 
 
-def rahmen(font: TTFont, schriftzug: str, x: int, y: int, zeilen: tuple[int, ...]) -> list[str]:
+def rahmen(font: TTFont, schriftzug: str, x: int, y: int) -> list[str]:
     m = SCHRIFTZUG_MASSSTAB
-    s = [f'<rect x="{x + 2}" y="{y + 3}" width="{RAHMEN_B}" height="{RAHMEN_H}" rx="6" opacity=".14"/>',
-         f'<rect x="{x + .5}" y="{y + .5}" width="{RAHMEN_B - 1}" height="{RAHMEN_H - 1}" rx="6" fill="url(#k)" stroke="{RAND}"/>',
-         f'<g transform="translate({x} {y}) scale({m})">' + "".join(emblem(font, schriftzug, 12 / m, 22 / m, (RAHMEN_B - 13) / m)[1]) + "</g>"]
-    for mitte in zeilen:
-        s.append(f'<rect x="{x + FELD_X + .5}" y="{y + mitte - FELD_H // 2 + .5}" width="{FELD_B - 1}" height="{FELD_H - 1}" '
-                 f'rx="3" fill="url(#feld)" stroke="#9A927F"/>')
-    return s
+    return [f'<rect x="{x + 2}" y="{y + 3}" width="{RAHMEN_B}" height="{RAHMEN_H}" rx="6" opacity=".14"/>',
+            f'<rect x="{x + .5}" y="{y + .5}" width="{RAHMEN_B - 1}" height="{RAHMEN_H - 1}" rx="6" fill="url(#k)" stroke="{RAND}"/>',
+            f'<g transform="translate({x} {y}) scale({m})">' + "".join(emblem(font, schriftzug, 12 / m, 22 / m, (RAHMEN_B - 13) / m)[1]) + "</g>"]
+
+
+def sollwertfeld() -> str:
+    d = verlauf("feld", (0, "#E4DFD0"), (.25, "#FFFDF6"), (1, "#FFFFFF"))
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{FELD_B}" height="{FELD_H}" viewBox="0 0 {FELD_B} {FELD_H}" role="img">\n'
+            f'  <title>Hintergrund für einen Sollwert</title>\n  <defs>{d}</defs>\n'
+            f'  <rect x=".5" y=".5" width="{FELD_B - 1}" height="{FELD_H - 1}" rx="3" fill="url(#feld)" stroke="#9A927F"/>\n</svg>\n')
 
 
 def seite(font: TTFont) -> str:
     d = (verlauf("k", (0, "#F6F3EA"), (1, "#D6D1C3")) + verlauf("holz", (0, "#8A5A34"), (1, "#4F2E17"))
-         + verlauf("feld", (0, "#E4DFD0"), (.25, "#FFFDF6"), (1, "#FFFFFF")) + emblem(font, "K", 0, 0, 0)[0])
+         + emblem(font, "K", 0, 0, 0)[0])
     s = treppe()
     for etage in ETAGEN:
         s += rahmen(font, *etage)
@@ -90,7 +90,8 @@ def main() -> None:
         sys.exit(f"Schrift nicht gefunden: {YELLOWTAIL} (siehe Kopf von tools/radiotasten.py)")
     ziel = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "symbole" / "anzeigen" / "etagen"
     ziel.mkdir(parents=True, exist_ok=True)
-    for name, inhalt in (("Etagen_Treppe", seite(TTFont(YELLOWTAIL))), ("Etagen_Huegel", huegel())):
+    for name, inhalt in (("Etagen_Treppe", seite(TTFont(YELLOWTAIL))), ("Etagen_Sollwertfeld", sollwertfeld()),
+                         ("Etagen_Huegel", huegel())):
         p = ziel / f"{name}.svg"
         p.write_text(inhalt, encoding="utf-8", newline="\n")
         print(p)

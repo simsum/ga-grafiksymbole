@@ -21,7 +21,7 @@
 | „M“ und dunkle Elemente | `#666666` |
 | Rohrachse | y = 15 (waagerecht) bzw. x = 15 (senkrecht) |
 
-Die kleinen Motorventile (`tools/ventile.py`, 30 × 40 und 30 × 46) nutzen dieselben Farben mit feineren Strichen (1,5 px) und Motorkreis r = 12,2; Rohrachsen siehe Symbolkatalog.
+Die kleinen Motorventile (`tools/ventile.py`, 30 × 40 und 30 × 46) nutzen dieselben Farben mit feineren Strichen (1,5 px) und Motorkreis r = 12,2; Rohrachsen siehe Symbolkatalog. Ihre Fließzeichen sind weiß mit dunklem Rand `#2A2A2A` und laufen mit 6,4 s je Durchgang bewusst ruhiger als bei Pumpen und Ventilatoren.
 
 ## Rohr- und Kanalfarben
 

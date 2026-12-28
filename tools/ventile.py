@@ -15,6 +15,17 @@ Das Dreiwegeventil arbeitet wie ein 3-Weg-Hubventil: A und AB liegen im Durchgan
 0 % = B-AB offen, 100 % = A-AB offen, dazwischen gegenläufig. AB führt immer die gemeinsame Menge und ist deshalb
 gleichbleibend hellgrün. {seite} ist die Lage von AB. Gilt für Mischen (A + B nach AB) und Verteilen (AB nach A + B).
 
+Dazu Varianten mit Fließanimation, gleiche Größe und gleicher Ventilkörper (nur zeigen, wenn wirklich etwas fließt):
+
+  durchgangsventile/fluss_{art}/Durchgangsventil_{lage}_{stufe}_Fluss_{richtung}_{art}.svg            Stufe 01 bis 10
+  dreiwegeventile/fluss_{art}/Dreiwegeventil_{lage}_AB_{seite}_{stufe}_{betrieb}_{art}.svg            Stufe 00 bis 10
+
+art       punkte (Fließpunkte) oder pfeile (Winkel), weiß mit dunklem Rand
+richtung  rechts/links bzw. unten/oben
+betrieb   mischen (A + B nach AB) oder verteilen (AB nach A + B)
+Ein Zeichen braucht 6,4 s durchs Ventil (bewusst ruhig). Beim Durchgangsventil sind je nach Öffnung 1 bis 4 Zeichen
+unterwegs; beim Dreiwegeventil immer 4, nach der Stellung auf A und B verteilt.
+
 Aufruf: python tools/ventile.py
 """
 import math
@@ -35,6 +46,8 @@ R, HOCH = 12.2, 8.2                               # Radius Motorkreis, halbe Hö
 L = 13.7                                          # Mitte bis Rohrende
 M = [(-7.5,8.6),(-7.5,-8.6),(-2.4,-8.6),(0,1.6),(2.4,-8.6),(7.5,-8.6),(7.5,8.6),(4.3,8.6),(4.3,-3.4),
      (1.5,6.6),(-1.5,6.6),(-4.3,-3.4),(-4.3,8.6)]
+FLUSS_DAUER, FLUSS_PLAETZE = 6.4, 4               # Sekunden je Durchlauf, höchstens gleichzeitig laufende Zeichen
+FLUSS_HELL, FLUSS_RAND = "#FFFFFF", "#2A2A2A"
 PULS = ('<animate attributeName="opacity" values="1;0.35;1" keyTimes="0;0.5;1" calcMode="spline" '
         'keySplines="0.45 0 0.55 1;0.45 0 0.55 1" dur="1.4s" repeatCount="indefinite"/>')
 
@@ -52,16 +65,66 @@ def seite(lage: str, ab: int) -> str:
     return (("links", "rechts") if lage.startswith("waagerecht") else ("oben", "unten"))[ab > 0]
 
 
-def ventil(wege: int, lage: str, n: int, ab: int = 1) -> str:
-    """wege: 2 oder 3; n: symbolState 0..11; ab: Seite des Tors AB (nur Dreiwege), 1 = rechts/unten, -1 = links/oben."""
+def punkt(wege: int, lage: str, x: float, y: float) -> tuple[float, float]:
+    """Gezeichnet wird mit waagerechtem Rohr und Motor oben; nur Punkte drehen, damit Licht und M aufrecht bleiben."""
+    lang = LAENGE[wege]
+    return {"waagerecht_oben": (x, y), "waagerecht_unten": (x, lang - y),
+            "senkrecht_links": (y, x), "senkrecht_rechts": (lang - y, x)}[lage]
+
+
+def fluss(art: str, wege: int, lage: str, n: int, ab: int, richtung: int) -> str:
+    """Laufende Zeichen über dem Ventilkörper.
+
+    richtung: Durchgangsventil 1 = nach rechts/unten, -1 = nach links/oben; Dreiwegeventil 1 = Mischen, -1 = Verteilen.
+    """
+    e = L - 1.6
+    mitte, links, rechts, unten = (punkt(wege, lage, MITTE + x, ACHSE + y) for x, y in ((0, 0), (-e, 0), (e, 0), (0, e)))
+    if wege == 2:
+        anzahl = max(1, round(FLUSS_PLAETZE * n / 10))
+        bahnen = [(links, rechts, i / anzahl) for i in range(anzahl)]
+    else:
+        tor_a, tor_ab = (links, rechts) if ab > 0 else (rechts, links)
+        ueber_a = round(FLUSS_PLAETZE * n / 10)
+        if 0 < n < 10:                            # beide Wege offen: über jeden läuft mindestens ein Zeichen
+            ueber_a = min(FLUSS_PLAETZE - 1, max(1, ueber_a))
+        bahnen = [(tor_a if (i + 1) * ueber_a // FLUSS_PLAETZE > i * ueber_a // FLUSS_PLAETZE else unten, tor_ab, i / FLUSS_PLAETZE)
+                  for i in range(FLUSS_PLAETZE)]
+    if richtung < 0:
+        bahnen = [(b, a, p) for a, b, p in bahnen]
+
+    s = []
+    for a, b, phase in bahnen:
+        # negativer Start: die Zeichen sind beim Umschalten des Bildes sofort verteilt
+        takt = f'dur="{z(FLUSS_DAUER)}s" begin="{z(-phase * FLUSS_DAUER) if phase else 0}s" repeatCount="indefinite"'
+        lauf = (f'<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" {takt}/>'
+                f'<animateTransform attributeName="transform" type="translate" '
+                f'values="{";".join(f"{z(x)} {z(y)}" for x, y in (a, mitte, b))}" {takt}/>')
+        if art == "punkte":
+            zeichen = f'<circle r="1.7" fill="{FLUSS_HELL}" stroke="{FLUSS_RAND}" stroke-width="0.7"/>'
+        else:
+            w1, w2 = (math.degrees(math.atan2(q[1] - p[1], q[0] - p[0])) for p, q in ((a, mitte), (mitte, b)))
+            winkel = 'd="M-1.6,-2.5 L1.2,0 L-1.6,2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"'
+            pfade = (f'<path {winkel} stroke="{FLUSS_RAND}" stroke-width="2.9"/>'
+                     f'<path {winkel} stroke="{FLUSS_HELL}" stroke-width="1.5"/>')
+            if abs(w1 - w2) < .01:
+                zeichen = f'<g transform="rotate({z(w1)})">{pfade}</g>'
+            else:                                 # am Knick in der Mitte umschwenken
+                zeichen = (f'<g><animateTransform attributeName="transform" type="rotate" calcMode="discrete" '
+                           f'values="{z(w1)};{z(w2)}" keyTimes="0;0.5" {takt}/>{pfade}</g>')
+        s.append(f'<g opacity="0">{lauf}{zeichen}</g>')
+    return "\n  ".join(s)
+
+
+def ventil(wege: int, lage: str, n: int, ab: int = 1, art: str = "", richtung: int = 1) -> str:
+    """wege: 2 oder 3; n: symbolState 0..11; ab: Seite des Tors AB (nur Dreiwege), 1 = rechts/unten, -1 = links/oben.
+
+    art: "" = ruhend, sonst Fließanimation "punkte" oder "pfeile" in richtung (siehe fluss)."""
     lang = LAENGE[wege]
     w, h = (BREITE, lang) if lage.startswith("waagerecht") else (lang, BREITE)
     stoerung, t = n == 11, n / 10
 
     def pkt(x: float, y: float) -> tuple[float, float]:
-        """Gezeichnet wird mit waagerechtem Rohr und Motor oben; nur Punkte drehen, damit Licht und M aufrecht bleiben."""
-        return {"waagerecht_oben": (x, y), "waagerecht_unten": (x, lang - y),
-                "senkrecht_links": (y, x), "senkrecht_rechts": (lang - y, x)}[lage]
+        return punkt(wege, lage, x, y)
 
     s = ["<defs>" + verlauf("gV", (0, "#E6E6E6"), (.07, "#E0E0E0"), (1, "#999999"))
          + (verlauf("gR", (0, STOERUNG[0]), (1, STOERUNG[1])) if stoerung else "") + "</defs>"]
@@ -91,6 +154,8 @@ def ventil(wege: int, lage: str, n: int, ab: int = 1) -> str:
 
     (ax, ay), (ex, ey) = pkt(MITTE, MOTOR + R), pkt(MITTE, ACHSE)
     s.append(f'<path d="M{z(ax)},{z(ay)} L{z(ex)},{z(ey)}" stroke="{GRAU}" stroke-width="1.9" stroke-linecap="round"/>')
+    if art:
+        s.append(fluss(art, wege, lage, n, ab, richtung))
 
     cx, cy = pkt(MITTE, MOTOR)
     k = f'cx="{z(cx)}" cy="{z(cy)}"'
@@ -130,6 +195,9 @@ def ventil(wege: int, lage: str, n: int, ab: int = 1) -> str:
         titel += f", {n * 10} % offen" if n else ", geschlossen"
     else:
         titel += f", Stellung {n * 10} %"
+    if art:
+        titel += (f", Fluss nach {seite(lage, richtung)}" if wege == 2 else ", Mischen" if richtung > 0 else ", Verteilen")
+        titel += ", Fließpunkte" if art == "punkte" else ", Fließpfeile"
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title">\n'
             f'  <title id="title">{titel}</title>\n  ' + "\n  ".join(s) + "\n</svg>\n")
 
@@ -144,9 +212,20 @@ def schreiben(gruppe: str, name: str, text: str) -> None:
 def main() -> None:
     for lage in LAGEN:
         for n in range(12):
-            schreiben("durchgangsventile", f"Durchgangsventil_{lage}_{STUFEN[2][n]}", ventil(2, lage, n))
+            name = f"Durchgangsventil_{lage}_{STUFEN[2][n]}"
+            schreiben("durchgangsventile", name, ventil(2, lage, n))
+            if 0 < n < 11:
+                for art in ("punkte", "pfeile"):
+                    for richtung in (1, -1):
+                        schreiben(f"durchgangsventile/fluss_{art}", f"{name}_Fluss_{seite(lage, richtung)}_{art}",
+                                  ventil(2, lage, n, 1, art, richtung))
             for ab in (1, -1):
-                schreiben("dreiwegeventile", f"Dreiwegeventil_{lage}_AB_{seite(lage, ab)}_{STUFEN[3][n]}", ventil(3, lage, n, ab))
+                name = f"Dreiwegeventil_{lage}_AB_{seite(lage, ab)}_{STUFEN[3][n]}"
+                schreiben("dreiwegeventile", name, ventil(3, lage, n, ab))
+                if n < 11:
+                    for art in ("punkte", "pfeile"):
+                        for richtung, betrieb in ((1, "mischen"), (-1, "verteilen")):
+                            schreiben(f"dreiwegeventile/fluss_{art}", f"{name}_{betrieb}_{art}", ventil(3, lage, n, ab, art, richtung))
 
 
 if __name__ == "__main__":

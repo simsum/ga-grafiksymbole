@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="30" height="46" viewBox="0 0 30 46" role="img" aria-labelledby="title">
+  <title id="title">Dreiwegeventil waagerecht, Motor oben, AB rechts, Stellung 30 %, Mischen, Fließpunkte</title>
+  <defs><linearGradient id="gV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E6E6E6"/><stop offset="0.07" stop-color="#E0E0E0"/><stop offset="1" stop-color="#999999"/></linearGradient></defs>
+  <polygon points="15,30.7 6.8,44.4 23.2,44.4" fill="url(#gV)"/>
+  <polygon points="6.8,44.4 12.67,34.59 17.33,34.59 23.2,44.4" fill="#3E9A3A"/>
+  <polygon points="15,30.7 6.8,44.4 23.2,44.4" fill="none" stroke="#999999" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="15,30.7 1.3,22.5 1.3,38.9" fill="url(#gV)"/>
+  <polygon points="1.3,22.5 5.94,25.27 5.94,36.13 1.3,38.9" fill="#3E9A3A"/>
+  <polygon points="15,30.7 1.3,22.5 1.3,38.9" fill="none" stroke="#999999" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="15,30.7 28.7,22.5 28.7,38.9" fill="url(#gV)"/>
+  <polygon points="15,30.7 28.7,22.5 28.7,38.9" fill="#A8DC96"/>
+  <polygon points="15,30.7 28.7,22.5 28.7,38.9" fill="none" stroke="#999999" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M15,25.3 L15,30.7" stroke="#808080" stroke-width="1.9" stroke-linecap="round"/>
+  <g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="6.4s" begin="0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="15 42.8;15 30.7;27.1 30.7" dur="6.4s" begin="0s" repeatCount="indefinite"/><circle r="1.7" fill="#FFFFFF" stroke="#2A2A2A" stroke-width="0.7"/></g>
+  <g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="6.4s" begin="-1.6s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="15 42.8;15 30.7;27.1 30.7" dur="6.4s" begin="-1.6s" repeatCount="indefinite"/><circle r="1.7" fill="#FFFFFF" stroke="#2A2A2A" stroke-width="0.7"/></g>
+  <g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="6.4s" begin="-3.2s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="15 42.8;15 30.7;27.1 30.7" dur="6.4s" begin="-3.2s" repeatCount="indefinite"/><circle r="1.7" fill="#FFFFFF" stroke="#2A2A2A" stroke-width="0.7"/></g>
+  <g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.12;0.88;1" dur="6.4s" begin="-4.8s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="2.9 30.7;15 30.7;27.1 30.7" dur="6.4s" begin="-4.8s" repeatCount="indefinite"/><circle r="1.7" fill="#FFFFFF" stroke="#2A2A2A" stroke-width="0.7"/></g>
+  <circle cx="15" cy="13.1" r="12.2" fill="#F2F2F2"/>
+  <circle cx="15" cy="13.1" r="10" fill="none" stroke-width="3.2" stroke="#D2D2D2"/>
+  <path d="M15,3.1 A10,10 0 0 1 24.51,16.19" fill="none" stroke-width="3.2" stroke="#3E9A3A"/>
+  <circle cx="15" cy="13.1" r="12.2" fill="none" stroke="#808080" stroke-width="1.5"/>
+  <polygon points="10.8,17.92 10.8,8.28 13.66,8.28 15,14 16.34,8.28 19.2,8.28 19.2,17.92 17.41,17.92 17.41,11.2 15.84,16.8 14.16,16.8 12.59,11.2 12.59,17.92" fill="#666666"/>
+</svg>

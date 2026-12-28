@@ -340,6 +340,14 @@ Flanschfarben: VL `#D7302B`, RL `#F29A38`. Reversibles Gerät mit einem Kreis ne
 - Das Dreiwegeventil gilt für Mischen (A + B nach AB) und Verteilen (AB nach A + B).
 - Erzeugt mit `tools/ventile.py`.
 
+#### Mit Fließanimation (`…/fluss_punkte/`, `…/fluss_pfeile/`)
+
+- `Durchgangsventil_{Lage}_{Stufe}_Fluss_{Richtung}_{punkte,pfeile}`: Stufen `01_10` bis `10_auf`, Richtung `rechts`/`links` bzw. `unten`/`oben`.
+- `Dreiwegeventil_{Lage}_AB_{Seite}_{Stufe}_{mischen,verteilen}_{punkte,pfeile}`: Stufen `00_0` bis `10_100`. `mischen` = A + B nach AB, `verteilen` = AB nach A + B.
+- Größe, Rohrachse und Ventilkörper wie beim ruhenden Symbol, die Bilder lassen sich ohne Versatz austauschen.
+- Ein Zeichen läuft in 6,4 s durchs Ventil. Durchgangsventil: je nach Öffnung 1 bis 4 Zeichen. Dreiwegeventil: immer 4, nach der Stellung auf A und B verteilt.
+- `symbolState` meldet nur die Stellung. Das Fließbild deshalb nur zeigen, wenn wirklich etwas fließt (z. B. Pumpe läuft), sonst das ruhende Symbol. Für Störung und geschlossenes Durchgangsventil gibt es nur das ruhende Symbol.
+
 ### Zähler
 
 Mit angedeutetem Rollenzählwerk (fünf Rollen, letzte rot).

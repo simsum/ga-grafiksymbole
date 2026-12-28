@@ -31,6 +31,7 @@ symbole/                 nur SVG-Dateien, immer in symbole/<Fachbereich>/<Gruppe
     armaturen/           Absperrklappe, Energieventil, Endlagen
     armaturen/durchgangsventile/  Durchgangsventile mit Motor, vier Lagen, Stellung 0 … 100 % in Zehnerstufen und Störung
     armaturen/dreiwegeventile/    Dreiwegeventile mit Motor, vier Lagen, Tor AB auf beiden Seiten, Stufen wie Durchgangsventil
+    armaturen/…/fluss_punkte/, fluss_pfeile/  Dieselben Ventile mit ruhiger Fließanimation (Punkte bzw. Pfeile), je Fließrichtung
     pumpen/              Pumpen in vier Richtungen und vier Zuständen
     erzeuger/            Kessel, Gastherme, Brenner (Flamme, Rauch, je auch leer), Wärmepumpe (auch geöffnet in 3D für kleine Displays), Mehrleitermaschine
     speicher/            Pufferspeicher, Schichtspeicher (auch in 3D mit getrennten Schichten für kleine Displays)
@@ -199,6 +200,8 @@ Raster für Displays, die nur seitenverhältnistreu skalieren (z. B. LOYTEC): [F
 
 **Dreiwegeventile** (`armaturen/dreiwegeventile`)
 ![Dreiwegeventile](docs/uebersicht/Uebersicht_hydraulik_armaturen_dreiwegeventile.svg)
+
+Mit Fließanimation (große Grafiken, nur verlinkt): Durchgangsventile mit [Punkten](docs/uebersicht/Uebersicht_hydraulik_armaturen_durchgangsventile_fluss_punkte.svg) und [Pfeilen](docs/uebersicht/Uebersicht_hydraulik_armaturen_durchgangsventile_fluss_pfeile.svg), Dreiwegeventile mit [Punkten](docs/uebersicht/Uebersicht_hydraulik_armaturen_dreiwegeventile_fluss_punkte.svg) und [Pfeilen](docs/uebersicht/Uebersicht_hydraulik_armaturen_dreiwegeventile_fluss_pfeile.svg)
 
 **Pumpen** (`pumpen`)
 ![Pumpen](docs/uebersicht/Uebersicht_hydraulik_pumpen.svg)

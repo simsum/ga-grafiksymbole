@@ -29,6 +29,8 @@ symbole/                 nur SVG-Dateien, immer in symbole/<Fachbereich>/<Gruppe
     klappen/             Lüftungsklappen (ein und drei Blätter, klein und groß) in fünf Stellungen
   hydraulik/
     armaturen/           Absperrklappe, Energieventil, Endlagen
+    armaturen/durchgangsventile/  Durchgangsventile mit Motor, vier Lagen, Stellung 0 … 100 % in Zehnerstufen und Störung
+    armaturen/dreiwegeventile/    Dreiwegeventile mit Motor, vier Lagen, Tor AB auf beiden Seiten, Stufen wie Durchgangsventil
     pumpen/              Pumpen in vier Richtungen und vier Zuständen
     erzeuger/            Kessel, Gastherme, Brenner (Flamme, Rauch, je auch leer), Wärmepumpe (auch geöffnet in 3D für kleine Displays), Mehrleitermaschine
     speicher/            Pufferspeicher, Schichtspeicher (auch in 3D mit getrennten Schichten für kleine Displays)
@@ -88,6 +90,7 @@ tools/
   schichtspeicher_3d.py  Erzeugt den Schichtspeicher mit getrennten Schichten (leicht 3D, statisch, drei Ladezustände) unter symbole/hydraulik/speicher/
   wallbox.py             Erzeugt die Wallbox mit Elektroauto (leicht 3D, statisch, vier Zustände) unter symbole/elektro/ladestationen/
   pv_anlage.py           Erzeugt die PV-Anlage auf dem Dach (leicht 3D, statisch, drei Zustände) unter symbole/elektro/photovoltaik/
+  ventile.py             Erzeugt Durchgangs- und Dreiwegeventile mit Motor unter symbole/hydraulik/armaturen/
   gastherme.py           Erzeugt die Gastherme (Vorderansicht und Schnitt) unter symbole/hydraulik/erzeuger/
   klappen.py             Erzeugt die Klappensymbole unter symbole/lueftung/klappen/
   wrg_rotation.py        Erzeugt die Rotationswärmetauscher unter symbole/lueftung/wrg/
@@ -190,6 +193,12 @@ Raster für Displays, die nur seitenverhältnistreu skalieren (z. B. LOYTEC): [F
 
 **Armaturen** (`armaturen`)
 ![Armaturen](docs/uebersicht/Uebersicht_hydraulik_armaturen.svg)
+
+**Durchgangsventile** (`armaturen/durchgangsventile`)
+![Durchgangsventile](docs/uebersicht/Uebersicht_hydraulik_armaturen_durchgangsventile.svg)
+
+**Dreiwegeventile** (`armaturen/dreiwegeventile`)
+![Dreiwegeventile](docs/uebersicht/Uebersicht_hydraulik_armaturen_dreiwegeventile.svg)
 
 **Pumpen** (`pumpen`)
 ![Pumpen](docs/uebersicht/Uebersicht_hydraulik_pumpen.svg)

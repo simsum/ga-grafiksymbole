@@ -544,6 +544,21 @@ Einzelne Flanschanschlüsse zum Anlegen an Geräte oder Leitungen, alle 24 × 24
 - Vorschlag Grenzwerte: Frost < 0 °C, kalt 0–10 °C, mild 10–20 °C, warm 20–28 °C, heiß > 28 °C; trocken < 35 %rF, normal 35–70 %rF, feucht > 70 %rF. Umschalten über `image`-Binding mit Konverter (siehe NIAGARA.md). Erzeugt mit `tools/aussenwerte.py`.
 - `Aussenwerte_Leiste_Elfenbein`, 540 × 24: eine Leiste für fünf Werte im Stil der Radios der 60er Jahre, passend zu Elfenbein, Gold und Braun. Statisch, ohne Text. Felder je 108 breit: Temperatur, relative Feuchte, absolute Feuchte, CO₂, Druck. Wert als Label rechtsbündig je Feld bei x = 28 … 99 (nächstes Feld + 108), Schrift 14 px, Farbe `#2B2018`. Als Seitenhintergrund passt Salbei `#B7C2A8`. Erzeugt mit `tools/aussenwerte_leiste.py`.
 
+### Etagen (`symbole/anzeigen/etagen/`)
+
+- `Etagen_Treppe`, 1024 × 600: Grafik für eine ganze Seite auf einem kleinen Display, im Stil der Radios der 60er Jahre passend zu den Radiotasten. Vier Elfenbeinrahmen (392 × 122) mit goldenem Schriftzug, versetzt an einer durchgehenden Treppe mit Handlauf. Hintergrund transparent, als Seitenfarbe passt Salbei `#B7C2A8`. Statisch, in Originalgröße bei x 0 / y 0 einsetzen.
+- Raumnamen, Werte und Sollwerte kommen als Label bzw. Eingabefeld darüber. Die hellen Sollwertfelder (84 × 26) sind eingezeichnet:
+
+| Etage | Rahmen x / y | Raumname ab x | Temperatur rechtsbündig bis x | Feuchte rechtsbündig bis x | Sollwertfeld x | Sollwertfeld y je Raum |
+| --- | --- | --- | --- | --- | --- | --- |
+| Dachgeschoss | 618 / 72 | 634 | 817 | 895 | 909 | 112, 146 |
+| Obergeschoss | 419 / 202 | 435 | 618 | 696 | 710 | 233, 262, 291 |
+| Erdgeschoss | 218 / 331 | 234 | 417 | 495 | 509 | 362, 391 |
+| Keller | 11 / 467 | 27 | 210 | 288 | 302 | 521 |
+
+- Labels einer Zeile haben dieselbe Oberkante und Höhe (26) wie das Sollwertfeld, senkrecht mittig, Schrift 15 px: Raumname `#1E1A16`, Werte `#3B352D`, Sollwert fett `#5A3A1C`. Im Erdgeschoss ist unter den Räumen Platz für eine Zeile ohne Sollwert (y 420, Schrift 14 px), z. B. Lüfter.
+- Oben rechts passt `Aussenwerte_Leiste_Elfenbein` (x 474 / y 10), unten rechts `Radiotaste_Rahmen_6_Tagedieb` (x 626 / y 467), oben links `Radio_Ueberschrift_Etagen` (x 10 / y 4). Erzeugt mit `tools/etagen_treppe.py` (benötigt fonttools, Schrift Yellowtail wie bei den Radiotasten).
+
 ### Raumliste (`symbole/anzeigen/raumliste/`)
 
 - Kleine Symbole als Spaltenköpfe über den Wert- und Sollwertfeldern einer Raumliste. Nur Icon, ohne Text. Statisch.
@@ -615,7 +630,7 @@ Drucktasten im Stil der Radios der 60er Jahre für kleine Displays (z. B. Loytec
   - `Radiotaste_Rahmen_4_{Saftladen,Wallbox}`: 268 × 128, vier Tasten, `Radiotaste_Rahmen_4` ohne Schriftzug
   - `Radiotaste_Rahmen_6_{Tagedieb,Zeitprogramm}`: 388 × 128, sechs Tasten in einer Reihe
 - Die Tasten liegen über dem Rahmen, die erste bei x = 14 und y = 36, jede weitere 60 px rechts. Sie stoßen lückenlos aneinander.
-- `Radio_Ueberschrift_{Uebersicht,Waermepumpe,Heizung,Pufferspeicher,PV_Anlage,PV_Vorhersage}`: Überschrift im selben Stil, goldener Schriftzug mit kurzer Zierleiste (64 px), Hintergrund transparent. Einheitlich 42 px hoch mit gleicher Grundlinie, Breite nach Text, damit die Schrift mit `scale=fitRatio` bei gleicher Höhe überall gleich groß ist. Weitere Begriffe in der Liste `UEBERSCHRIFTEN` ergänzen.
+- `Radio_Ueberschrift_{Uebersicht,Waermepumpe,Heizung,Pufferspeicher,PV_Anlage,PV_Vorhersage,Etagen}`: Überschrift im selben Stil, goldener Schriftzug mit kurzer Zierleiste (64 px), Hintergrund transparent. Einheitlich 42 px hoch mit gleicher Grundlinie, Breite nach Text, damit die Schrift mit `scale=fitRatio` bei gleicher Höhe überall gleich groß ist. Weitere Begriffe in der Liste `UEBERSCHRIFTEN` ergänzen.
 - Schriften (Google Fonts, als Pfad): Tasten Jost, Strichstärke 600 (SIL Open Font License), Schriftzüge Yellowtail (Apache License 2.0). Erzeugt mit `tools/radiotasten.py` (benötigt fonttools). Weitere Tasten in der Liste `TASTEN`, weitere Rahmenbreiten und Schriftzüge in `RAHMEN` ergänzen.
 
 ## Fun

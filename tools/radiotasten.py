@@ -47,7 +47,7 @@ RAHMEN = [(4, 1, ""), (4, 1, "Wallbox"), (4, 1, "Saftladen"), (6, 1, "Zeitprogra
 # (Dateiname, Schriftzug)
 UEBERSCHRIFTEN = [("Uebersicht", "Übersicht"), ("Waermepumpe", "Wärmepumpe"), ("Heizung", "Heizung"),
                   ("Pufferspeicher", "Pufferspeicher"), ("PV_Anlage", "PV-Anlage"),
-                  ("PV_Vorhersage", "PV Vorhersage")]
+                  ("PV_Vorhersage", "PV Vorhersage"), ("Etagen", "Etagen")]
 UEBERSCHRIFT_H = 42
 EMBLEM_GROESSE = 27     # Schriftgröße der goldenen Schriftzüge
 LEISTE, LEISTE_ABSTAND = 64, 9     # Länge der Zierleiste (Überschriften), Abstand zum Schriftzug

@@ -30,7 +30,7 @@ symbole/                 nur SVG-Dateien, immer in symbole/<Fachbereich>/<Gruppe
   hydraulik/
     armaturen/           Absperrklappe, Energieventil, Endlagen
     pumpen/              Pumpen in vier Richtungen und vier Zuständen
-    erzeuger/            Kessel, Gastherme, Brenner (Flamme, Rauch, je auch leer), Wärmepumpe, Mehrleitermaschine
+    erzeuger/            Kessel, Gastherme, Brenner (Flamme, Rauch, je auch leer), Wärmepumpe (auch geöffnet in 3D für kleine Displays), Mehrleitermaschine
     speicher/            Pufferspeicher, Schichtspeicher
     zaehler/             Wärme-, Kälte-, Wasser-, Gas- und Elektrozähler, auch mit Messrad oder Ultraschall
     kreise/              Heiz- und Kältekreis (Ring), plastisch und flach, statisch und animiert
@@ -79,6 +79,7 @@ tools/
   flamme.py              Erzeugt die Brennerflammen unter symbole/hydraulik/erzeuger/ (animiert + statisch)
   fun_pumpe.py           Erzeugt die Fun-Pumpen unter symbole/fun/hydraulik/pumpen/ (baut auf pumpe.py auf)
   waermepumpe.py         Erzeugt die Wärmepumpen-Symbole unter symbole/hydraulik/erzeuger/
+  waermepumpe_geoeffnet.py  Erzeugt die geöffnete Wärmepumpe (leicht 3D, statisch, ohne Anschlüsse, fünf Zustände) unter symbole/hydraulik/erzeuger/
   gastherme.py           Erzeugt die Gastherme (Vorderansicht und Schnitt) unter symbole/hydraulik/erzeuger/
   klappen.py             Erzeugt die Klappensymbole unter symbole/lueftung/klappen/
   wrg_rotation.py        Erzeugt die Rotationswärmetauscher unter symbole/lueftung/wrg/

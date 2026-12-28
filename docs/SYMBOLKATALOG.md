@@ -205,6 +205,13 @@ Beide 144 × 338, ohne Beschriftung, Tankkörper x = 2 … 142. Heizung 6 Zonen 
 Farben Heizung (oben → unten): `#D7302B`, `#E8642C`, `#F29A38`, `#F5C542`, `#8DB8E3`, `#3D79C6`.
 Farben Kälte (oben → unten): `#3A8C4E`, `#6DB07B`, `#A8D2B4`, `#7CA6DE`, `#2E6BC2`.
 
+### Schichtspeicher in 3D, Schichten auseinandergezogen (`Schichtspeicher_Schichten_{leer,halb,voll}`)
+
+- 128 × 234, im Stil der geöffneten Wärmepumpe: Deckel, vier getrennte Schichten und Fußplatte, ohne Anschlüsse und ohne Beschriftung.
+- Ladezustand über die Farbe: `_leer` blau, `_halb` oben rot und unten blau, `_voll` rot mit lauwarmer unterster Schicht. Alle gleich groß, per `image`-Binding austauschbar.
+- Statisch. Gedacht für kleine Displays (z. B. Loytec), die Temperaturen stehen als Labels daneben. Schichtmitte am Rand bei y = 49, 89, 129, 169.
+- Erzeugt mit `tools/schichtspeicher_3d.py`.
+
 ### Heizkessel mit Brenner (neutral)
 
 - Seitenansicht 240 × 143, Brenner links oder rechts. Flansch-Oberkante y = 5.

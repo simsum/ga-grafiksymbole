@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="234" viewBox="0 0 128 234" role="img" aria-labelledby="title">
+  <title id="title">Schichtspeicher, Schichten auseinandergezogen, leer (kalt)</title>
+  <defs>
+    <linearGradient id="gR" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000000" stop-opacity="0.12"/><stop offset="0.3" stop-color="#FFFFFF" stop-opacity="0.35"/><stop offset="0.6" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.28"/></linearGradient>
+    <linearGradient id="gT3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A84CC"/><stop offset="0.08" stop-color="#4A84CC"/><stop offset="0.17" stop-color="#4A84CC"/><stop offset="0.25" stop-color="#4A84CC"/><stop offset="0.33" stop-color="#4A84CC"/><stop offset="0.42" stop-color="#4A84CC"/><stop offset="0.5" stop-color="#4A84CC"/><stop offset="0.58" stop-color="#4A84CC"/><stop offset="0.67" stop-color="#4A84CC"/><stop offset="0.75" stop-color="#4A84CC"/><stop offset="0.83" stop-color="#4A84CC"/><stop offset="0.92" stop-color="#4A84CC"/><stop offset="1" stop-color="#4A84CC"/></linearGradient>
+    <linearGradient id="gT2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A84CC"/><stop offset="0.08" stop-color="#4A84CC"/><stop offset="0.17" stop-color="#4A84CC"/><stop offset="0.25" stop-color="#4A84CC"/><stop offset="0.33" stop-color="#4A84CC"/><stop offset="0.42" stop-color="#4A84CC"/><stop offset="0.5" stop-color="#4A84CC"/><stop offset="0.58" stop-color="#4A84CC"/><stop offset="0.67" stop-color="#4A84CC"/><stop offset="0.75" stop-color="#4A84CC"/><stop offset="0.83" stop-color="#4A84CC"/><stop offset="0.92" stop-color="#4A84CC"/><stop offset="1" stop-color="#4A84CC"/></linearGradient>
+    <linearGradient id="gT1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A84CC"/><stop offset="0.08" stop-color="#4A84CC"/><stop offset="0.17" stop-color="#4A84CC"/><stop offset="0.25" stop-color="#4A84CC"/><stop offset="0.33" stop-color="#4A84CC"/><stop offset="0.42" stop-color="#4A84CC"/><stop offset="0.5" stop-color="#4A84CC"/><stop offset="0.58" stop-color="#4A84CC"/><stop offset="0.67" stop-color="#4A84CC"/><stop offset="0.75" stop-color="#4A84CC"/><stop offset="0.83" stop-color="#4A84CC"/><stop offset="0.92" stop-color="#4A84CC"/><stop offset="1" stop-color="#4A84CC"/></linearGradient>
+    <linearGradient id="gT0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A8C6E6"/><stop offset="0.08" stop-color="#9ABCE2"/><stop offset="0.17" stop-color="#8CB2DE"/><stop offset="0.25" stop-color="#7EA8DB"/><stop offset="0.33" stop-color="#709FD7"/><stop offset="0.42" stop-color="#6295D3"/><stop offset="0.5" stop-color="#548BCF"/><stop offset="0.58" stop-color="#4A84CC"/><stop offset="0.67" stop-color="#4A84CC"/><stop offset="0.75" stop-color="#4A84CC"/><stop offset="0.83" stop-color="#4A84CC"/><stop offset="0.92" stop-color="#4A84CC"/><stop offset="1" stop-color="#4A84CC"/></linearGradient>
+  </defs>
+  <path d="M14.8,204.42 h12 v18 a6,2.4 0 0 1 -12,0 Z" fill="#4A4F55" stroke="#2E3237" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M101.2,204.42 h12 v18 a6,2.4 0 0 1 -12,0 Z" fill="#4A4F55" stroke="#2E3237" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M58,210 h12 v18 a6,2.4 0 0 1 -12,0 Z" fill="#4A4F55" stroke="#2E3237" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M4,193 A60,18 0 0 1 124,193 V202 A60,18 0 0 1 4,202 Z" fill="#C3C8CD" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M4,193 A60,18 0 0 1 124,193 V202 A60,18 0 0 1 4,202 Z" fill="url(#gR)"/>
+  <ellipse cx="64" cy="193" rx="60" ry="18" fill="#EDEFF1" stroke="#7F868D" stroke-width="1.8"/>
+  <path d="M8,155 A56,16.8 0 0 1 120,155 V182 A56,16.8 0 0 1 8,182 Z" fill="url(#gT3)" stroke="#335074" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M8,155 A56,16.8 0 0 1 120,155 V182 A56,16.8 0 0 1 8,182 Z" fill="url(#gR)"/>
+  <ellipse cx="64" cy="155" rx="56" ry="16.8" fill="#A4C2E6" stroke="#335074" stroke-width="1.8"/>
+  <path d="M8,115 A56,16.8 0 0 1 120,115 V142 A56,16.8 0 0 1 8,142 Z" fill="url(#gT2)" stroke="#335074" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M8,115 A56,16.8 0 0 1 120,115 V142 A56,16.8 0 0 1 8,142 Z" fill="url(#gR)"/>
+  <ellipse cx="64" cy="115" rx="56" ry="16.8" fill="#A4C2E6" stroke="#335074" stroke-width="1.8"/>
+  <path d="M8,75 A56,16.8 0 0 1 120,75 V102 A56,16.8 0 0 1 8,102 Z" fill="url(#gT1)" stroke="#335074" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M8,75 A56,16.8 0 0 1 120,75 V102 A56,16.8 0 0 1 8,102 Z" fill="url(#gR)"/>
+  <ellipse cx="64" cy="75" rx="56" ry="16.8" fill="#A4C2E6" stroke="#335074" stroke-width="1.8"/>
+  <path d="M8,35 A56,16.8 0 0 1 120,35 V62 A56,16.8 0 0 1 8,62 Z" fill="url(#gT0)" stroke="#375375" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M8,35 A56,16.8 0 0 1 120,35 V62 A56,16.8 0 0 1 8,62 Z" fill="url(#gR)"/>
+  <ellipse cx="64" cy="35" rx="56" ry="16.8" fill="#D4E2F2" stroke="#375375" stroke-width="1.8"/>
+  <path d="M4,21 A60,18 0 0 1 124,21 V27 A60,18 0 0 1 4,27 Z" fill="#C3C8CD" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M4,21 A60,18 0 0 1 124,21 V27 A60,18 0 0 1 4,27 Z" fill="url(#gR)"/>
+  <ellipse cx="64" cy="21" rx="60" ry="18" fill="#FAFBFB" stroke="#7F868D" stroke-width="1.8"/>
+</svg>

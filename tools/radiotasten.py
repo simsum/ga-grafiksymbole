@@ -6,10 +6,10 @@ unter symbole/bedienung/radiotasten/:
   Piktogramm und Text als Gravur. `gedrueckt` (= aktiv): Taste sitzt tiefer im Schacht, die
   Vorderkante taucht ab, der Streifen oben leuchtet grün.
 - Radiotaste_Betriebsart_<NN>_<Betriebsart>_{normal,gedrueckt}.svg, 60 × 78
-  Dieselbe Ausführung für die Betriebsarten des Zeitprogramms, Nummern und Namen wie in tools/betriebsarten.py.
+  Dieselbe Ausführung für sechs Betriebsarten des Zeitprogramms, Nummern und Namen wie in tools/betriebsarten.py.
 - Radiotaste_Leer_{normal,gedrueckt}.svg: ohne Piktogramm und Text, für ein Niagara-Label.
-- Radiotaste_Rahmen_{4,9,3x3}[_<Schriftzug>].svg: heller Rahmen um vier Tasten (268 × 128), neun Tasten in
-  einer Reihe (568 × 128) oder drei Reihen zu je drei Tasten (208 × 284), erste Taste bei x 14 / y 36. Im Kopf der Schriftzug als goldenes Emblem wie der Gerätename am Radio, ohne Zusatz leer.
+- Radiotaste_Rahmen_{4,6,3x2}[_<Schriftzug>].svg: heller Rahmen um vier Tasten (268 × 128), sechs Tasten in
+  einer Reihe (388 × 128) oder zwei Reihen zu je drei Tasten (208 × 206), erste Taste bei x 14 / y 36. Im Kopf der Schriftzug als goldenes Emblem wie der Gerätename am Radio, ohne Zusatz leer.
 
 Jede Taste bringt ihren Teil des dunklen Schachts mit, die Tasten werden daher lückenlos aneinandergereiht.
 
@@ -40,7 +40,7 @@ KACHEL_B, KACHEL_H = 60, 78     # Kachel einer Taste im SVG
 B, H = 90, 117          # Zeichenraster einer Taste, wird auf die Kachel verkleinert
 RAND, KOPF = 14, 36     # Rahmen seitlich und unten, Kopf mit Schriftzug
 # (Tasten je Reihe, Reihen, Schriftzug)
-RAHMEN = [(4, 1, ""), (4, 1, "Wallbox"), (4, 1, "Saftladen"), (9, 1, "Zeitprogramm"), (3, 3, "Zeitprogramm")]
+RAHMEN = [(4, 1, ""), (4, 1, "Wallbox"), (4, 1, "Saftladen"), (6, 1, "Zeitprogramm"), (3, 2, "Zeitprogramm")]
 SCHRIFTGROESSE = 21
 SCHRIFTGROESSE_BETRIEBSART = 18    # längere Texte, werden bei Bedarf weiter verkleinert
 GRAVUR, GRAVUR_LICHT = "#22262A", "#FFFFFF"
@@ -48,11 +48,9 @@ GRAVUR, GRAVUR_LICHT = "#22262A", "#FFFFFF"
 # (Dateiname, Beschriftung)
 TASTEN = [("Aus", "aus"), ("PV", "PV"), ("MinPV", "min.PV"), ("Jetzt", "jetzt"), ("Leer", "")]
 BETRIEBSARTEN = [("01_Automatik", "auto"), ("02_BisAbendsWeg", "bis abends"), ("03_HeuteWeg", "heute weg"),
-                 ("04_WochenendeWeg", "WE weg"), ("05_2TageWeg", "2 Tage"), ("06_5TageWeg", "5 Tage"),
-                 ("07_7TageWeg", "7 Tage"), ("08_14TageWeg", "14 Tage"), ("09_Sommerbetrieb", "Sommer")]
+                 ("04_WochenendeWeg", "WE weg"), ("05_2TageWeg", "2 Tage"), ("09_Sommerbetrieb", "Sommer")]
 
 # Piktogramme als Linien im Feld 40 × 40
-KOFFER = "M5,13 H35 V34 H5 Z M14,13 V6 H26 V13 M12,13 V34 M28,13 V34"
 PIKTOGRAMME = {
     # Ein/Aus-Zeichen
     "Aus": "M20,5 V19 M12.5,9.5 A13.5,13.5 0 1 0 27.5,9.5",
@@ -73,7 +71,8 @@ PIKTOGRAMME = {
     "03_HeuteWeg": "M20,35 H7 V5 H24 V12 M24,28 V35 H20 M7,5 L16,9 V38 L7,35 M20,20 H36 M31,15 L36,20 L31,25",
     # Kalender mit markiertem Wochenende
     "04_WochenendeWeg": "M5,9 H35 V35 H5 Z M5,16 H35 M12,5 V11 M28,5 V11 M21,21 H30 V29 H21 Z M11,22 V22.1 M11,29 V29.1",
-    "05_2TageWeg": KOFFER, "06_5TageWeg": KOFFER, "07_7TageWeg": KOFFER, "08_14TageWeg": KOFFER,
+    # Koffer
+    "05_2TageWeg": "M5,13 H35 V34 H5 Z M14,13 V6 H26 V13 M12,13 V34 M28,13 V34",
     # Sonne
     "09_Sommerbetrieb": "M13,20 A7,7 0 0 1 27,20 A7,7 0 0 1 13,20 Z M20,4 V8 M20,32 V36 M4,20 H8 M32,20 H36 "
                         "M8.7,8.7 L11.5,11.5 M28.5,28.5 L31.3,31.3 M31.3,8.7 L28.5,11.5 M11.5,28.5 L8.7,31.3",

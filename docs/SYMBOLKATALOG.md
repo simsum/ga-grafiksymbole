@@ -608,12 +608,12 @@ Flache Einträge für Auswahllisten (z. B. Loytec-Display), 240 × 48: weiße Ze
 Drucktasten im Stil der Radios der 60er Jahre für kleine Displays (z. B. Loytec), gebürstetes Metall, statisch.
 
 - `Radiotaste_{Aus,PV,MinPV,Jetzt}_{normal,gedrueckt}`: 60 × 78, Lademodus der Wallbox, Beschriftung „aus“, „PV“, „min.PV“, „jetzt“ mit Piktogramm. `_gedrueckt` (= aktiv): Taste sitzt tiefer, der Streifen oben leuchtet grün. Beide gleich groß, per `image`-Binding austauschbar.
-- `Radiotaste_Betriebsart_<NN>_<Betriebsart>_{normal,gedrueckt}`: 60 × 78, Betriebsarten des Zeitprogramms, Nummern und Namen wie beim [Dropdown](#dropdown-symbolebedienungdropdown). Beschriftung „auto“, „bis abends“, „heute weg“, „WE weg“, „2 Tage“, „5 Tage“, „7 Tage“, „14 Tage“ (mit Koffer) und „Sommer“.
+- `Radiotaste_Betriebsart_<NN>_<Betriebsart>_{normal,gedrueckt}`: 60 × 78, sechs Betriebsarten des Zeitprogramms, Nummern und Namen wie beim [Dropdown](#dropdown-symbolebedienungdropdown). Beschriftung „auto“, „bis abends“, „heute weg“, „WE weg“, „2 Tage“ (mit Koffer) und „Sommer“.
 - `Radiotaste_Leer_{normal,gedrueckt}`: ohne Piktogramm und Text, für eigene Beschriftung per Niagara-Label.
 - Rahmen mit goldenem Schriftzug wie der Gerätename am Radio:
   - `Radiotaste_Rahmen_4_{Saftladen,Wallbox}`: 268 × 128, vier Tasten, `Radiotaste_Rahmen_4` ohne Schriftzug
-  - `Radiotaste_Rahmen_9_Zeitprogramm`: 568 × 128, neun Tasten in einer Reihe
-  - `Radiotaste_Rahmen_3x3_Zeitprogramm`: 208 × 284, neun Tasten in drei Reihen
+  - `Radiotaste_Rahmen_6_Zeitprogramm`: 388 × 128, sechs Tasten in einer Reihe
+  - `Radiotaste_Rahmen_3x2_Zeitprogramm`: 208 × 206, sechs Tasten in zwei Reihen
 - Die Tasten liegen über dem Rahmen, die erste bei x = 14 und y = 36, jede weitere 60 px rechts bzw. 78 px darunter. Sie stoßen lückenlos aneinander.
 - Schriften (Google Fonts, als Pfad): Tasten Jost, Strichstärke 600 (SIL Open Font License), Schriftzug Yellowtail (Apache License 2.0). Erzeugt mit `tools/radiotasten.py` (benötigt fonttools). Weitere Tasten in der Liste `TASTEN`, weitere Rahmenbreiten und Schriftzüge in `RAHMEN` ergänzen.
 

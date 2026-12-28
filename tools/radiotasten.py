@@ -11,8 +11,8 @@ unter symbole/bedienung/radiotasten/:
 - Radiotaste_Rahmen_{4,6}[_<Schriftzug>].svg: heller Rahmen um vier (268 × 128) oder sechs Tasten (388 × 128)
   in einer Reihe, erste Taste bei x 14 / y 36. Im Kopf der Schriftzug als goldenes Emblem wie der
   Gerätename am Radio, ohne Zusatz leer.
-- Radio_Ueberschrift_<Thema>[_Schild].svg, 388 × 42: Überschrift im selben Stil, Schriftzug mit Zierleiste.
-  Hintergrund transparent, mit Zusatz _Schild auf heller Fläche wie der Rahmen.
+- Radio_Ueberschrift_<Thema>.svg, 42 hoch, Breite nach Text: Überschrift im selben Stil, Schriftzug mit
+  kurzer Zierleiste, Hintergrund transparent.
 
 Jede Taste bringt ihren Teil des dunklen Schachts mit, die Tasten werden daher lückenlos aneinandergereiht.
 
@@ -46,8 +46,11 @@ RAND, KOPF = 14, 36     # Rahmen seitlich und unten, Kopf mit Schriftzug
 RAHMEN = [(4, 1, ""), (4, 1, "Wallbox"), (4, 1, "Saftladen"), (6, 1, "Zeitprogramm"), (6, 1, "Tagedieb")]
 # (Dateiname, Schriftzug)
 UEBERSCHRIFTEN = [("Uebersicht", "Übersicht"), ("Waermepumpe", "Wärmepumpe"), ("Heizung", "Heizung"),
-                  ("Pufferspeicher", "Pufferspeicher"), ("PV_Anlage", "PV-Anlage")]
-UEBERSCHRIFT_B, UEBERSCHRIFT_H = 388, 42    # so breit wie der Rahmen für sechs Tasten
+                  ("Pufferspeicher", "Pufferspeicher"), ("PV_Anlage", "PV-Anlage"),
+                  ("PV_Vorhersage", "PV Vorhersage")]
+UEBERSCHRIFT_H = 42
+EMBLEM_GROESSE = 27     # Schriftgröße der goldenen Schriftzüge
+LEISTE, LEISTE_ABSTAND = 64, 9     # Länge der Zierleiste (Überschriften), Abstand zum Schriftzug
 SCHRIFTGROESSE = 21
 SCHRIFTGROESSE_BETRIEBSART = 18    # längere Texte, werden bei Bedarf weiter verkleinert
 GRAVUR, GRAVUR_LICHT = "#22262A", "#FFFFFF"
@@ -149,14 +152,18 @@ def taste(font: TTFont, name: str, beschriftung: str, gedrueckt: bool, groesse: 
                [f'<g transform="scale({KACHEL_B / B:.5f})">'] + ["  " + z for z in s] + ["</g>"])
 
 
-def emblem(font: TTFont, schriftzug: str, breite: int, y: float = 23) -> tuple[str, list[str]]:
-    """Schriftzug als goldenes Metall-Emblem links (Grundlinie y), dahinter eine Zierleiste bis zum Rand."""
+def textbreite(font: TTFont, schriftzug: str) -> float:
+    cmap, hmtx = font.getBestCmap(), font["hmtx"]
+    return sum(hmtx[cmap[ord(c)]][0] for c in schriftzug) * EMBLEM_GROESSE / font["head"].unitsPerEm
+
+
+def emblem(font: TTFont, schriftzug: str, x: float, y: float, leiste_bis: float) -> tuple[str, list[str]]:
+    """Schriftzug als goldenes Metall-Emblem ab x (Grundlinie y), dahinter eine Zierleiste bis leiste_bis."""
     d = verlauf("e", (0, "#FFE9A6"), (.45, "#D9A233"), (1, "#8F5F12"))
-    pfad = text(font, schriftzug, 27, RAND + 1, y, "links")
-    upm, cmap, hmtx = font["head"].unitsPerEm, font.getBestCmap(), font["hmtx"]
-    ende = RAND + 1 + sum(hmtx[cmap[ord(c)]][0] for c in schriftzug) * 27 / upm
-    s = [f'<path d="M{ende + 9:.1f},{y - 6} H{breite - RAND}" stroke="#4A2C14" stroke-width="3.6" stroke-linecap="round"/>',
-         f'<path d="M{ende + 9:.1f},{y - 6.3:.1f} H{breite - RAND}" stroke="#E3B24A" stroke-width="1.8" stroke-linecap="round"/>',
+    pfad = text(font, schriftzug, EMBLEM_GROESSE, x, y, "links")
+    ab = x + textbreite(font, schriftzug) + LEISTE_ABSTAND
+    s = [f'<path d="M{ab:.1f},{y - 6} H{leiste_bis:g}" stroke="#4A2C14" stroke-width="3.6" stroke-linecap="round"/>',
+         f'<path d="M{ab:.1f},{y - 6.3:.1f} H{leiste_bis:g}" stroke="#E3B24A" stroke-width="1.8" stroke-linecap="round"/>',
          f'<path d="{pfad}" fill="#3A200C" stroke="#3A200C" stroke-width="2.6" stroke-linejoin="round"/>',
          f'<path d="{pfad}" fill="url(#e)"/>']
     return d, s
@@ -170,19 +177,17 @@ def rahmen(spalten: int, reihen: int = 1, schriftzug: str = "", font: TTFont | N
     s = [f'<rect x=".6" y=".6" width="{b - 1.2}" height="{h - 1.2}" rx="8" fill="url(#k)" stroke="#8E897C" stroke-width="1.2"/>',
          f'<rect x="{RAND - 1.7}" y="{KOPF - 1.7}" width="{bs + 3.4}" height="{hs + 3.4}" rx="3" fill="#17191C" stroke="url(#m)" stroke-width="2.8"/>']
     if schriftzug:
-        d2, s2 = emblem(font, schriftzug, b)
+        d2, s2 = emblem(font, schriftzug, RAND + 1, 23, b - RAND)
         d, s = d + d2, s + s2
     titel = f"Rahmen für {spalten * reihen} Radiotasten" + (f", Schriftzug {schriftzug}" if schriftzug else "")
     return svg(b, h, titel, d, s)
 
 
-def ueberschrift(schriftzug: str, font: TTFont, schild: bool) -> str:
-    b, h = UEBERSCHRIFT_B, UEBERSCHRIFT_H
-    d, s = emblem(font, schriftzug, b, 29)
-    if schild:
-        d = verlauf("k", (0, "#F4F1E8"), (1, "#CFCABD")) + d
-        s.insert(0, f'<rect x=".6" y=".6" width="{b - 1.2}" height="{h - 1.2}" rx="8" fill="url(#k)" stroke="#8E897C" stroke-width="1.2"/>')
-    return svg(b, h, f"Überschrift {schriftzug}", d, s)
+def ueberschrift(schriftzug: str, font: TTFont) -> str:
+    """Schriftzug mit kurzer Zierleiste, Breite nach Text, Hintergrund transparent."""
+    ende = round(5 + textbreite(font, schriftzug) + LEISTE_ABSTAND + LEISTE)
+    d, s = emblem(font, schriftzug, 5, 29, ende)
+    return svg(ende + 3, UEBERSCHRIFT_H, f"Überschrift {schriftzug}", d, s)
 
 
 def main() -> None:
@@ -204,9 +209,8 @@ def main() -> None:
         (ZIEL / f"Radiotaste_Rahmen_{anordnung}{zusatz}.svg").write_text(
             rahmen(spalten, reihen, schriftzug, yellowtail), encoding="utf-8", newline="\n")
     for name, schriftzug in UEBERSCHRIFTEN:
-        for schild in (False, True):
-            (ZIEL / f"Radio_Ueberschrift_{name}{'_Schild' if schild else ''}.svg").write_text(
-                ueberschrift(schriftzug, yellowtail, schild), encoding="utf-8", newline="\n")
+        (ZIEL / f"Radio_Ueberschrift_{name}.svg").write_text(
+            ueberschrift(schriftzug, yellowtail), encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":

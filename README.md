@@ -117,6 +117,7 @@ tools/
   raumliste.py           Erzeugt die Spaltenkopf-Symbole für Raumlisten unter symbole/anzeigen/raumliste/
   ruecklaufbegrenzung.py Erzeugt die Anzeigen zur Rücklaufbegrenzung unter symbole/anzeigen/ruecklaufbegrenzung/
   tueren_fenster.py      Erzeugt die Tür- und Fenstersymbole unter symbole/anzeigen/tueren_fenster/
+  schatten.py            Gemeinsamer leichter Schlagschatten für Leisten und Rahmen im Stil der 60er Jahre
   zustandsfarben.py      Einheitliche Zustandsfarben (aus, Freigabe, Betrieb, Störung) für alle Erzeuger
   fun_waermepumpe.py     Erzeugt die Fun-Wärmepumpe unter symbole/fun/hydraulik/erzeuger/ (baut auf waermepumpe.py auf)
   fun_gastherme.py       Erzeugt die Fun-Gastherme unter symbole/fun/hydraulik/erzeuger/ (baut auf gastherme.py auf)

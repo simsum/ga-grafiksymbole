@@ -1005,21 +1005,23 @@
 <g id="Radiotaste_Rahmen_4">
 <rect x="399" y="2085" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="400" y="2086" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="442.5" y="2127.13" width="280" height="133.73" viewBox="0 0 268 128" overflow="hidden">
+<svg x="442.5" y="2126.06" width="280" height="135.88" viewBox="0 0 272 132" overflow="hidden">
 <title id="k29_title">Rahmen für 4 Radiotasten</title>
   <defs><linearGradient id="k29_k" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4F1E8"/><stop offset="1" stop-color="#CFCABD"/></linearGradient><linearGradient id="k29_m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.5" stop-color="#9AA0A6"/><stop offset="1" stop-color="#5F656B"/></linearGradient></defs>
+  <rect x="2" y="3" width="267" height="127" rx="8" fill="#1E1A10" opacity=".09"/><rect x="1.5" y="2.5" width="268" height="128" rx="8.5" fill="#1E1A10" opacity=".09"/><rect x="1" y="2" width="269" height="129" rx="9" fill="#1E1A10" opacity=".09"/><rect x="0.5" y="1.5" width="270" height="130" rx="9.5" fill="#1E1A10" opacity=".09"/><rect x="0" y="1" width="271" height="131" rx="10" fill="#1E1A10" opacity=".09"/>
   <rect x=".6" y=".6" width="266.8" height="126.8" rx="8" fill="url(#k29_k)" stroke="#8E897C" stroke-width="1.2"/>
   <rect x="12.3" y="34.3" width="243.4" height="81.4" rx="3" fill="#17191C" stroke="url(#k29_m)" stroke-width="2.8"/>
 </svg>
 <text x="582.5" y="2303" class="name">Radiotaste_Rahmen_4</text>
-<text x="582.5" y="2324" class="mass">268 × 128 px</text>
+<text x="582.5" y="2324" class="mass">272 × 132 px</text>
 </g>
 <g id="Radiotaste_Rahmen_4_Saftladen">
 <rect x="779" y="2085" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="780" y="2086" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="822.5" y="2127.13" width="280" height="133.73" viewBox="0 0 268 128" overflow="hidden">
+<svg x="822.5" y="2126.06" width="280" height="135.88" viewBox="0 0 272 132" overflow="hidden">
 <title id="k30_title">Rahmen für 4 Radiotasten, Schriftzug Saftladen</title>
   <defs><linearGradient id="k30_k" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4F1E8"/><stop offset="1" stop-color="#CFCABD"/></linearGradient><linearGradient id="k30_m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.5" stop-color="#9AA0A6"/><stop offset="1" stop-color="#5F656B"/></linearGradient><linearGradient id="k30_e" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE9A6"/><stop offset="0.45" stop-color="#D9A233"/><stop offset="1" stop-color="#8F5F12"/></linearGradient></defs>
+  <rect x="2" y="3" width="267" height="127" rx="8" fill="#1E1A10" opacity=".09"/><rect x="1.5" y="2.5" width="268" height="128" rx="8.5" fill="#1E1A10" opacity=".09"/><rect x="1" y="2" width="269" height="129" rx="9" fill="#1E1A10" opacity=".09"/><rect x="0.5" y="1.5" width="270" height="130" rx="9.5" fill="#1E1A10" opacity=".09"/><rect x="0" y="1" width="271" height="131" rx="10" fill="#1E1A10" opacity=".09"/>
   <rect x=".6" y=".6" width="266.8" height="126.8" rx="8" fill="url(#k30_k)" stroke="#8E897C" stroke-width="1.2"/>
   <rect x="12.3" y="34.3" width="243.4" height="81.4" rx="3" fill="#17191C" stroke="url(#k30_m)" stroke-width="2.8"/>
   <path d="M116.7,17 H254" stroke="#4A2C14" stroke-width="3.6" stroke-linecap="round"/>
@@ -1029,14 +1031,15 @@
 </svg>
 <text x="962.5" y="2303" class="name">Radiotaste_Rahmen</text>
 <text x="962.5" y="2321" class="name">4_Saftladen</text>
-<text x="962.5" y="2342" class="mass">268 × 128 px</text>
+<text x="962.5" y="2342" class="mass">272 × 132 px</text>
 </g>
 <g id="Radiotaste_Rahmen_4_Wallbox">
 <rect x="1159" y="2085" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="1160" y="2086" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="1202.5" y="2127.13" width="280" height="133.73" viewBox="0 0 268 128" overflow="hidden">
+<svg x="1202.5" y="2126.06" width="280" height="135.88" viewBox="0 0 272 132" overflow="hidden">
 <title id="k31_title">Rahmen für 4 Radiotasten, Schriftzug Wallbox</title>
   <defs><linearGradient id="k31_k" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4F1E8"/><stop offset="1" stop-color="#CFCABD"/></linearGradient><linearGradient id="k31_m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.5" stop-color="#9AA0A6"/><stop offset="1" stop-color="#5F656B"/></linearGradient><linearGradient id="k31_e" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE9A6"/><stop offset="0.45" stop-color="#D9A233"/><stop offset="1" stop-color="#8F5F12"/></linearGradient></defs>
+  <rect x="2" y="3" width="267" height="127" rx="8" fill="#1E1A10" opacity=".09"/><rect x="1.5" y="2.5" width="268" height="128" rx="8.5" fill="#1E1A10" opacity=".09"/><rect x="1" y="2" width="269" height="129" rx="9" fill="#1E1A10" opacity=".09"/><rect x="0.5" y="1.5" width="270" height="130" rx="9.5" fill="#1E1A10" opacity=".09"/><rect x="0" y="1" width="271" height="131" rx="10" fill="#1E1A10" opacity=".09"/>
   <rect x=".6" y=".6" width="266.8" height="126.8" rx="8" fill="url(#k31_k)" stroke="#8E897C" stroke-width="1.2"/>
   <rect x="12.3" y="34.3" width="243.4" height="81.4" rx="3" fill="#17191C" stroke="url(#k31_m)" stroke-width="2.8"/>
   <path d="M103.1,17 H254" stroke="#4A2C14" stroke-width="3.6" stroke-linecap="round"/>
@@ -1045,14 +1048,15 @@
   <path d="M41.01 4.75Q40.87 4.75 40.87 4.56Q40.87 4.36 40.98 4.3Q41.09 4.24 41.36 4.1Q41.63 3.96 41.74 3.92Q41.84 3.87 42.07 3.77Q42.29 3.66 42.43 3.62Q42.57 3.58 42.76 3.51Q43.09 3.42 43.59 3.42Q44.08 3.42 44.6 3.77Q45.12 4.11 45.12 4.66Q45.12 5.81 44.12 7.7Q43.12 9.59 41.55 11.64Q39.98 13.68 38.03 15.79Q36.08 17.9 34.22 19.56Q32.36 21.22 30.72 22.27Q29.08 23.33 28.2 23.33Q26.32 23.33 26.32 21.63Q26.32 19.24 29.03 14.73Q23.77 20.96 20.22 22.76Q19.3 23.24 18.81 23.24Q18.32 23.24 17.62 22.64Q16.91 22.04 16.91 21.46Q16.91 18.17 21.47 12.27Q23.21 10.01 25.81 7.23Q23.54 9.2 22.36 9.2Q21.72 9.2 21.42 8.58Q21.14 8.13 21.14 7.73Q21.14 7.32 21.67 6.85Q22.2 6.38 22.29 6.38Q22.38 6.38 22.46 6.44Q22.54 6.51 22.54 6.56Q22.36 6.76 22.36 6.82Q22.36 6.88 22.51 6.88Q22.67 6.88 25.15 5.37Q27.63 3.86 27.87 3.86Q28.55 3.86 29.19 4.23Q29.82 4.61 29.82 4.87Q29.82 5.12 29.55 5.54Q29.29 5.97 26.42 9.68Q23.54 13.39 22.24 15.29Q20.93 17.2 20.33 18.42Q19.72 19.64 19.72 19.9Q19.72 20.17 19.8 20.17Q20.35 20.17 23.76 16.82Q27.17 13.48 30.25 10.22Q33.34 6.96 33.61 6.6Q33.88 6.24 34.2 6.09Q34.51 5.94 35.14 5.94Q36.91 5.94 36.91 6.61Q36.91 6.89 36.14 7.79Q35.37 8.68 35.05 9.09Q33.4 11.19 31.38 15Q29.36 18.81 29.36 19.88Q29.36 20.17 29.55 20.17Q29.74 20.17 30.68 19.42Q31.62 18.68 33.17 17.19Q34.71 15.71 36.67 13.52Q38.64 11.33 40.42 8.66Q42.21 5.99 42.21 5.31Q42.21 4.62 41.68 4.62ZM50.07 12.98Q51.07 12.98 51.07 13.67Q51.07 14.04 50.9 14.21Q50.73 14.38 50.17 15.35Q49.61 16.32 48.93 17.83Q48.25 19.33 48.05 20.4Q48.01 20.53 48.01 20.77Q48.01 21.5 48.41 21.5Q48.8 21.5 49.34 21.12Q49.88 20.75 50.31 20.32Q50.73 19.89 51.13 19.44Q51.53 18.99 51.61 18.93Q51.69 18.86 51.85 18.86Q52.1 18.86 52.15 19.24Q52.2 19.62 52.2 20.03Q52.2 20.44 52.12 20.6Q51.74 21.35 50.44 22.41Q49.15 23.46 48.08 23.46Q47.02 23.46 46.52 22.82Q46.02 22.17 46.02 21.39Q46.02 20.6 46.28 20.01Q45.19 21.43 43.77 22.42Q42.36 23.41 41.46 23.41Q40.56 23.41 40 22.87Q39.27 22.2 39.27 21Q39.27 19.81 39.8 18.6Q40.34 17.4 41.21 16.4Q42.08 15.41 43.12 14.59Q45.31 12.88 47.15 12.88Q47.87 12.88 48.31 13.11Q48.76 13.35 48.88 13.71Q49.2 13.23 49.42 13.11Q49.63 12.98 50.07 12.98ZM48.31 14.44Q46.06 14.44 43.65 16.95Q42.79 17.85 42.07 19.1Q41.35 20.35 41.35 20.81Q41.35 21.27 41.62 21.27Q41.99 21.27 43.67 19.82Q45.36 18.36 45.92 17.67Q46.52 16.91 48.31 14.44ZM58.15 13.72Q55.86 16.65 53.75 18.98Q53.73 19.14 53.63 19.57Q53.54 19.99 53.54 20.43Q53.54 20.86 53.94 21.21Q54.34 21.56 54.93 21.56Q55.53 21.56 56.21 21.14Q56.88 20.72 57.39 20.21Q58.7 18.85 59.02 18.85Q59.34 18.85 59.34 19.81V20.07Q59.34 20.59 59.15 20.82Q58.04 22.18 56.66 22.85Q55.28 23.51 54.04 23.51Q52.8 23.51 52.15 22.76Q51.51 22 51.51 20.68Q51.51 18.11 52.88 14.64Q54.26 11.16 55.99 8.72Q59.88 3.21 61.93 3.21Q62.57 3.21 63.05 3.59Q63.53 3.96 63.53 4.7Q63.53 5.44 62.71 7.01Q61.89 8.59 60.75 10.23Q59.6 11.87 58.15 13.72ZM61.34 5.4Q61.34 5.2 61.21 5.2Q60.75 5.2 58.78 7.84Q56.82 10.48 55.94 12.04Q55.06 13.61 54.29 15.99Q55.84 14.14 58.59 10.23Q61.34 6.32 61.34 5.4ZM65.11 13.72Q62.82 16.65 60.71 18.98Q60.69 19.14 60.6 19.57Q60.5 19.99 60.5 20.43Q60.5 20.86 60.9 21.21Q61.3 21.56 61.89 21.56Q62.49 21.56 63.17 21.14Q63.85 20.72 64.35 20.21Q65.66 18.85 65.98 18.85Q66.3 18.85 66.3 19.81V20.07Q66.3 20.59 66.11 20.82Q65.01 22.18 63.62 22.85Q62.24 23.51 61 23.51Q59.76 23.51 59.11 22.76Q58.47 22 58.47 20.68Q58.47 18.11 59.84 14.64Q61.22 11.16 62.95 8.72Q66.84 3.21 68.89 3.21Q69.53 3.21 70.01 3.59Q70.49 3.96 70.49 4.7Q70.49 5.44 69.67 7.01Q68.85 8.59 67.71 10.23Q66.56 11.87 65.11 13.72ZM68.3 5.4Q68.3 5.2 68.17 5.2Q67.71 5.2 65.74 7.84Q63.78 10.48 62.9 12.04Q62.03 13.61 61.25 15.99Q62.8 14.14 65.55 10.23Q68.3 6.32 68.3 5.4ZM75.78 4.19Q72.99 8.37 70.36 12.93Q70.96 12.61 71.72 12.47Q72.48 12.33 72.79 12.33Q73.1 12.33 73.32 12.35Q73.55 12.37 73.9 12.5Q74.25 12.62 74.5 12.85Q75.1 13.39 75.1 14.38Q75.1 15.37 74.57 16.55Q74.04 17.73 73.12 18.91Q72.2 20.1 71.12 21.12Q70.03 22.14 68.78 22.79Q67.52 23.44 66.44 23.44Q65.94 23.44 65.29 22.79Q64.64 22.14 64.64 21.09Q64.64 20.03 65.55 17.82Q66.46 15.6 67.75 13.32Q69.05 11.03 70.4 8.85Q71.76 6.68 72.7 5.29Q73.65 3.91 73.86 3.7Q74.08 3.49 74.64 3.34Q75.2 3.2 75.6 3.2Q76.01 3.21 76.01 3.58Q76.01 3.82 75.78 4.19ZM72.22 16.84Q72.76 15.89 72.76 15.12Q72.76 14.34 72.26 14.34Q71.77 14.34 70.75 14.77Q69.73 15.2 69.58 15.2Q69.44 15.2 69.2 14.96Q66.63 19.59 66.63 20.86Q66.63 21.46 67.01 21.46Q67.92 21.46 69.63 19.93Q71.35 18.41 72.22 16.84ZM78.36 14.06Q80.51 12.33 82.13 12.33Q82.86 12.33 83.23 12.69Q83.36 12.81 83.36 12.9V12.98Q83.54 12.95 83.94 12.95Q84.33 12.95 84.75 13.31Q85.16 13.67 85.16 14.4Q85.16 15.13 84.65 16.3Q84.13 17.46 83.24 18.67Q82.34 19.88 81.27 20.94Q80.19 22 78.95 22.68Q77.7 23.36 76.69 23.36Q75.67 23.36 75.06 22.72Q74.44 22.08 74.44 20.94Q74.44 19.8 75.01 18.41Q75.57 17.03 76.45 15.97Q77.33 14.91 78.36 14.06ZM82.61 14.71H82.51Q82.05 14.71 82.05 14.04Q81.09 14.35 80.03 15.14Q78.98 15.93 78.15 17.01Q76.46 19.18 76.44 20.67Q76.44 21.4 76.98 21.4Q77.52 21.4 78.58 20.69Q79.65 19.98 80.7 18.66Q81.75 17.34 82.27 16.38Q82.79 15.41 82.79 15.06Q82.79 14.71 82.61 14.71ZM94.48 11.12Q94.66 11.02 94.95 11.02Q95.24 11.02 95.68 11.35Q96.13 11.69 96.13 11.93Q96.13 12.18 95.96 12.32Q95.79 12.47 94.75 13.41Q93.72 14.35 92.39 15.58Q91.06 16.8 90.27 17.52Q90.16 18.78 90.16 20.13Q90.16 21.48 90.52 21.48Q91.28 21.38 92.36 20.26Q92.76 19.85 93.15 19.43Q93.53 19.01 93.62 18.93Q93.71 18.86 93.84 18.86Q94.08 18.86 94.13 19.14Q94.19 19.41 94.19 19.93Q94.19 20.46 94.13 20.6Q93.77 21.34 92.46 22.4Q91.15 23.46 89.98 23.46Q88.06 23.46 88.06 20.82Q88.06 20.28 88.14 19.52Q85.94 21.84 84.6 23.54Q84.49 23.69 84.16 23.69Q83.83 23.69 83.42 23.36Q83.01 23.03 83.01 22.76Q83.01 22.49 83.07 22.33Q83.21 21.8 84.76 20.13Q86.31 18.45 88.3 16.74Q88.25 15.6 88.25 14.99Q88.25 14.38 88.18 14.38Q88.1 14.38 87.69 14.76Q87.27 15.14 87.04 15.14Q86.8 15.14 86.61 14.72Q86.42 14.3 86.42 14.13Q86.42 13.53 87.42 12.61Q88.43 11.69 89.28 11.69Q89.51 11.69 89.9 11.93Q90.29 12.18 90.32 12.47Q90.41 13.85 90.41 14.76Q92.48 12.51 94.48 11.12Z" fill="url(#k31_e)"/>
 </svg>
 <text x="1342.5" y="2303" class="name">Radiotaste_Rahmen_4_Wallbox</text>
-<text x="1342.5" y="2324" class="mass">268 × 128 px</text>
+<text x="1342.5" y="2324" class="mass">272 × 132 px</text>
 </g>
 <g id="Radiotaste_Rahmen_6_Tagedieb">
 <rect x="19" y="2373" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="20" y="2374" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="62.5" y="2435.81" width="280" height="92.37" viewBox="0 0 388 128" overflow="hidden">
+<svg x="62.5" y="2434.86" width="280" height="94.29" viewBox="0 0 392 132" overflow="hidden">
 <title id="k32_title">Rahmen für 6 Radiotasten, Schriftzug Tagedieb</title>
   <defs><linearGradient id="k32_k" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4F1E8"/><stop offset="1" stop-color="#CFCABD"/></linearGradient><linearGradient id="k32_m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.5" stop-color="#9AA0A6"/><stop offset="1" stop-color="#5F656B"/></linearGradient><linearGradient id="k32_e" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE9A6"/><stop offset="0.45" stop-color="#D9A233"/><stop offset="1" stop-color="#8F5F12"/></linearGradient></defs>
+  <rect x="2" y="3" width="387" height="127" rx="8" fill="#1E1A10" opacity=".09"/><rect x="1.5" y="2.5" width="388" height="128" rx="8.5" fill="#1E1A10" opacity=".09"/><rect x="1" y="2" width="389" height="129" rx="9" fill="#1E1A10" opacity=".09"/><rect x="0.5" y="1.5" width="390" height="130" rx="9.5" fill="#1E1A10" opacity=".09"/><rect x="0" y="1" width="391" height="131" rx="10" fill="#1E1A10" opacity=".09"/>
   <rect x=".6" y=".6" width="386.8" height="126.8" rx="8" fill="url(#k32_k)" stroke="#8E897C" stroke-width="1.2"/>
   <rect x="12.3" y="34.3" width="363.4" height="81.4" rx="3" fill="#17191C" stroke="url(#k32_m)" stroke-width="2.8"/>
   <path d="M105.4,17 H374" stroke="#4A2C14" stroke-width="3.6" stroke-linecap="round"/>
@@ -1062,14 +1066,15 @@
 </svg>
 <text x="202.5" y="2591" class="name">Radiotaste</text>
 <text x="202.5" y="2609" class="name">Rahmen_6_Tagedieb</text>
-<text x="202.5" y="2630" class="mass">388 × 128 px</text>
+<text x="202.5" y="2630" class="mass">392 × 132 px</text>
 </g>
 <g id="Radiotaste_Rahmen_6_Zeitprogramm">
 <rect x="399" y="2373" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="400" y="2374" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
-<svg x="442.5" y="2435.81" width="280" height="92.37" viewBox="0 0 388 128" overflow="hidden">
+<svg x="442.5" y="2434.86" width="280" height="94.29" viewBox="0 0 392 132" overflow="hidden">
 <title id="k33_title">Rahmen für 6 Radiotasten, Schriftzug Zeitprogramm</title>
   <defs><linearGradient id="k33_k" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4F1E8"/><stop offset="1" stop-color="#CFCABD"/></linearGradient><linearGradient id="k33_m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.5" stop-color="#9AA0A6"/><stop offset="1" stop-color="#5F656B"/></linearGradient><linearGradient id="k33_e" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE9A6"/><stop offset="0.45" stop-color="#D9A233"/><stop offset="1" stop-color="#8F5F12"/></linearGradient></defs>
+  <rect x="2" y="3" width="387" height="127" rx="8" fill="#1E1A10" opacity=".09"/><rect x="1.5" y="2.5" width="388" height="128" rx="8.5" fill="#1E1A10" opacity=".09"/><rect x="1" y="2" width="389" height="129" rx="9" fill="#1E1A10" opacity=".09"/><rect x="0.5" y="1.5" width="390" height="130" rx="9.5" fill="#1E1A10" opacity=".09"/><rect x="0" y="1" width="391" height="131" rx="10" fill="#1E1A10" opacity=".09"/>
   <rect x=".6" y=".6" width="386.8" height="126.8" rx="8" fill="url(#k33_k)" stroke="#8E897C" stroke-width="1.2"/>
   <rect x="12.3" y="34.3" width="363.4" height="81.4" rx="3" fill="#17191C" stroke="url(#k33_m)" stroke-width="2.8"/>
   <path d="M154.9,17 H374" stroke="#4A2C14" stroke-width="3.6" stroke-linecap="round"/>
@@ -1079,6 +1084,6 @@
 </svg>
 <text x="582.5" y="2591" class="name">Radiotaste_Rahmen</text>
 <text x="582.5" y="2609" class="name">6_Zeitprogramm</text>
-<text x="582.5" y="2630" class="mass">388 × 128 px</text>
+<text x="582.5" y="2630" class="mass">392 × 132 px</text>
 </g>
 </svg>

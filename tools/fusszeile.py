@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Erzeugt symbole/anzeigen/fusszeile/Fusszeile_Elfenbein.svg.
 
-Schmale Leiste (448 × 24) für die Fußzeile kleiner Displays, Gegenstück zur Außenwertleiste
+Schmale Leiste (448 × 24, mit Schlagschatten 452 × 28) für die Fußzeile kleiner Displays, Gegenstück zur Außenwertleiste
 (aussenwerte_leiste.py). Felder von grob nach fein: Quartal, Kalenderwoche, Tag im Jahr,
 Datum, Uhrzeit. Die Werte kommen als Label der Visualisierung darüber.
 

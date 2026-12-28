@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Erzeugt symbole/anzeigen/aussenwerte/Aussenwerte_Leiste_Elfenbein.svg.
 
-Schmale Leiste (540 × 24) für fünf Außenwerte im Stil der Radios der 60er Jahre: Elfenbein mit
+Schmale Leiste (540 × 24, mit Schlagschatten 544 × 28) für fünf Außenwerte im Stil der Radios der 60er Jahre: Elfenbein mit
 goldenen Trennstrichen, je Feld (108 breit) links ein braunes Piktogramm. Reihenfolge: Temperatur,
 relative Feuchte, absolute Feuchte, CO₂, Druck. Die Werte kommen als Label der Visualisierung darüber.
 
@@ -9,6 +9,8 @@ Aufruf: python tools/aussenwerte_leiste.py [Zielordner]
 """
 import sys
 from pathlib import Path
+
+from schatten import SCHATTEN, schlagschatten
 
 ROOT = Path(__file__).resolve().parent.parent
 FELD, HOEHE = 108, 24
@@ -50,7 +52,8 @@ def leiste(titel: str, felder: list[tuple[int, tuple[str, str]]]) -> str:
     """Elfenbeinleiste mit goldenen Trennstrichen; felder = (Breite, Piktogramm) von links nach rechts."""
     breite = sum(b for b, _ in felder)
     x = 0
-    s = [f'<rect x=".5" y=".5" width="{breite - 1}" height="{HOEHE - 1}" rx="5" fill="url(#k)" stroke="#8E897C"/>']
+    s = [schlagschatten(0, 0, breite, HOEHE, 5),
+         f'<rect x=".5" y=".5" width="{breite - 1}" height="{HOEHE - 1}" rx="5" fill="url(#k)" stroke="#8E897C"/>']
     for feld, (linien, flaechen) in felder:
         if x:
             s.append(f'<path d="M{x},5 V19" stroke="{GOLD}" stroke-width="1.2"/>')
@@ -58,7 +61,7 @@ def leiste(titel: str, felder: list[tuple[int, tuple[str, str]]]) -> str:
                  f'stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>'
                  + (f'<path d="{flaechen}" fill="{BRAUN}"/>' if flaechen else "") + "</g>")
         x += feld
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{breite}" height="{HOEHE}" viewBox="0 0 {breite} {HOEHE}" role="img">\n'
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{breite + SCHATTEN}" height="{HOEHE + SCHATTEN}" viewBox="0 0 {breite + SCHATTEN} {HOEHE + SCHATTEN}" role="img">\n'
             f'  <title>{titel}</title>\n'
             f'  <defs><linearGradient id="k" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6F3EA"/>'
             f'<stop offset="1" stop-color="#DDD8CB"/></linearGradient></defs>\n  ' + "\n  ".join(s) + "\n</svg>\n")

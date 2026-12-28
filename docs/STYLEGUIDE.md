@@ -21,6 +21,8 @@
 | „M“ und dunkle Elemente | `#666666` |
 | Rohrachse | y = 15 (waagerecht) bzw. x = 15 (senkrecht) |
 
+Die kleinen Motorventile (`tools/ventile.py`, 30 × 40 und 30 × 46) nutzen dieselben Farben mit feineren Strichen (1,5 px) und Motorkreis r = 12,2; Rohrachsen siehe Symbolkatalog. Ihre Fließzeichen sind weiß mit dunklem Rand `#2A2A2A` und laufen mit 6,4 s je Durchgang bewusst ruhiger als bei Pumpen und Ventilatoren.
+
 ## Rohr- und Kanalfarben
 
 | Medium | Randfarbe |
@@ -62,7 +64,7 @@ Einheitlich für **alle** Symbole mit Betriebszustand (Pumpen, Fun-Pumpen, Freig
 - Weiße Elemente (Haken, Schalterknopf, Ein-Symbol) bleiben weiß, dunkle Details nehmen die Kontur des Zustands.
 - LEDs und Punkte (`anzeigen/led`, `anzeigen/punkte`), Betriebsart „normal“ (`anzeigen/betriebsart`) und das Warndreieck der Wärmepumpe nutzen die Zustandsfarben ebenfalls: Verläufe mit oben, unten und Kontur, volle Flächen mit „Verlauf unten“.
 - Bewusst eigene Töne: Blau (LED und Punkt blau, Betriebsart „leise“, Abtaubetrieb der Wärmepumpe), Sonne/Mond und die Flamme der Wärmemengenzähler (`#E0302A`). Kein Zustand im Schema.
-- Noch eigene Zustandstöne, bisher nicht angeglichen: Absperrklappe und Endlage auf/zu (`#2EAA3A` / `#E0302A`, hier bedeutet Rot „zu“ und nicht Störung), Warndreieck der Pumpen und Fun-Pumpen (`#E2231A`, `tools/pumpe.py`).
+- Noch eigene Zustandstöne, bisher nicht angeglichen: Absperrklappe und Endlage auf/zu (`#2EAA3A` / `#E0302A`, hier bedeutet Rot „zu“ und nicht Störung), Warndreieck der Pumpen, Fun-Pumpen und Motorventile (`#E2231A`, `tools/pumpe.py`, `tools/ventile.py`).
 - Ausnahme Pumpen, Fun-Pumpen und Ventilatoren: Außenring und Förderzeichen (Dreieck bzw. Linien) bleiben in allen Zuständen grau (`#808080`), nur die Füllung trägt die Zustandsfarbe und pulsiert bei Freigabe und Störung; der Ring pulsiert nicht mit (siehe „Pumpen und Ventilatoren“).
 
 ## Pumpen und Ventilatoren

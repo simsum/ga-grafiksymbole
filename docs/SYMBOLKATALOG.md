@@ -313,6 +313,41 @@ Flanschfarben: VL `#D7302B`, RL `#F29A38`. Reversibles Gerät mit einem Kreis ne
 - Ultraschall-Durchflusssensor stromaufwärts vor dem 2-Wege-Ventil, Antrieb unten bzw. rechts.
 - Temperaturfühler als eigene Symbole.
 
+### Durchgangs- und Dreiwegeventil mit Motor (`symbole/hydraulik/armaturen/durchgangsventile/`, `…/dreiwegeventile/`)
+
+- `Durchgangsventil_{Lage}_{Stufe}`: 30 × 40 (waagerecht) bzw. 40 × 30 (senkrecht).
+- `Dreiwegeventil_{Lage}_AB_{Seite}_{Stufe}`: 30 × 46 bzw. 46 × 30. Abzweig B immer gegenüber dem Motor, `AB_{Seite}` = Lage des gemeinsamen Tors (`rechts`/`links` bzw. `unten`/`oben`).
+- Rohrenden 1,3 px vom Rand, Rohrachse:
+
+| Lage (Rohr, Motor) | Durchgangsventil | Dreiwegeventil |
+|---|---|---|
+| `waagerecht_oben` | y = 30,7 | y = 30,7, B unten bei x = 15 |
+| `waagerecht_unten` | y = 9,3 | y = 15,3, B oben bei x = 15 |
+| `senkrecht_links` | x = 30,7 | x = 30,7, B rechts bei y = 15 |
+| `senkrecht_rechts` | x = 9,3 | x = 15,3, B links bei y = 15 |
+
+- Die Stufe beginnt mit dem Ordinal von `symbolState` (HvacAnalogActuatorDriver), per `image`-Binding zuordnen:
+
+| `symbolState` | Durchgangsventil | Dreiwegeventil |
+|---|---|---|
+| 0 | `_00_zu` | `_00_0` (B–AB offen, A geschlossen) |
+| 1 … 9 | `_01_10` … `_09_90` | `_01_10` … `_09_90` (gegenläufig) |
+| 10 | `_10_auf` | `_10_100` (A–AB offen, B geschlossen) |
+| 11 | `_11_stoerung` | `_11_stoerung` |
+
+- Stellung als grüner Ring um das M und als Füllung vom Rohrende zur Mitte. Beim Dreiwegeventil ist AB gleichbleibend hellgrün, weil dort immer die gemeinsame Menge fließt. Die Anzeige entspricht dem Hub, nicht der Durchflussmenge.
+- Störung: Motorkreis rot und pulsierend mit Warndreieck, Ventilkörper grau (`animate="true"`).
+- Das Dreiwegeventil gilt für Mischen (A + B nach AB) und Verteilen (AB nach A + B).
+- Erzeugt mit `tools/ventile.py`.
+
+#### Mit Fließanimation (`…/fluss_punkte/`, `…/fluss_pfeile/`)
+
+- `Durchgangsventil_{Lage}_{Stufe}_Fluss_{Richtung}_{punkte,pfeile}`: Stufen `01_10` bis `10_auf`, Richtung `rechts`/`links` bzw. `unten`/`oben`.
+- `Dreiwegeventil_{Lage}_AB_{Seite}_{Stufe}_{mischen,verteilen}_{punkte,pfeile}`: Stufen `00_0` bis `10_100`. `mischen` = A + B nach AB, `verteilen` = AB nach A + B.
+- Größe, Rohrachse und Ventilkörper wie beim ruhenden Symbol, die Bilder lassen sich ohne Versatz austauschen.
+- Ein Zeichen läuft in 6,4 s durchs Ventil. Durchgangsventil: je nach Öffnung 1 bis 4 Zeichen. Dreiwegeventil: immer 4, nach der Stellung auf A und B verteilt.
+- `symbolState` meldet nur die Stellung. Das Fließbild deshalb nur zeigen, wenn wirklich etwas fließt (z. B. Pumpe läuft), sonst das ruhende Symbol. Für Störung und geschlossenes Durchgangsventil gibt es nur das ruhende Symbol.
+
 ### Zähler
 
 Mit angedeutetem Rollenzählwerk (fünf Rollen, letzte rot).

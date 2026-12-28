@@ -542,6 +542,7 @@ Einzelne Flanschanschlüsse zum Anlegen an Geräte oder Leitungen, alle 24 × 24
 | zustandsabhängig | `Aussentemperatur_{frost,kalt,mild,warm,heiss}`, `Aussenfeuchte_{trocken,normal,feucht}` | Füllstand und Farbe nach Messwert |
 
 - Vorschlag Grenzwerte: Frost < 0 °C, kalt 0–10 °C, mild 10–20 °C, warm 20–28 °C, heiß > 28 °C; trocken < 35 %rF, normal 35–70 %rF, feucht > 70 %rF. Umschalten über `image`-Binding mit Konverter (siehe NIAGARA.md). Erzeugt mit `tools/aussenwerte.py`.
+- `Aussenwerte_Leiste_Elfenbein`, 540 × 24: eine Leiste für fünf Werte im Stil der Radios der 60er Jahre, passend zu Elfenbein, Gold und Braun. Statisch, ohne Text. Felder je 108 breit: Temperatur, relative Feuchte, absolute Feuchte, CO₂, Druck. Wert als Label rechtsbündig je Feld bei x = 28 … 99 (nächstes Feld + 108), Schrift 14 px, Farbe `#2B2018`. Als Seitenhintergrund passt Salbei `#B7C2A8`. Erzeugt mit `tools/aussenwerte_leiste.py`.
 
 ### Raumliste (`symbole/anzeigen/raumliste/`)
 

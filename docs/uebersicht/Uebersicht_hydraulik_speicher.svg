@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="666" viewBox="0 0 1560 666">
-<title>symbole/hydraulik/speicher: 7 Symbole</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="954" viewBox="0 0 1560 954">
+<title>symbole/hydraulik/speicher: 10 Symbole</title>
 <style>text{font-family:Segoe UI, Arial, Helvetica, sans-serif}.name{font-size:15px;font-weight:700;fill:#20242A;text-anchor:middle}.mass{font-size:12px;fill:#69727A;text-anchor:middle}</style>
-<rect width="1560" height="666" fill="#F4F5F7"/>
+<rect width="1560" height="954" fill="#F4F5F7"/>
 <text x="20" y="42" font-size="26" font-weight="700" fill="#30343A">symbole/hydraulik/speicher</text>
-<text x="1540" y="42" font-size="16" fill="#69727A" text-anchor="end">7 Symbole</text>
+<text x="1540" y="42" font-size="16" fill="#69727A" text-anchor="end">10 Symbole</text>
 <g id="Pufferspeicher_WT_stehend">
 <rect x="19" y="69" width="366" height="275" rx="11" fill="#D1D3D7"/>
 <rect x="20" y="70" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
@@ -135,5 +135,119 @@
 <text x="962.5" y="575" class="name">Schichtspeicher</text>
 <text x="962.5" y="593" class="name">Kaelte_stehend</text>
 <text x="962.5" y="614" class="mass">144 × 338 px</text>
+</g>
+<g id="Schichtspeicher_Schichten_halb">
+<rect x="1159" y="357" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="358" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1297.37" y="383.5" width="90.26" height="165" viewBox="0 0 128 234" overflow="hidden">
+<title id="k7_title">Schichtspeicher, Schichten auseinandergezogen, halb geladen</title>
+  <defs>
+    <linearGradient id="k7_gR" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000000" stop-opacity="0.12"/><stop offset="0.3" stop-color="#FFFFFF" stop-opacity="0.35"/><stop offset="0.6" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.28"/></linearGradient>
+    <linearGradient id="k7_gT3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5189CE"/><stop offset="0.08" stop-color="#4A84CC"/><stop offset="0.17" stop-color="#4A84CC"/><stop offset="0.25" stop-color="#4A84CC"/><stop offset="0.33" stop-color="#4A84CC"/><stop offset="0.42" stop-color="#4A84CC"/><stop offset="0.5" stop-color="#4A84CC"/><stop offset="0.58" stop-color="#4A84CC"/><stop offset="0.67" stop-color="#4A84CC"/><stop offset="0.75" stop-color="#4A84CC"/><stop offset="0.83" stop-color="#4A84CC"/><stop offset="0.92" stop-color="#4A84CC"/><stop offset="1" stop-color="#4A84CC"/></linearGradient>
+    <linearGradient id="k7_gT2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EFCB8E"/><stop offset="0.08" stop-color="#E3CCA1"/><stop offset="0.17" stop-color="#D7CDB4"/><stop offset="0.25" stop-color="#CBCEC8"/><stop offset="0.33" stop-color="#BFCEDB"/><stop offset="0.42" stop-color="#B2CDE9"/><stop offset="0.5" stop-color="#A4C3E5"/><stop offset="0.58" stop-color="#96BAE1"/><stop offset="0.67" stop-color="#88B0DE"/><stop offset="0.75" stop-color="#7AA6DA"/><stop offset="0.83" stop-color="#6D9CD6"/><stop offset="0.92" stop-color="#5F92D2"/><stop offset="1" stop-color="#5189CE"/></linearGradient>
+    <linearGradient id="k7_gT1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9433B"/><stop offset="0.08" stop-color="#DA483C"/><stop offset="0.17" stop-color="#DC533E"/><stop offset="0.25" stop-color="#DF5D41"/><stop offset="0.33" stop-color="#E16843"/><stop offset="0.42" stop-color="#E37245"/><stop offset="0.5" stop-color="#E57C47"/><stop offset="0.58" stop-color="#E8874A"/><stop offset="0.67" stop-color="#E99455"/><stop offset="0.75" stop-color="#EBA264"/><stop offset="0.83" stop-color="#ECB072"/><stop offset="0.92" stop-color="#EEBD80"/><stop offset="1" stop-color="#EFCB8E"/></linearGradient>
+    <linearGradient id="k7_gT0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9433B"/><stop offset="0.08" stop-color="#D9433B"/><stop offset="0.17" stop-color="#D9433B"/><stop offset="0.25" stop-color="#D9433B"/><stop offset="0.33" stop-color="#D9433B"/><stop offset="0.42" stop-color="#D9433B"/><stop offset="0.5" stop-color="#D9433B"/><stop offset="0.58" stop-color="#D9433B"/><stop offset="0.67" stop-color="#D9433B"/><stop offset="0.75" stop-color="#D9433B"/><stop offset="0.83" stop-color="#D9433B"/><stop offset="0.92" stop-color="#D9433B"/><stop offset="1" stop-color="#D9433B"/></linearGradient>
+  </defs>
+  <path d="M14.8,204.42 h12 v18 a6,2.4 0 0 1 -12,0 Z" fill="#4A4F55" stroke="#2E3237" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M101.2,204.42 h12 v18 a6,2.4 0 0 1 -12,0 Z" fill="#4A4F55" stroke="#2E3237" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M58,210 h12 v18 a6,2.4 0 0 1 -12,0 Z" fill="#4A4F55" stroke="#2E3237" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M4,193 A60,18 0 0 1 124,193 V202 A60,18 0 0 1 4,202 Z" fill="#C3C8CD" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M4,193 A60,18 0 0 1 124,193 V202 A60,18 0 0 1 4,202 Z" fill="url(#k7_gR)"/>
+  <ellipse cx="64" cy="193" rx="60" ry="18" fill="#EDEFF1" stroke="#7F868D" stroke-width="1.8"/>
+  <path d="M8,155 A56,16.8 0 0 1 120,155 V182 A56,16.8 0 0 1 8,182 Z" fill="url(#k7_gT3)" stroke="#335074" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M8,155 A56,16.8 0 0 1 120,155 V182 A56,16.8 0 0 1 8,182 Z" fill="url(#k7_gR)"/>
+  <ellipse cx="64" cy="155" rx="56" ry="16.8" fill="#A8C4E6" stroke="#335074" stroke-width="1.8"/>
+  <path d="M8,115 A56,16.8 0 0 1 120,115 V142 A56,16.8 0 0 1 8,142 Z" fill="url(#k7_gT2)" stroke="#5B6D7F" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M8,115 A56,16.8 0 0 1 120,115 V142 A56,16.8 0 0 1 8,142 Z" fill="url(#k7_gR)"/>
+  <ellipse cx="64" cy="115" rx="56" ry="16.8" fill="#F7E5C6" stroke="#5B6D7F" stroke-width="1.8"/>
+  <path d="M8,75 A56,16.8 0 0 1 120,75 V102 A56,16.8 0 0 1 8,102 Z" fill="url(#k7_gT1)" stroke="#794D38" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M8,75 A56,16.8 0 0 1 120,75 V102 A56,16.8 0 0 1 8,102 Z" fill="url(#k7_gR)"/>
+  <ellipse cx="64" cy="75" rx="56" ry="16.8" fill="#ECA19D" stroke="#794D38" stroke-width="1.8"/>
+  <path d="M8,35 A56,16.8 0 0 1 120,35 V62 A56,16.8 0 0 1 8,62 Z" fill="url(#k7_gT0)" stroke="#733333" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M8,35 A56,16.8 0 0 1 120,35 V62 A56,16.8 0 0 1 8,62 Z" fill="url(#k7_gR)"/>
+  <ellipse cx="64" cy="35" rx="56" ry="16.8" fill="#ECA19D" stroke="#733333" stroke-width="1.8"/>
+  <path d="M4,21 A60,18 0 0 1 124,21 V27 A60,18 0 0 1 4,27 Z" fill="#C3C8CD" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M4,21 A60,18 0 0 1 124,21 V27 A60,18 0 0 1 4,27 Z" fill="url(#k7_gR)"/>
+  <ellipse cx="64" cy="21" rx="60" ry="18" fill="#FAFBFB" stroke="#7F868D" stroke-width="1.8"/>
+</svg>
+<text x="1342.5" y="575" class="name">Schichtspeicher</text>
+<text x="1342.5" y="593" class="name">Schichten_halb</text>
+<text x="1342.5" y="614" class="mass">128 × 234 px</text>
+</g>
+<g id="Schichtspeicher_Schichten_leer">
+<rect x="19" y="645" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="646" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="157.37" y="671.5" width="90.26" height="165" viewBox="0 0 128 234" overflow="hidden">
+<title id="k8_title">Schichtspeicher, Schichten auseinandergezogen, leer (kalt)</title>
+  <defs>
+    <linearGradient id="k8_gR" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000000" stop-opacity="0.12"/><stop offset="0.3" stop-color="#FFFFFF" stop-opacity="0.35"/><stop offset="0.6" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.28"/></linearGradient>
+    <linearGradient id="k8_gT3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A84CC"/><stop offset="0.08" stop-color="#4A84CC"/><stop offset="0.17" stop-color="#4A84CC"/><stop offset="0.25" stop-color="#4A84CC"/><stop offset="0.33" stop-color="#4A84CC"/><stop offset="0.42" stop-color="#4A84CC"/><stop offset="0.5" stop-color="#4A84CC"/><stop offset="0.58" stop-color="#4A84CC"/><stop offset="0.67" stop-color="#4A84CC"/><stop offset="0.75" stop-color="#4A84CC"/><stop offset="0.83" stop-color="#4A84CC"/><stop offset="0.92" stop-color="#4A84CC"/><stop offset="1" stop-color="#4A84CC"/></linearGradient>
+    <linearGradient id="k8_gT2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A84CC"/><stop offset="0.08" stop-color="#4A84CC"/><stop offset="0.17" stop-color="#4A84CC"/><stop offset="0.25" stop-color="#4A84CC"/><stop offset="0.33" stop-color="#4A84CC"/><stop offset="0.42" stop-color="#4A84CC"/><stop offset="0.5" stop-color="#4A84CC"/><stop offset="0.58" stop-color="#4A84CC"/><stop offset="0.67" stop-color="#4A84CC"/><stop offset="0.75" stop-color="#4A84CC"/><stop offset="0.83" stop-color="#4A84CC"/><stop offset="0.92" stop-color="#4A84CC"/><stop offset="1" stop-color="#4A84CC"/></linearGradient>
+    <linearGradient id="k8_gT1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A84CC"/><stop offset="0.08" stop-color="#4A84CC"/><stop offset="0.17" stop-color="#4A84CC"/><stop offset="0.25" stop-color="#4A84CC"/><stop offset="0.33" stop-color="#4A84CC"/><stop offset="0.42" stop-color="#4A84CC"/><stop offset="0.5" stop-color="#4A84CC"/><stop offset="0.58" stop-color="#4A84CC"/><stop offset="0.67" stop-color="#4A84CC"/><stop offset="0.75" stop-color="#4A84CC"/><stop offset="0.83" stop-color="#4A84CC"/><stop offset="0.92" stop-color="#4A84CC"/><stop offset="1" stop-color="#4A84CC"/></linearGradient>
+    <linearGradient id="k8_gT0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A8C6E6"/><stop offset="0.08" stop-color="#9ABCE2"/><stop offset="0.17" stop-color="#8CB2DE"/><stop offset="0.25" stop-color="#7EA8DB"/><stop offset="0.33" stop-color="#709FD7"/><stop offset="0.42" stop-color="#6295D3"/><stop offset="0.5" stop-color="#548BCF"/><stop offset="0.58" stop-color="#4A84CC"/><stop offset="0.67" stop-color="#4A84CC"/><stop offset="0.75" stop-color="#4A84CC"/><stop offset="0.83" stop-color="#4A84CC"/><stop offset="0.92" stop-color="#4A84CC"/><stop offset="1" stop-color="#4A84CC"/></linearGradient>
+  </defs>
+  <path d="M14.8,204.42 h12 v18 a6,2.4 0 0 1 -12,0 Z" fill="#4A4F55" stroke="#2E3237" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M101.2,204.42 h12 v18 a6,2.4 0 0 1 -12,0 Z" fill="#4A4F55" stroke="#2E3237" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M58,210 h12 v18 a6,2.4 0 0 1 -12,0 Z" fill="#4A4F55" stroke="#2E3237" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M4,193 A60,18 0 0 1 124,193 V202 A60,18 0 0 1 4,202 Z" fill="#C3C8CD" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M4,193 A60,18 0 0 1 124,193 V202 A60,18 0 0 1 4,202 Z" fill="url(#k8_gR)"/>
+  <ellipse cx="64" cy="193" rx="60" ry="18" fill="#EDEFF1" stroke="#7F868D" stroke-width="1.8"/>
+  <path d="M8,155 A56,16.8 0 0 1 120,155 V182 A56,16.8 0 0 1 8,182 Z" fill="url(#k8_gT3)" stroke="#335074" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M8,155 A56,16.8 0 0 1 120,155 V182 A56,16.8 0 0 1 8,182 Z" fill="url(#k8_gR)"/>
+  <ellipse cx="64" cy="155" rx="56" ry="16.8" fill="#A4C2E6" stroke="#335074" stroke-width="1.8"/>
+  <path d="M8,115 A56,16.8 0 0 1 120,115 V142 A56,16.8 0 0 1 8,142 Z" fill="url(#k8_gT2)" stroke="#335074" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M8,115 A56,16.8 0 0 1 120,115 V142 A56,16.8 0 0 1 8,142 Z" fill="url(#k8_gR)"/>
+  <ellipse cx="64" cy="115" rx="56" ry="16.8" fill="#A4C2E6" stroke="#335074" stroke-width="1.8"/>
+  <path d="M8,75 A56,16.8 0 0 1 120,75 V102 A56,16.8 0 0 1 8,102 Z" fill="url(#k8_gT1)" stroke="#335074" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M8,75 A56,16.8 0 0 1 120,75 V102 A56,16.8 0 0 1 8,102 Z" fill="url(#k8_gR)"/>
+  <ellipse cx="64" cy="75" rx="56" ry="16.8" fill="#A4C2E6" stroke="#335074" stroke-width="1.8"/>
+  <path d="M8,35 A56,16.8 0 0 1 120,35 V62 A56,16.8 0 0 1 8,62 Z" fill="url(#k8_gT0)" stroke="#375375" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M8,35 A56,16.8 0 0 1 120,35 V62 A56,16.8 0 0 1 8,62 Z" fill="url(#k8_gR)"/>
+  <ellipse cx="64" cy="35" rx="56" ry="16.8" fill="#D4E2F2" stroke="#375375" stroke-width="1.8"/>
+  <path d="M4,21 A60,18 0 0 1 124,21 V27 A60,18 0 0 1 4,27 Z" fill="#C3C8CD" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M4,21 A60,18 0 0 1 124,21 V27 A60,18 0 0 1 4,27 Z" fill="url(#k8_gR)"/>
+  <ellipse cx="64" cy="21" rx="60" ry="18" fill="#FAFBFB" stroke="#7F868D" stroke-width="1.8"/>
+</svg>
+<text x="202.5" y="863" class="name">Schichtspeicher</text>
+<text x="202.5" y="881" class="name">Schichten_leer</text>
+<text x="202.5" y="902" class="mass">128 × 234 px</text>
+</g>
+<g id="Schichtspeicher_Schichten_voll">
+<rect x="399" y="645" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="646" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="537.37" y="671.5" width="90.26" height="165" viewBox="0 0 128 234" overflow="hidden">
+<title id="k9_title">Schichtspeicher, Schichten auseinandergezogen, geladen</title>
+  <defs>
+    <linearGradient id="k9_gR" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000000" stop-opacity="0.12"/><stop offset="0.3" stop-color="#FFFFFF" stop-opacity="0.35"/><stop offset="0.6" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.28"/></linearGradient>
+    <linearGradient id="k9_gT3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DE5C40"/><stop offset="0.08" stop-color="#E16643"/><stop offset="0.17" stop-color="#E37145"/><stop offset="0.25" stop-color="#E57B47"/><stop offset="0.33" stop-color="#E78649"/><stop offset="0.42" stop-color="#E99254"/><stop offset="0.5" stop-color="#EAA062"/><stop offset="0.58" stop-color="#ECAE70"/><stop offset="0.67" stop-color="#EDBC7E"/><stop offset="0.75" stop-color="#EFC98C"/><stop offset="0.83" stop-color="#E4CC9F"/><stop offset="0.92" stop-color="#D8CDB2"/><stop offset="1" stop-color="#CCCDC5"/></linearGradient>
+    <linearGradient id="k9_gT2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9433B"/><stop offset="0.08" stop-color="#D9433B"/><stop offset="0.17" stop-color="#D9433B"/><stop offset="0.25" stop-color="#D9433B"/><stop offset="0.33" stop-color="#D9433B"/><stop offset="0.42" stop-color="#D9433B"/><stop offset="0.5" stop-color="#D9433B"/><stop offset="0.58" stop-color="#D9433B"/><stop offset="0.67" stop-color="#D9433B"/><stop offset="0.75" stop-color="#D9433B"/><stop offset="0.83" stop-color="#DA473C"/><stop offset="0.92" stop-color="#DC523E"/><stop offset="1" stop-color="#DE5C40"/></linearGradient>
+    <linearGradient id="k9_gT1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9433B"/><stop offset="0.08" stop-color="#D9433B"/><stop offset="0.17" stop-color="#D9433B"/><stop offset="0.25" stop-color="#D9433B"/><stop offset="0.33" stop-color="#D9433B"/><stop offset="0.42" stop-color="#D9433B"/><stop offset="0.5" stop-color="#D9433B"/><stop offset="0.58" stop-color="#D9433B"/><stop offset="0.67" stop-color="#D9433B"/><stop offset="0.75" stop-color="#D9433B"/><stop offset="0.83" stop-color="#D9433B"/><stop offset="0.92" stop-color="#D9433B"/><stop offset="1" stop-color="#D9433B"/></linearGradient>
+    <linearGradient id="k9_gT0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D9433B"/><stop offset="0.08" stop-color="#D9433B"/><stop offset="0.17" stop-color="#D9433B"/><stop offset="0.25" stop-color="#D9433B"/><stop offset="0.33" stop-color="#D9433B"/><stop offset="0.42" stop-color="#D9433B"/><stop offset="0.5" stop-color="#D9433B"/><stop offset="0.58" stop-color="#D9433B"/><stop offset="0.67" stop-color="#D9433B"/><stop offset="0.75" stop-color="#D9433B"/><stop offset="0.83" stop-color="#D9433B"/><stop offset="0.92" stop-color="#D9433B"/><stop offset="1" stop-color="#D9433B"/></linearGradient>
+  </defs>
+  <path d="M14.8,204.42 h12 v18 a6,2.4 0 0 1 -12,0 Z" fill="#4A4F55" stroke="#2E3237" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M101.2,204.42 h12 v18 a6,2.4 0 0 1 -12,0 Z" fill="#4A4F55" stroke="#2E3237" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M58,210 h12 v18 a6,2.4 0 0 1 -12,0 Z" fill="#4A4F55" stroke="#2E3237" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M4,193 A60,18 0 0 1 124,193 V202 A60,18 0 0 1 4,202 Z" fill="#C3C8CD" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M4,193 A60,18 0 0 1 124,193 V202 A60,18 0 0 1 4,202 Z" fill="url(#k9_gR)"/>
+  <ellipse cx="64" cy="193" rx="60" ry="18" fill="#EDEFF1" stroke="#7F868D" stroke-width="1.8"/>
+  <path d="M8,155 A56,16.8 0 0 1 120,155 V182 A56,16.8 0 0 1 8,182 Z" fill="url(#k9_gT3)" stroke="#7B5D44" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M8,155 A56,16.8 0 0 1 120,155 V182 A56,16.8 0 0 1 8,182 Z" fill="url(#k9_gR)"/>
+  <ellipse cx="64" cy="155" rx="56" ry="16.8" fill="#EEAEA0" stroke="#7B5D44" stroke-width="1.8"/>
+  <path d="M8,115 A56,16.8 0 0 1 120,115 V142 A56,16.8 0 0 1 8,142 Z" fill="url(#k9_gT2)" stroke="#733333" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M8,115 A56,16.8 0 0 1 120,115 V142 A56,16.8 0 0 1 8,142 Z" fill="url(#k9_gR)"/>
+  <ellipse cx="64" cy="115" rx="56" ry="16.8" fill="#ECA19D" stroke="#733333" stroke-width="1.8"/>
+  <path d="M8,75 A56,16.8 0 0 1 120,75 V102 A56,16.8 0 0 1 8,102 Z" fill="url(#k9_gT1)" stroke="#733333" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M8,75 A56,16.8 0 0 1 120,75 V102 A56,16.8 0 0 1 8,102 Z" fill="url(#k9_gR)"/>
+  <ellipse cx="64" cy="75" rx="56" ry="16.8" fill="#ECA19D" stroke="#733333" stroke-width="1.8"/>
+  <path d="M8,35 A56,16.8 0 0 1 120,35 V62 A56,16.8 0 0 1 8,62 Z" fill="url(#k9_gT0)" stroke="#733333" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M8,35 A56,16.8 0 0 1 120,35 V62 A56,16.8 0 0 1 8,62 Z" fill="url(#k9_gR)"/>
+  <ellipse cx="64" cy="35" rx="56" ry="16.8" fill="#ECA19D" stroke="#733333" stroke-width="1.8"/>
+  <path d="M4,21 A60,18 0 0 1 124,21 V27 A60,18 0 0 1 4,27 Z" fill="#C3C8CD" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M4,21 A60,18 0 0 1 124,21 V27 A60,18 0 0 1 4,27 Z" fill="url(#k9_gR)"/>
+  <ellipse cx="64" cy="21" rx="60" ry="18" fill="#FAFBFB" stroke="#7F868D" stroke-width="1.8"/>
+</svg>
+<text x="582.5" y="863" class="name">Schichtspeicher</text>
+<text x="582.5" y="881" class="name">Schichten_voll</text>
+<text x="582.5" y="902" class="mass">128 × 234 px</text>
 </g>
 </svg>

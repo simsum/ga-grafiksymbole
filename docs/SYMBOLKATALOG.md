@@ -612,9 +612,8 @@ Drucktasten im Stil der Radios der 60er Jahre für kleine Displays (z. B. Loytec
 - `Radiotaste_Leer_{normal,gedrueckt}`: ohne Piktogramm und Text, für eigene Beschriftung per Niagara-Label.
 - Rahmen mit goldenem Schriftzug wie der Gerätename am Radio:
   - `Radiotaste_Rahmen_4_{Saftladen,Wallbox}`: 268 × 128, vier Tasten, `Radiotaste_Rahmen_4` ohne Schriftzug
-  - `Radiotaste_Rahmen_6_Zeitprogramm`: 388 × 128, sechs Tasten in einer Reihe
-  - `Radiotaste_Rahmen_3x2_Zeitprogramm`: 208 × 206, sechs Tasten in zwei Reihen
-- Die Tasten liegen über dem Rahmen, die erste bei x = 14 und y = 36, jede weitere 60 px rechts bzw. 78 px darunter. Sie stoßen lückenlos aneinander.
+  - `Radiotaste_Rahmen_6_{Tagedieb,Zeitprogramm}`: 388 × 128, sechs Tasten in einer Reihe
+- Die Tasten liegen über dem Rahmen, die erste bei x = 14 und y = 36, jede weitere 60 px rechts. Sie stoßen lückenlos aneinander.
 - Schriften (Google Fonts, als Pfad): Tasten Jost, Strichstärke 600 (SIL Open Font License), Schriftzug Yellowtail (Apache License 2.0). Erzeugt mit `tools/radiotasten.py` (benötigt fonttools). Weitere Tasten in der Liste `TASTEN`, weitere Rahmenbreiten und Schriftzüge in `RAHMEN` ergänzen.
 
 ## Fun

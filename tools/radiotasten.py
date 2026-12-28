@@ -8,8 +8,8 @@ unter symbole/bedienung/radiotasten/:
 - Radiotaste_Betriebsart_<NN>_<Betriebsart>_{normal,gedrueckt}.svg, 60 × 78
   Dieselbe Ausführung für sechs Betriebsarten des Zeitprogramms, Nummern und Namen wie in tools/betriebsarten.py.
 - Radiotaste_Leer_{normal,gedrueckt}.svg: ohne Piktogramm und Text, für ein Niagara-Label.
-- Radiotaste_Rahmen_{4,6,3x2}[_<Schriftzug>].svg: heller Rahmen um vier Tasten (268 × 128), sechs Tasten in
-  einer Reihe (388 × 128) oder zwei Reihen zu je drei Tasten (208 × 206), erste Taste bei x 14 / y 36. Im Kopf der Schriftzug als goldenes Emblem wie der Gerätename am Radio, ohne Zusatz leer.
+- Radiotaste_Rahmen_{4,6}[_<Schriftzug>].svg: heller Rahmen um vier Tasten (268 × 128), oder sechs
+  Tasten (388 × 128) in einer Reihe, erste Taste bei x 14 / y 36. Im Kopf der Schriftzug als goldenes Emblem wie der Gerätename am Radio, ohne Zusatz leer.
 
 Jede Taste bringt ihren Teil des dunklen Schachts mit, die Tasten werden daher lückenlos aneinandergereiht.
 
@@ -40,7 +40,7 @@ KACHEL_B, KACHEL_H = 60, 78     # Kachel einer Taste im SVG
 B, H = 90, 117          # Zeichenraster einer Taste, wird auf die Kachel verkleinert
 RAND, KOPF = 14, 36     # Rahmen seitlich und unten, Kopf mit Schriftzug
 # (Tasten je Reihe, Reihen, Schriftzug)
-RAHMEN = [(4, 1, ""), (4, 1, "Wallbox"), (4, 1, "Saftladen"), (6, 1, "Zeitprogramm"), (3, 2, "Zeitprogramm")]
+RAHMEN = [(4, 1, ""), (4, 1, "Wallbox"), (4, 1, "Saftladen"), (6, 1, "Zeitprogramm"), (6, 1, "Tagedieb")]
 SCHRIFTGROESSE = 21
 SCHRIFTGROESSE_BETRIEBSART = 18    # längere Texte, werden bei Bedarf weiter verkleinert
 GRAVUR, GRAVUR_LICHT = "#22262A", "#FFFFFF"

@@ -33,7 +33,7 @@ symbole/                 nur SVG-Dateien, immer in symbole/<Fachbereich>/<Gruppe
     erzeuger/            Kessel, Gastherme, Brenner (Flamme, Rauch, je auch leer), Wärmepumpe (auch geöffnet in 3D für kleine Displays), Mehrleitermaschine
     speicher/            Pufferspeicher, Schichtspeicher
     zaehler/             Wärme-, Kälte-, Wasser-, Gas- und Elektrozähler, auch mit Messrad oder Ultraschall
-    kreise/              Heiz- und Kältekreis (Ring), plastisch und flach, statisch und animiert
+    kreise/              Heiz- und Kältekreis (Ring), plastisch und flach, statisch und animiert; Heizkreis mit Heizkörper in 3D für kleine Displays
     anschluesse/         Einzelne Flanschanschlüsse: Geräteflansch (6 Farben, 4 Richtungen), Flanschplatte, Flanschpaar
   anzeigen/
     led/                 LEDs rund und eckig, statisch und animiert
@@ -75,6 +75,7 @@ tools/
   reparaturschalter.py   Erzeugt den Reparaturschalter unter symbole/anzeigen/schalter/
   zaehler_messrad_ultraschall.py  Erzeugt die Zähler mit Messrad und Ultraschall unter symbole/hydraulik/zaehler/
   heiz_kaeltekreis.py    Erzeugt Heiz- und Kältekreis unter symbole/hydraulik/kreise/
+  heizkreis_heizkoerper.py  Erzeugt den Heizkreis mit Heizkörper (leicht 3D, statisch, vier Zustände) unter symbole/hydraulik/kreise/
   rauch.py               Erzeugt den Brennerrauch unter symbole/hydraulik/erzeuger/ (animiert, statisch, leer)
   flamme.py              Erzeugt die Brennerflammen unter symbole/hydraulik/erzeuger/ (animiert + statisch)
   fun_pumpe.py           Erzeugt die Fun-Pumpen unter symbole/fun/hydraulik/pumpen/ (baut auf pumpe.py auf)

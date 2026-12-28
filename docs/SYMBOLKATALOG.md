@@ -288,8 +288,9 @@ Flanschfarben: VL `#D7302B`, RL `#F29A38`. Reversibles Gerät mit einem Kreis ne
 
 #### Geöffnet, leicht in 3D (für kleine Displays)
 
-- `Waermepumpe_Luft_Wasser_geoeffnet`: 189 × 189, schräg von vorn ohne Frontblende: Verdampfer (hellblau), davor der Lüfter, rechts der Verdichter.
-- Statisch, ohne Anschlüsse und ohne Zustandsvarianten. Gedacht für kleine Displays (z. B. Loytec), die Werte stehen als Labels daneben. Bis etwa 50 px Breite erkennbar.
+- `Waermepumpe_Luft_Wasser_geoeffnet_{aus,freigabe,an,stoerung,abtau}`: 189 × 189, schräg von vorn ohne Frontblende: Verdampfer (hellblau), davor der Lüfter, rechts der Verdichter.
+- Zustand über die Lüfterfläche: `_aus` neutral, `_freigabe` gelb, `_an` grün mit weißen Flügeln, `_stoerung` rot mit Warndreieck, `_abtau` blau mit Schneeflocke und Schmelzwassertropfen. Alle gleich groß, per `image`-Binding austauschbar.
+- Statisch und ohne Anschlüsse. Gedacht für kleine Displays (z. B. Loytec), die Werte stehen als Labels daneben. Bis etwa 50 px Breite erkennbar.
 - Erzeugt mit `tools/waermepumpe_geoeffnet.py`.
 
 ### Absperrklappe Wasser

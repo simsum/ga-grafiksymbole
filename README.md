@@ -79,7 +79,7 @@ tools/
   flamme.py              Erzeugt die Brennerflammen unter symbole/hydraulik/erzeuger/ (animiert + statisch)
   fun_pumpe.py           Erzeugt die Fun-Pumpen unter symbole/fun/hydraulik/pumpen/ (baut auf pumpe.py auf)
   waermepumpe.py         Erzeugt die Wärmepumpen-Symbole unter symbole/hydraulik/erzeuger/
-  waermepumpe_geoeffnet.py  Erzeugt die geöffnete Wärmepumpe (leicht 3D, statisch, ohne Anschlüsse) unter symbole/hydraulik/erzeuger/
+  waermepumpe_geoeffnet.py  Erzeugt die geöffnete Wärmepumpe (leicht 3D, statisch, ohne Anschlüsse, fünf Zustände) unter symbole/hydraulik/erzeuger/
   gastherme.py           Erzeugt die Gastherme (Vorderansicht und Schnitt) unter symbole/hydraulik/erzeuger/
   klappen.py             Erzeugt die Klappensymbole unter symbole/lueftung/klappen/
   wrg_rotation.py        Erzeugt die Rotationswärmetauscher unter symbole/lueftung/wrg/

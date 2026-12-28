@@ -2,19 +2,23 @@
 """Erzeugt Drucktasten im Stil der Radios der 60er Jahre (gebürstetes Metall) für kleine Displays
 unter symbole/bedienung/radiotasten/:
 
-- Radiotaste_{Aus,PV,MinPV,Jetzt}_{normal,gedrueckt}.svg, 88 × 116
+- Radiotaste_{Aus,PV,MinPV,Jetzt}_{normal,gedrueckt}.svg, 60 × 78
   Piktogramm und Text als Gravur. `gedrueckt` (= aktiv): Taste sitzt tiefer im Schacht, die
   Vorderkante taucht ab, der Streifen oben leuchtet grün.
 - Radiotaste_Leer_{normal,gedrueckt}.svg: ohne Piktogramm und Text, für ein Niagara-Label.
-- Radiotaste_Rahmen_4.svg, 392 × 156: heller Rahmen um vier Tasten, erste Taste bei x 20 / y 20.
+- Radiotaste_Rahmen_4[_<Schriftzug>].svg, 268 × 128: heller Rahmen um vier Tasten, erste Taste bei
+  x 14 / y 36. Im Kopf der Schriftzug als goldenes Emblem wie der Gerätename am Radio, ohne Zusatz leer.
 
 Jede Taste bringt ihren Teil des dunklen Schachts mit, die Tasten werden daher lückenlos aneinandergereiht.
 
-Schrift: Jost, Strichstärke 600 (Google Fonts, SIL Open Font License), als Pfad. Datei „Jost[wght].ttf“
-nach tools/.schriften/ laden (https://github.com/google/fonts/tree/main/ofl/jost).
+Schriften als Pfad (beide Google Fonts), Dateien nach tools/.schriften/ laden:
+- Tasten: Jost, Strichstärke 600 (SIL Open Font License), „Jost[wght].ttf“,
+  https://github.com/google/fonts/tree/main/ofl/jost
+- Schriftzug: Yellowtail (Apache License 2.0), „Yellowtail-Regular.ttf“,
+  https://github.com/google/fonts/tree/main/apache/yellowtail
 
 Benötigt fonttools (pip install fonttools).
-Aufruf: python tools/radiotasten.py [--jost Pfad/zu/Jost[wght].ttf]
+Aufruf: python tools/radiotasten.py
 """
 import sys
 from pathlib import Path
@@ -26,12 +30,15 @@ from anwesenheit import text
 
 ROOT = Path(__file__).resolve().parent.parent
 ZIEL = ROOT / "symbole" / "bedienung" / "radiotasten"
-JOST = ROOT / "tools" / ".schriften" / "Jost[wght].ttf"
+SCHRIFTEN = ROOT / "tools" / ".schriften"
+JOST = SCHRIFTEN / "Jost[wght].ttf"
+YELLOWTAIL = SCHRIFTEN / "Yellowtail-Regular.ttf"
 
-B, H = 88, 116          # Kachel einer Taste
-RAND = 20               # Breite des Rahmens um den Tastensatz
-RAHMEN = (4,)           # Rahmen für so viele Tasten
-SCHRIFTGROESSE = 19
+KACHEL_B, KACHEL_H = 60, 78     # Kachel einer Taste im SVG
+B, H = 90, 117          # Zeichenraster einer Taste, wird auf die Kachel verkleinert
+RAND, KOPF = 14, 36     # Rahmen seitlich und unten, Kopf mit Schriftzug
+RAHMEN = [(4, ""), (4, "Wallbox")]    # (Anzahl Tasten, Schriftzug)
+SCHRIFTGROESSE = 21
 GRAVUR, GRAVUR_LICHT = "#22262A", "#FFFFFF"
 
 # (Dateiname, Beschriftung)
@@ -71,10 +78,10 @@ def gravur(font: TTFont, name: str, beschriftung: str, y_piktogramm: float, y_te
     s = []
     for farbe, dy in ((GRAVUR_LICHT, 1), (GRAVUR, 0)):
         if name in PIKTOGRAMME:
-            s.append(f'<path transform="translate(24 {y_piktogramm + dy})" d="{PIKTOGRAMME[name]}" fill="none" '
+            s.append(f'<path transform="translate({B // 2 - 20} {y_piktogramm + dy})" d="{PIKTOGRAMME[name]}" fill="none" '
                      f'stroke="{farbe}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>')
         if beschriftung:
-            s.append(f'<path d="{text(font, beschriftung, SCHRIFTGROESSE, B / 2, y_text + dy, breite_max=B - 19)}" fill="{farbe}"/>')
+            s.append(f'<path d="{text(font, beschriftung, SCHRIFTGROESSE, B / 2, y_text + dy, breite_max=B - 17)}" fill="{farbe}"/>')
     return s
 
 
@@ -109,30 +116,50 @@ def taste(font: TTFont, name: str, beschriftung: str, gedrueckt: bool) -> str:
     s.append(f'<rect x="14" y="{y + 7}" width="{B - 28}" height="7" rx="3.5" fill="url(#l)" stroke="#2B2F33" stroke-width="1.3"/>')
     s += gravur(font, name, beschriftung, y + (21 if gedrueckt else 17), k - (8 if gedrueckt else 6))
     titel = f"Radiotaste {beschriftung or 'ohne Beschriftung'}, {'gedrückt (aktiv)' if gedrueckt else 'nicht gedrückt'}"
-    return svg(B, H, titel, d, s)
+    return svg(KACHEL_B, KACHEL_H, titel, d,
+               [f'<g transform="scale({KACHEL_B / B:.5f})">'] + ["  " + z for z in s] + ["</g>"])
 
 
-def rahmen(anzahl: int) -> str:
-    """Heller Kunststoffrahmen mit Chromkante und dunklem Schacht."""
-    b, h = anzahl * B + 2 * RAND, H + 2 * RAND
+def emblem(font: TTFont, schriftzug: str, breite: int) -> tuple[str, list[str]]:
+    """Schriftzug als goldenes Metall-Emblem links im Kopf, dahinter eine Zierleiste bis zum Rand."""
+    d = verlauf("e", (0, "#FFE9A6"), (.45, "#D9A233"), (1, "#8F5F12"))
+    pfad = text(font, schriftzug, 27, RAND + 1, 23, "links")
+    upm, cmap, hmtx = font["head"].unitsPerEm, font.getBestCmap(), font["hmtx"]
+    ende = RAND + 1 + sum(hmtx[cmap[ord(c)]][0] for c in schriftzug) * 27 / upm
+    s = [f'<path d="M{ende + 9:.1f},17 H{breite - RAND}" stroke="#4A2C14" stroke-width="3.6" stroke-linecap="round"/>',
+         f'<path d="M{ende + 9:.1f},16.7 H{breite - RAND}" stroke="#E3B24A" stroke-width="1.8" stroke-linecap="round"/>',
+         f'<path d="{pfad}" fill="#3A200C" stroke="#3A200C" stroke-width="2.6" stroke-linejoin="round"/>',
+         f'<path d="{pfad}" fill="url(#e)"/>']
+    return d, s
+
+
+def rahmen(anzahl: int, schriftzug: str = "", font: TTFont | None = None) -> str:
+    """Heller Kunststoffrahmen mit Chromkante und dunklem Schacht, im Kopf der Schriftzug."""
+    b, h = anzahl * KACHEL_B + 2 * RAND, KOPF + KACHEL_H + RAND
     d = verlauf("k", (0, "#F4F1E8"), (1, "#CFCABD")) + verlauf("m", (0, "#FFFFFF"), (.5, "#9AA0A6"), (1, "#5F656B"))
-    return svg(b, h, f"Rahmen für {anzahl} Radiotasten", d, [
-        f'<rect x=".8" y=".8" width="{b - 1.6}" height="{h - 1.6}" rx="10" fill="url(#k)" stroke="#8E897C" stroke-width="1.6"/>',
-        f'<rect x="{RAND - 2.5}" y="{RAND - 2.5}" width="{anzahl * B + 5}" height="{H + 5}" rx="4" fill="#17191C" stroke="url(#m)" stroke-width="4"/>'])
+    s = [f'<rect x=".6" y=".6" width="{b - 1.2}" height="{h - 1.2}" rx="8" fill="url(#k)" stroke="#8E897C" stroke-width="1.2"/>',
+         f'<rect x="{RAND - 1.7}" y="{KOPF - 1.7}" width="{anzahl * KACHEL_B + 3.4}" height="{KACHEL_H + 3.4}" rx="3" fill="#17191C" stroke="url(#m)" stroke-width="2.8"/>']
+    if schriftzug:
+        d2, s2 = emblem(font, schriftzug, b)
+        d, s = d + d2, s + s2
+    return svg(b, h, f"Rahmen für {anzahl} Radiotasten" + (f", Schriftzug {schriftzug}" if schriftzug else ""), d, s)
 
 
 def main() -> None:
-    pfad = Path(sys.argv[sys.argv.index("--jost") + 1]) if "--jost" in sys.argv else JOST
-    if not pfad.exists():
-        sys.exit(f"Schrift nicht gefunden: {pfad} (siehe Kopf dieses Skripts)")
-    font = instantiateVariableFont(TTFont(pfad), {"wght": 600})
+    for pfad in (JOST, YELLOWTAIL):
+        if not pfad.exists():
+            sys.exit(f"Schrift nicht gefunden: {pfad} (siehe Kopf dieses Skripts)")
+    jost = instantiateVariableFont(TTFont(JOST), {"wght": 600})
+    yellowtail = TTFont(YELLOWTAIL)
     ZIEL.mkdir(parents=True, exist_ok=True)
     for name, beschriftung in TASTEN:
         for zustand in ("normal", "gedrueckt"):
             (ZIEL / f"Radiotaste_{name}_{zustand}.svg").write_text(
-                taste(font, name, beschriftung, zustand == "gedrueckt"), encoding="utf-8", newline="\n")
-    for n in RAHMEN:
-        (ZIEL / f"Radiotaste_Rahmen_{n}.svg").write_text(rahmen(n), encoding="utf-8", newline="\n")
+                taste(jost, name, beschriftung, zustand == "gedrueckt"), encoding="utf-8", newline="\n")
+    for anzahl, schriftzug in RAHMEN:
+        zusatz = "_" + schriftzug.replace(" ", "_") if schriftzug else ""
+        (ZIEL / f"Radiotaste_Rahmen_{anzahl}{zusatz}.svg").write_text(
+            rahmen(anzahl, schriftzug, yellowtail), encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":

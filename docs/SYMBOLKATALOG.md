@@ -607,10 +607,10 @@ Flache Einträge für Auswahllisten (z. B. Loytec-Display), 240 × 48: weiße Ze
 
 Drucktasten im Stil der Radios der 60er Jahre für kleine Displays (z. B. Loytec), gebürstetes Metall, statisch.
 
-- `Radiotaste_{Aus,PV,MinPV,Jetzt}_{normal,gedrueckt}`: 88 × 116, Beschriftung „aus“, „PV“, „min.PV“, „jetzt“ mit Piktogramm. `_gedrueckt` (= aktiv): Taste sitzt tiefer, der Streifen oben leuchtet grün. Beide gleich groß, per `image`-Binding austauschbar.
+- `Radiotaste_{Aus,PV,MinPV,Jetzt}_{normal,gedrueckt}`: 60 × 78, Lademodus der Wallbox, Beschriftung „aus“, „PV“, „min.PV“, „jetzt“ mit Piktogramm. `_gedrueckt` (= aktiv): Taste sitzt tiefer, der Streifen oben leuchtet grün. Beide gleich groß, per `image`-Binding austauschbar.
 - `Radiotaste_Leer_{normal,gedrueckt}`: ohne Piktogramm und Text, für eigene Beschriftung per Niagara-Label.
-- `Radiotaste_Rahmen_4`: 392 × 156, Rahmen für vier Tasten. Die Tasten liegen darüber bei x = 20, 108, 196, 284 und y = 20 und stoßen lückenlos aneinander.
-- Schrift: Jost, Strichstärke 600 (Google Fonts, SIL Open Font License), als Pfad. Erzeugt mit `tools/radiotasten.py` (benötigt fonttools). Weitere Tasten in der Liste `TASTEN`, weitere Rahmenbreiten in `RAHMEN` ergänzen.
+- `Radiotaste_Rahmen_4_Wallbox`: 268 × 128, Rahmen für vier Tasten mit goldenem Schriftzug wie der Gerätename am Radio, `Radiotaste_Rahmen_4` derselbe Rahmen ohne Schriftzug. Die Tasten liegen darüber bei x = 14, 74, 134, 194 und y = 36 und stoßen lückenlos aneinander.
+- Schriften (Google Fonts, als Pfad): Tasten Jost, Strichstärke 600 (SIL Open Font License), Schriftzug Yellowtail (Apache License 2.0). Erzeugt mit `tools/radiotasten.py` (benötigt fonttools). Weitere Tasten in der Liste `TASTEN`, weitere Rahmenbreiten und Schriftzüge in `RAHMEN` ergänzen.
 
 ## Fun
 

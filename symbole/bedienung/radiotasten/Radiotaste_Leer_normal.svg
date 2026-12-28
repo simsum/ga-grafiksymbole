@@ -1,26 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="88" height="116" viewBox="0 0 88 116" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="78" viewBox="0 0 60 78" role="img" aria-labelledby="title">
   <title id="title">Radiotaste ohne Beschriftung, nicht gedrückt</title>
   <defs><linearGradient id="sch" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0C0D0F"/><stop offset="1" stop-color="#24272B"/></linearGradient><linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C3C8CC"/><stop offset="0.3" stop-color="#F7F8F9"/><stop offset="0.55" stop-color="#DDE0E3"/><stop offset="1" stop-color="#EEF0F1"/></linearGradient><linearGradient id="v" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.2" stop-color="#B4B9BE"/><stop offset="1" stop-color="#5F656B"/></linearGradient><linearGradient id="l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F4A2C"/><stop offset="1" stop-color="#4D6B48"/></linearGradient></defs>
-  <rect width="88" height="116" fill="url(#sch)"/>
-  <rect x="4" y="4" width="80" height="104" rx="3" fill="url(#v)" stroke="#3A3E43" stroke-width="1.2"/>
-  <rect x="4.6" y="4.6" width="78.8" height="77.4" rx="2.6" fill="url(#f)"/>
-  <path d="M7,10 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
-  <path d="M7,14 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
-  <path d="M7,18 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
-  <path d="M7,22 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
-  <path d="M7,26 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
-  <path d="M7,30 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
-  <path d="M7,34 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
-  <path d="M7,38 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
-  <path d="M7,42 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
-  <path d="M7,46 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
-  <path d="M7,50 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
-  <path d="M7,54 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
-  <path d="M7,58 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
-  <path d="M7,62 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
-  <path d="M7,66 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
-  <path d="M7,70 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
-  <path d="M7,74 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
-  <path d="M7,78 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
-  <rect x="14" y="11" width="60" height="7" rx="3.5" fill="url(#l)" stroke="#2B2F33" stroke-width="1.3"/>
+  <g transform="scale(0.66667)">
+    <rect width="90" height="117" fill="url(#sch)"/>
+    <rect x="4" y="4" width="82" height="104" rx="3" fill="url(#v)" stroke="#3A3E43" stroke-width="1.2"/>
+    <rect x="4.6" y="4.6" width="80.8" height="77.4" rx="2.6" fill="url(#f)"/>
+    <path d="M7,10 H83" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+    <path d="M7,14 H83" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+    <path d="M7,18 H83" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+    <path d="M7,22 H83" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+    <path d="M7,26 H83" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+    <path d="M7,30 H83" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+    <path d="M7,34 H83" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+    <path d="M7,38 H83" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+    <path d="M7,42 H83" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+    <path d="M7,46 H83" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+    <path d="M7,50 H83" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+    <path d="M7,54 H83" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+    <path d="M7,58 H83" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+    <path d="M7,62 H83" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+    <path d="M7,66 H83" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+    <path d="M7,70 H83" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+    <path d="M7,74 H83" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+    <path d="M7,78 H83" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+    <rect x="14" y="11" width="62" height="7" rx="3.5" fill="url(#l)" stroke="#2B2F33" stroke-width="1.3"/>
+  </g>
 </svg>

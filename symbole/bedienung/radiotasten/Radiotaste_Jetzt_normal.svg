@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="116" viewBox="0 0 88 116" role="img" aria-labelledby="title">
+  <title id="title">Radiotaste jetzt, nicht gedrückt</title>
+  <defs><linearGradient id="sch" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0C0D0F"/><stop offset="1" stop-color="#24272B"/></linearGradient><linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C3C8CC"/><stop offset="0.3" stop-color="#F7F8F9"/><stop offset="0.55" stop-color="#DDE0E3"/><stop offset="1" stop-color="#EEF0F1"/></linearGradient><linearGradient id="v" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.2" stop-color="#B4B9BE"/><stop offset="1" stop-color="#5F656B"/></linearGradient><linearGradient id="l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F4A2C"/><stop offset="1" stop-color="#4D6B48"/></linearGradient></defs>
+  <rect width="88" height="116" fill="url(#sch)"/>
+  <rect x="4" y="4" width="80" height="104" rx="3" fill="url(#v)" stroke="#3A3E43" stroke-width="1.2"/>
+  <rect x="4.6" y="4.6" width="78.8" height="77.4" rx="2.6" fill="url(#f)"/>
+  <path d="M7,10 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,14 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,18 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,22 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,26 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,30 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,34 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,38 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,42 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,46 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,50 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,54 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,58 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,62 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,66 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,70 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,74 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,78 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <rect x="14" y="11" width="60" height="7" rx="3.5" fill="url(#l)" stroke="#2B2F33" stroke-width="1.3"/>
+  <path transform="translate(24 22)" d="M23,3 L8,23 H19 L16,37 L32,16 H21 Z" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M26.8 64.88Q26.8 65.48 27.23 65.87Q27.66 66.26 28.27 66.26Q28.89 66.26 29.31 65.87Q29.74 65.48 29.74 64.88Q29.74 64.27 29.31 63.88Q28.89 63.49 28.27 63.49Q27.66 63.49 27.23 63.88Q26.8 64.27 26.8 64.88ZM25.31 78.69 24.25 80.53Q24.47 80.75 24.77 80.96Q25.06 81.16 25.47 81.29Q25.89 81.42 26.44 81.42Q27.44 81.42 28.13 81.04Q28.81 80.65 29.15 79.95Q29.5 79.24 29.5 78.3V68.26H27.12V77.75Q27.12 78.24 27.02 78.56Q26.92 78.87 26.72 79.02Q26.52 79.17 26.21 79.17Q25.92 79.17 25.7 79.04Q25.48 78.91 25.31 78.69ZM36.22 77.19Q37.8 77.19 38.93 76.57Q40.05 75.95 40.74 74.72L38.59 74.05Q38.22 74.68 37.63 75Q37.05 75.32 36.24 75.32Q35.51 75.32 35 74.99Q34.5 74.67 34.23 74.06Q33.97 73.45 33.98 72.58Q33.99 71.66 34.25 71.05Q34.5 70.43 34.99 70.12Q35.48 69.81 36.2 69.81Q36.79 69.81 37.22 70.07Q37.66 70.32 37.9 70.79Q38.14 71.25 38.14 71.89Q38.14 72.02 38.08 72.22Q38.01 72.42 37.93 72.54L38.59 71.67H32.92V73.17H40.75Q40.76 73.06 40.77 72.88Q40.77 72.7 40.77 72.51Q40.77 71.11 40.24 70.12Q39.71 69.12 38.7 68.6Q37.69 68.07 36.24 68.07Q34.79 68.07 33.73 68.63Q32.66 69.19 32.08 70.21Q31.5 71.23 31.5 72.63Q31.5 74.01 32.08 75.03Q32.66 76.06 33.73 76.62Q34.79 77.19 36.22 77.19ZM41.52 68.26V70.34H46.91V68.26ZM43.03 65.22V77H45.4V65.22ZM52.14 70.5 47.3 77H55.74V74.76H51.59L56.28 68.26H48.03V70.5ZM56.66 68.26V70.34H62.05V68.26ZM58.17 65.22V77H60.54V65.22Z" fill="#FFFFFF"/>
+  <path transform="translate(24 21)" d="M23,3 L8,23 H19 L16,37 L32,16 H21 Z" fill="none" stroke="#22262A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M26.8 63.88Q26.8 64.48 27.23 64.87Q27.66 65.26 28.27 65.26Q28.89 65.26 29.31 64.87Q29.74 64.48 29.74 63.88Q29.74 63.27 29.31 62.88Q28.89 62.49 28.27 62.49Q27.66 62.49 27.23 62.88Q26.8 63.27 26.8 63.88ZM25.31 77.69 24.25 79.53Q24.47 79.75 24.77 79.96Q25.06 80.16 25.47 80.29Q25.89 80.42 26.44 80.42Q27.44 80.42 28.13 80.04Q28.81 79.65 29.15 78.95Q29.5 78.24 29.5 77.3V67.26H27.12V76.75Q27.12 77.24 27.02 77.56Q26.92 77.87 26.72 78.02Q26.52 78.17 26.21 78.17Q25.92 78.17 25.7 78.04Q25.48 77.91 25.31 77.69ZM36.22 76.19Q37.8 76.19 38.93 75.57Q40.05 74.95 40.74 73.72L38.59 73.05Q38.22 73.68 37.63 74Q37.05 74.32 36.24 74.32Q35.51 74.32 35 73.99Q34.5 73.67 34.23 73.06Q33.97 72.45 33.98 71.58Q33.99 70.66 34.25 70.05Q34.5 69.43 34.99 69.12Q35.48 68.81 36.2 68.81Q36.79 68.81 37.22 69.07Q37.66 69.32 37.9 69.79Q38.14 70.25 38.14 70.89Q38.14 71.02 38.08 71.22Q38.01 71.42 37.93 71.54L38.59 70.67H32.92V72.17H40.75Q40.76 72.06 40.77 71.88Q40.77 71.7 40.77 71.51Q40.77 70.11 40.24 69.12Q39.71 68.12 38.7 67.6Q37.69 67.07 36.24 67.07Q34.79 67.07 33.73 67.63Q32.66 68.19 32.08 69.21Q31.5 70.23 31.5 71.63Q31.5 73.01 32.08 74.03Q32.66 75.06 33.73 75.62Q34.79 76.19 36.22 76.19ZM41.52 67.26V69.34H46.91V67.26ZM43.03 64.22V76H45.4V64.22ZM52.14 69.5 47.3 76H55.74V73.76H51.59L56.28 67.26H48.03V69.5ZM56.66 67.26V69.34H62.05V67.26ZM58.17 64.22V76H60.54V64.22Z" fill="#22262A"/>
+</svg>

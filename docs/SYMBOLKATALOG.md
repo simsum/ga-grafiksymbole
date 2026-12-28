@@ -603,6 +603,15 @@ Flache Einträge für Auswahllisten (z. B. Loytec-Display), 240 × 48: weiße Ze
 - Die Nummer gibt die Reihenfolge in der Auswahl vor, damit die Dateien sortiert in der richtigen Reihenfolge stehen: `01_Automatik` (A mit Kreispfeilen), `02_BisAbendsWeg` (Sonnenuntergang), `03_HeuteWeg` (offene Tür), `04_WochenendeWeg` (Text „WE weg“, Kalender mit markiertem Sa/So), `05_2TageWeg`, `06_5TageWeg`, `07_7TageWeg`, `08_14TageWeg` (Koffer mit Zahl), `09_Sommerbetrieb` (Text „Sommer“, Sonne und durchgestrichene Flamme). Die Zahl steht hier fest im SVG.
 - Dieselben Betriebsarten gibt es als Tableau-Zeile (`symbole/bedienung/tableau/Taste_Betriebsart_*`) und als Fun-Button (`symbole/fun/navigation/Fun_Button_Betriebsart_*`). Erzeugt mit `tools/betriebsarten.py` (benötigt fonttools).
 
+### Radiotasten (`symbole/bedienung/radiotasten/`)
+
+Drucktasten im Stil der Radios der 60er Jahre für kleine Displays (z. B. Loytec), gebürstetes Metall, statisch.
+
+- `Radiotaste_{Aus,PV,MinPV,Jetzt}_{normal,gedrueckt}`: 88 × 116, Beschriftung „aus“, „PV“, „min.PV“, „jetzt“ mit Piktogramm. `_gedrueckt` (= aktiv): Taste sitzt tiefer, der Streifen oben leuchtet grün. Beide gleich groß, per `image`-Binding austauschbar.
+- `Radiotaste_Leer_{normal,gedrueckt}`: ohne Piktogramm und Text, für eigene Beschriftung per Niagara-Label.
+- `Radiotaste_Rahmen_4`: 392 × 156, Rahmen für vier Tasten. Die Tasten liegen darüber bei x = 20, 108, 196, 284 und y = 20 und stoßen lückenlos aneinander.
+- Schrift: Jost, Strichstärke 600 (Google Fonts, SIL Open Font License), als Pfad. Erzeugt mit `tools/radiotasten.py` (benötigt fonttools). Weitere Tasten in der Liste `TASTEN`, weitere Rahmenbreiten in `RAHMEN` ergänzen.
+
 ## Fun
 
 Verspielte Cartoon-Symbole unter `symbole/fun/` (Gruppen wie in der Hauptstruktur: `anzeigen/`, `hydraulik/pumpen/`, `hydraulik/speicher/`, `navigation/`), 48 × 48, dunkelbraune Kontur `#3B2412`, animiert per SMIL. Zum Danebenstellen von Messwerten.

@@ -63,6 +63,7 @@ symbole/                 nur SVG-Dateien, immer in symbole/<Fachbereich>/<Gruppe
     schriftzuege/        Reine Schriftzüge im Stil der Buttons (Anlagenteile, Themen, Geschosse, Außenbereiche)
   bedienung/
     dropdown/            Flache Dropdown-Einträge 240 × 48 (Betriebsarten: normal, ausgewählt, Kopf mit Pfeil)
+    radiotasten/         Drucktasten wie an Radios der 60er Jahre 88 × 116 (aus, PV, min.PV, jetzt, leer; normal/gedrückt) mit Rahmen
     tableau/             Tasten (Dimmen, Jalousie, Licht, Multimedia, Anwesenheit, Betriebsarten, leer) und Wertfeld für Bedientableaus
   topologie/
     automation/          Controller, I/O-Module, GLT-Leitrechner
@@ -124,6 +125,7 @@ tools/
   kopfzeilen.py          Erzeugt Kopfzeilen und Außenwert-Felder unter symbole/allgemein/kopfzeilen/
   anwesenheit.py         Erzeugt die Anwesenheits-Tasten (Tableau klein/groß) und Fun-Buttons (blau)
   betriebsarten.py       Erzeugt die Betriebsarten-Dropdowns (Tableau, Fun-Button blau, flach)
+  radiotasten.py         Erzeugt die Radio-Drucktasten und ihren Rahmen unter symbole/bedienung/radiotasten/
   uebersichten.py        Erzeugt die Übersichtsgrafiken in docs/uebersicht/ aus den SVGs (ohne Zusatzpakete)
 ```
 
@@ -285,6 +287,9 @@ Mit Fließanimation (große Grafiken, nur verlinkt): Durchgangsventile mit [Punk
 
 **Dropdown** (`dropdown`)
 ![Dropdown](docs/uebersicht/Uebersicht_bedienung_dropdown.svg)
+
+**Radiotasten** (`radiotasten`)
+![Radiotasten](docs/uebersicht/Uebersicht_bedienung_radiotasten.svg)
 
 **Tableau** (`tableau`)
 ![Tableau](docs/uebersicht/Uebersicht_bedienung_tableau.svg)

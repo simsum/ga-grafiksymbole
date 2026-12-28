@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="156" viewBox="0 0 392 156" role="img" aria-labelledby="title">
+  <title id="title">Rahmen für 4 Radiotasten</title>
+  <defs><linearGradient id="k" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4F1E8"/><stop offset="1" stop-color="#CFCABD"/></linearGradient><linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.5" stop-color="#9AA0A6"/><stop offset="1" stop-color="#5F656B"/></linearGradient></defs>
+  <rect x=".8" y=".8" width="390.4" height="154.4" rx="10" fill="url(#k)" stroke="#8E897C" stroke-width="1.6"/>
+  <rect x="17.5" y="17.5" width="357" height="121" rx="4" fill="#17191C" stroke="url(#m)" stroke-width="4"/>
+</svg>

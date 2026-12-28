@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="116" viewBox="0 0 88 116" role="img" aria-labelledby="title">
+  <title id="title">Radiotaste PV, nicht gedrückt</title>
+  <defs><linearGradient id="sch" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0C0D0F"/><stop offset="1" stop-color="#24272B"/></linearGradient><linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C3C8CC"/><stop offset="0.3" stop-color="#F7F8F9"/><stop offset="0.55" stop-color="#DDE0E3"/><stop offset="1" stop-color="#EEF0F1"/></linearGradient><linearGradient id="v" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.2" stop-color="#B4B9BE"/><stop offset="1" stop-color="#5F656B"/></linearGradient><linearGradient id="l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F4A2C"/><stop offset="1" stop-color="#4D6B48"/></linearGradient></defs>
+  <rect width="88" height="116" fill="url(#sch)"/>
+  <rect x="4" y="4" width="80" height="104" rx="3" fill="url(#v)" stroke="#3A3E43" stroke-width="1.2"/>
+  <rect x="4.6" y="4.6" width="78.8" height="77.4" rx="2.6" fill="url(#f)"/>
+  <path d="M7,10 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,14 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,18 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,22 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,26 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,30 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,34 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,38 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,42 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,46 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,50 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,54 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,58 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,62 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,66 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,70 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,74 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <path d="M7,78 H81" stroke="#FFFFFF" stroke-width=".8" opacity=".28"/>
+  <rect x="14" y="11" width="60" height="7" rx="3.5" fill="url(#l)" stroke="#2B2F33" stroke-width="1.3"/>
+  <path transform="translate(24 22)" d="M10,19 H35 L38,36 H5 Z M21.5,19 V36 M7.7,27.5 H36.5 M9,10.5 A4,4 0 0 1 17,10.5 A4,4 0 0 1 9,10.5 Z M13,2.5 V3 M4.8,10.5 H5.3 M20.7,10.5 H21.2 M7.2,4.7 L7.5,5 M18.8,4.7 L18.5,5" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32.99 63.7V77H35.71V63.7ZM34.66 65.99H37.3Q38.37 65.99 39 66.48Q39.63 66.98 39.63 67.93Q39.63 68.88 39 69.38Q38.37 69.87 37.3 69.87H34.66V72.17H37.3Q38.87 72.17 39.98 71.66Q41.08 71.14 41.68 70.19Q42.27 69.23 42.27 67.93Q42.27 66.62 41.68 65.67Q41.08 64.73 39.98 64.21Q38.87 63.7 37.3 63.7H34.66ZM49.69 72.37 46.1 63.7H42.95L49.69 77.79L56.44 63.7H53.29Z" fill="#FFFFFF"/>
+  <path transform="translate(24 21)" d="M10,19 H35 L38,36 H5 Z M21.5,19 V36 M7.7,27.5 H36.5 M9,10.5 A4,4 0 0 1 17,10.5 A4,4 0 0 1 9,10.5 Z M13,2.5 V3 M4.8,10.5 H5.3 M20.7,10.5 H21.2 M7.2,4.7 L7.5,5 M18.8,4.7 L18.5,5" fill="none" stroke="#22262A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32.99 62.7V76H35.71V62.7ZM34.66 64.99H37.3Q38.37 64.99 39 65.48Q39.63 65.98 39.63 66.93Q39.63 67.88 39 68.38Q38.37 68.87 37.3 68.87H34.66V71.17H37.3Q38.87 71.17 39.98 70.66Q41.08 70.14 41.68 69.19Q42.27 68.23 42.27 66.93Q42.27 65.62 41.68 64.67Q41.08 63.73 39.98 63.21Q38.87 62.7 37.3 62.7H34.66ZM49.69 71.37 46.1 62.7H42.95L49.69 76.79L56.44 62.7H53.29Z" fill="#22262A"/>
+</svg>

@@ -1,0 +1,261 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="378" viewBox="0 0 1560 378">
+<title>symbole/elektro/ladestationen: 4 Symbole</title>
+<style>text{font-family:Segoe UI, Arial, Helvetica, sans-serif}.name{font-size:15px;font-weight:700;fill:#20242A;text-anchor:middle}.mass{font-size:12px;fill:#69727A;text-anchor:middle}</style>
+<rect width="1560" height="378" fill="#F4F5F7"/>
+<text x="20" y="42" font-size="26" font-weight="700" fill="#30343A">symbole/elektro/ladestationen</text>
+<text x="1540" y="42" font-size="16" fill="#69727A" text-anchor="end">4 Symbole</text>
+<g id="Wallbox_Elektroauto_an">
+<rect x="19" y="69" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="70" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="131.53" y="95.5" width="141.95" height="165" viewBox="0 0 234 272" overflow="hidden">
+<title id="k0_title">Wallbox mit Elektroauto, lädt</title>
+  <defs>
+    <linearGradient id="k0_gS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B9BEC3"/><stop offset="1" stop-color="#979DA3"/></linearGradient>
+    <linearGradient id="k0_gZ" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A8DC96"/><stop offset="1" stop-color="#3E9A3A"/></linearGradient>
+  </defs>
+  <g transform="translate(3 34)">
+    <path d="M60.8,-27.36 L220.96,9.04 L227.36,6.16 L67.2,-30.24 Z" fill="#FAFBFB" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M220.96,9.04 L220.96,199.04 L227.36,196.16 L227.36,6.16 Z" fill="url(#k0_gS)" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M60.8,-27.36 L220.96,9.04 L220.96,199.04 L60.8,162.64 Z" fill="#ECEEF0" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M0,190 L160.16,226.4 L227.36,196.16 L67.2,159.76 Z" fill="#C9CDD1" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M160.16,226.4 L160.16,234.4 L227.36,204.16 L227.36,196.16 Z" fill="#8E969E" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M0,190 L160.16,226.4 L160.16,234.4 L0,198 Z" fill="#A9B0B7" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M75.68,79.44 C75.68,109.44 22,93.44 22,148.12 C22,174.12 32,166.12 38,164.12" fill="none" stroke="#20262C" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="M75.68,79.44 C75.68,109.44 22,93.44 22,148.12 C22,174.12 32,166.12 38,164.12" fill="none" stroke="#4A5561" stroke-width="3.9" stroke-linecap="round"/>
+    <path d="M75.68,79.44 C75.68,109.44 22,93.44 22,148.12 C22,174.12 32,166.12 38,164.12" fill="none" stroke="#8D99A6" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M57.12,-7.36 L127.52,8.64 L143.52,1.44 L73.12,-14.56 Z" fill="#FFFFFF" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M127.52,8.64 L127.52,96.64 L143.52,89.44 L143.52,1.44 Z" fill="url(#k0_gS)" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M57.12,-7.36 L127.52,8.64 L127.52,96.64 L57.12,80.64 Z" fill="#F6F7F8" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <g transform="matrix(0.88 0.2 0 1 44.8 -20.16)">
+      <path d="M40.64,28.23 L36.1,30.94 A30,30 0 0 0 66.81,82.48 L71.36,79.77 A30,30 0 0 0 40.64,28.23 Z" fill="#4A5561" stroke="#2E3740" stroke-width="1.8" stroke-linejoin="round"/>
+      <circle cx="51.45" cy="56.71" r="30" fill="#A3ACB5" stroke="#2E3740" stroke-width="1.8"/>
+      <circle cx="51.45" cy="56.71" r="26" fill="url(#k0_gZ)" stroke="#2F7A2C" stroke-width="1.8"/>
+      <g transform="translate(51.45 56.71) scale(0.88)">
+        <path d="M5,-24 L-15,4 H-2 L-6,24 L15,-5 H2 Z" fill="#FFFFFF" stroke="#2F7A2C" stroke-width="1.8" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g transform="matrix(0.88 0.2 0 1 43.2 -19.44)">
+      <ellipse cx="146" cy="176" rx="13" ry="14" fill="#20262C"/>
+    </g>
+    <path d="M42.48,151.32 L52.16,131.52 L92.16,113.52 L82.48,133.32 Z" fill="#A9C9E6" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M52.16,131.52 L62.72,127.92 L102.72,109.92 L92.16,113.52 Z" fill="#86B8E4" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M62.72,127.92 L101.44,136.72 L141.44,118.72 L102.72,109.92 Z" fill="#A9D0F0" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M101.44,136.72 L112,145.12 L152,127.12 L141.44,118.72 Z" fill="#86B8E4" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M112,145.12 L127.84,168.72 L167.84,150.72 L152,127.12 Z" fill="#BFDDF2" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M127.84,168.72 L154.24,182.72 L194.24,164.72 L167.84,150.72 Z" fill="#86B8E4" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M154.24,182.72 L160.4,192.12 L200.4,174.12 L194.24,164.72 Z" fill="#6FA8DC" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M160.4,192.12 L161.28,208.32 L201.28,190.32 L200.4,174.12 Z" fill="#3C78B2" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M117.58,145.68 L130.57,165.03 L162.57,150.63 L149.58,131.28 Z" fill="#3C4A58" stroke="#2E3740" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M162.87,192.34 L163.17,197.84 L171.17,194.24 L170.87,188.74 Z" fill="#FFF6CF" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M190.07,180.1 L190.37,185.6 L198.37,182 L198.07,176.5 Z" fill="#FFF6CF" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M163.35,201.08 L163.68,207.24 L198.88,191.4 L198.55,185.24 Z" fill="#2E3740" stroke="#2E3740" stroke-width="1.8" stroke-linejoin="round"/>
+    <g transform="matrix(0.88 0.2 0 1 6.4 -2.88)">
+      <path d="M38,176 L36,154 L41,146 L52,124 L64,118 L108,118 L120,124 L138,144 L168,152 L175,160 L176,176 Z" fill="#4F93D2" stroke="#1F4E7C" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M48,144 L57,127 L66,123 H85 V144 Z M90,144 V123 H107 L116,128 L131,144 Z" fill="#3C4A58" stroke="#2E3740" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M87.5,146 V174 M94,152 H102" stroke="#1F4E7C" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M40,176 H174" stroke="#2E3740" stroke-width="4"/>
+      <path d="M50,177 A17,17 0 0 1 84,177 Z" fill="#20262C"/>
+      <circle cx="67" cy="177" r="13.5" fill="#333B44" stroke="#20262C" stroke-width="1.8"/>
+      <circle cx="67" cy="177" r="7.5" fill="#C9CFD5" stroke="#7F868D" stroke-width="1.4"/>
+      <path d="M129,177 A17,17 0 0 1 163,177 Z" fill="#20262C"/>
+      <circle cx="146" cy="177" r="13.5" fill="#333B44" stroke="#20262C" stroke-width="1.8"/>
+      <circle cx="146" cy="177" r="7.5" fill="#C9CFD5" stroke="#7F868D" stroke-width="1.4"/>
+    </g>
+    <path d="M34,159.12 l13,-4 v11 l-13,3 Z" fill="#566270" stroke="#2E3740" stroke-width="1.6" stroke-linejoin="round"/>
+  </g>
+</svg>
+<text x="202.5" y="287" class="name">Wallbox_Elektroauto_an</text>
+<text x="202.5" y="308" class="mass">234 × 272 px</text>
+</g>
+<g id="Wallbox_Elektroauto_aus">
+<rect x="399" y="69" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="70" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="511.53" y="95.5" width="141.95" height="165" viewBox="0 0 234 272" overflow="hidden">
+<title id="k1_title">Wallbox mit Elektroauto, frei</title>
+  <defs>
+    <linearGradient id="k1_gS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B9BEC3"/><stop offset="1" stop-color="#979DA3"/></linearGradient>
+  </defs>
+  <g transform="translate(3 34)">
+    <path d="M60.8,-27.36 L220.96,9.04 L227.36,6.16 L67.2,-30.24 Z" fill="#FAFBFB" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M220.96,9.04 L220.96,199.04 L227.36,196.16 L227.36,6.16 Z" fill="url(#k1_gS)" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M60.8,-27.36 L220.96,9.04 L220.96,199.04 L60.8,162.64 Z" fill="#ECEEF0" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M0,190 L160.16,226.4 L227.36,196.16 L67.2,159.76 Z" fill="#C9CDD1" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M160.16,226.4 L160.16,234.4 L227.36,204.16 L227.36,196.16 Z" fill="#8E969E" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M0,190 L160.16,226.4 L160.16,234.4 L0,198 Z" fill="#A9B0B7" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M75.68,79.44 c0,30 28.16,30 28.16,6.4" fill="none" stroke="#20262C" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="M75.68,79.44 c0,30 28.16,30 28.16,6.4" fill="none" stroke="#4A5561" stroke-width="3.9" stroke-linecap="round"/>
+    <path d="M75.68,79.44 c0,30 28.16,30 28.16,6.4" fill="none" stroke="#8D99A6" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M57.12,-7.36 L127.52,8.64 L143.52,1.44 L73.12,-14.56 Z" fill="#FFFFFF" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M127.52,8.64 L127.52,96.64 L143.52,89.44 L143.52,1.44 Z" fill="url(#k1_gS)" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M57.12,-7.36 L127.52,8.64 L127.52,96.64 L57.12,80.64 Z" fill="#F6F7F8" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <g transform="matrix(0.88 0.2 0 1 44.8 -20.16)">
+      <path d="M40.64,28.23 L36.1,30.94 A30,30 0 0 0 66.81,82.48 L71.36,79.77 A30,30 0 0 0 40.64,28.23 Z" fill="#4A5561" stroke="#2E3740" stroke-width="1.8" stroke-linejoin="round"/>
+      <circle cx="51.45" cy="56.71" r="30" fill="#A3ACB5" stroke="#2E3740" stroke-width="1.8"/>
+      <circle cx="51.45" cy="56.71" r="26" fill="#C9CFD5" stroke="#5B6671" stroke-width="1.8"/>
+      <g transform="translate(51.45 56.71) scale(0.88)">
+        <path d="M5,-24 L-15,4 H-2 L-6,24 L15,-5 H2 Z" fill="#55606D" stroke="#333D48" stroke-width="1.8" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g transform="matrix(0.88 0.2 0 1 43.2 -19.44)">
+      <ellipse cx="146" cy="176" rx="13" ry="14" fill="#20262C"/>
+    </g>
+    <path d="M42.48,151.32 L52.16,131.52 L92.16,113.52 L82.48,133.32 Z" fill="#A9C9E6" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M52.16,131.52 L62.72,127.92 L102.72,109.92 L92.16,113.52 Z" fill="#86B8E4" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M62.72,127.92 L101.44,136.72 L141.44,118.72 L102.72,109.92 Z" fill="#A9D0F0" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M101.44,136.72 L112,145.12 L152,127.12 L141.44,118.72 Z" fill="#86B8E4" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M112,145.12 L127.84,168.72 L167.84,150.72 L152,127.12 Z" fill="#BFDDF2" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M127.84,168.72 L154.24,182.72 L194.24,164.72 L167.84,150.72 Z" fill="#86B8E4" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M154.24,182.72 L160.4,192.12 L200.4,174.12 L194.24,164.72 Z" fill="#6FA8DC" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M160.4,192.12 L161.28,208.32 L201.28,190.32 L200.4,174.12 Z" fill="#3C78B2" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M117.58,145.68 L130.57,165.03 L162.57,150.63 L149.58,131.28 Z" fill="#3C4A58" stroke="#2E3740" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M162.87,192.34 L163.17,197.84 L171.17,194.24 L170.87,188.74 Z" fill="#FFF6CF" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M190.07,180.1 L190.37,185.6 L198.37,182 L198.07,176.5 Z" fill="#FFF6CF" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M163.35,201.08 L163.68,207.24 L198.88,191.4 L198.55,185.24 Z" fill="#2E3740" stroke="#2E3740" stroke-width="1.8" stroke-linejoin="round"/>
+    <g transform="matrix(0.88 0.2 0 1 6.4 -2.88)">
+      <path d="M38,176 L36,154 L41,146 L52,124 L64,118 L108,118 L120,124 L138,144 L168,152 L175,160 L176,176 Z" fill="#4F93D2" stroke="#1F4E7C" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M48,144 L57,127 L66,123 H85 V144 Z M90,144 V123 H107 L116,128 L131,144 Z" fill="#3C4A58" stroke="#2E3740" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M87.5,146 V174 M94,152 H102" stroke="#1F4E7C" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M40,176 H174" stroke="#2E3740" stroke-width="4"/>
+      <path d="M50,177 A17,17 0 0 1 84,177 Z" fill="#20262C"/>
+      <circle cx="67" cy="177" r="13.5" fill="#333B44" stroke="#20262C" stroke-width="1.8"/>
+      <circle cx="67" cy="177" r="7.5" fill="#C9CFD5" stroke="#7F868D" stroke-width="1.4"/>
+      <path d="M129,177 A17,17 0 0 1 163,177 Z" fill="#20262C"/>
+      <circle cx="146" cy="177" r="13.5" fill="#333B44" stroke="#20262C" stroke-width="1.8"/>
+      <circle cx="146" cy="177" r="7.5" fill="#C9CFD5" stroke="#7F868D" stroke-width="1.4"/>
+    </g>
+  </g>
+</svg>
+<text x="582.5" y="287" class="name">Wallbox_Elektroauto_aus</text>
+<text x="582.5" y="308" class="mass">234 × 272 px</text>
+</g>
+<g id="Wallbox_Elektroauto_freigabe">
+<rect x="779" y="69" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="70" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="891.53" y="95.5" width="141.95" height="165" viewBox="0 0 234 272" overflow="hidden">
+<title id="k2_title">Wallbox mit Elektroauto, verbunden, ladebereit</title>
+  <defs>
+    <linearGradient id="k2_gS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B9BEC3"/><stop offset="1" stop-color="#979DA3"/></linearGradient>
+    <linearGradient id="k2_gZ" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFEB8F"/><stop offset="1" stop-color="#E3B200"/></linearGradient>
+  </defs>
+  <g transform="translate(3 34)">
+    <path d="M60.8,-27.36 L220.96,9.04 L227.36,6.16 L67.2,-30.24 Z" fill="#FAFBFB" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M220.96,9.04 L220.96,199.04 L227.36,196.16 L227.36,6.16 Z" fill="url(#k2_gS)" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M60.8,-27.36 L220.96,9.04 L220.96,199.04 L60.8,162.64 Z" fill="#ECEEF0" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M0,190 L160.16,226.4 L227.36,196.16 L67.2,159.76 Z" fill="#C9CDD1" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M160.16,226.4 L160.16,234.4 L227.36,204.16 L227.36,196.16 Z" fill="#8E969E" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M0,190 L160.16,226.4 L160.16,234.4 L0,198 Z" fill="#A9B0B7" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M75.68,79.44 C75.68,109.44 22,93.44 22,148.12 C22,174.12 32,166.12 38,164.12" fill="none" stroke="#20262C" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="M75.68,79.44 C75.68,109.44 22,93.44 22,148.12 C22,174.12 32,166.12 38,164.12" fill="none" stroke="#4A5561" stroke-width="3.9" stroke-linecap="round"/>
+    <path d="M75.68,79.44 C75.68,109.44 22,93.44 22,148.12 C22,174.12 32,166.12 38,164.12" fill="none" stroke="#8D99A6" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M57.12,-7.36 L127.52,8.64 L143.52,1.44 L73.12,-14.56 Z" fill="#FFFFFF" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M127.52,8.64 L127.52,96.64 L143.52,89.44 L143.52,1.44 Z" fill="url(#k2_gS)" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M57.12,-7.36 L127.52,8.64 L127.52,96.64 L57.12,80.64 Z" fill="#F6F7F8" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <g transform="matrix(0.88 0.2 0 1 44.8 -20.16)">
+      <path d="M40.64,28.23 L36.1,30.94 A30,30 0 0 0 66.81,82.48 L71.36,79.77 A30,30 0 0 0 40.64,28.23 Z" fill="#4A5561" stroke="#2E3740" stroke-width="1.8" stroke-linejoin="round"/>
+      <circle cx="51.45" cy="56.71" r="30" fill="#A3ACB5" stroke="#2E3740" stroke-width="1.8"/>
+      <circle cx="51.45" cy="56.71" r="26" fill="url(#k2_gZ)" stroke="#A88400" stroke-width="1.8"/>
+      <g transform="translate(51.45 56.71) scale(0.88)">
+        <path d="M5,-24 L-15,4 H-2 L-6,24 L15,-5 H2 Z" fill="#55606D" stroke="#5E4B00" stroke-width="1.8" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g transform="matrix(0.88 0.2 0 1 43.2 -19.44)">
+      <ellipse cx="146" cy="176" rx="13" ry="14" fill="#20262C"/>
+    </g>
+    <path d="M42.48,151.32 L52.16,131.52 L92.16,113.52 L82.48,133.32 Z" fill="#A9C9E6" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M52.16,131.52 L62.72,127.92 L102.72,109.92 L92.16,113.52 Z" fill="#86B8E4" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M62.72,127.92 L101.44,136.72 L141.44,118.72 L102.72,109.92 Z" fill="#A9D0F0" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M101.44,136.72 L112,145.12 L152,127.12 L141.44,118.72 Z" fill="#86B8E4" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M112,145.12 L127.84,168.72 L167.84,150.72 L152,127.12 Z" fill="#BFDDF2" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M127.84,168.72 L154.24,182.72 L194.24,164.72 L167.84,150.72 Z" fill="#86B8E4" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M154.24,182.72 L160.4,192.12 L200.4,174.12 L194.24,164.72 Z" fill="#6FA8DC" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M160.4,192.12 L161.28,208.32 L201.28,190.32 L200.4,174.12 Z" fill="#3C78B2" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M117.58,145.68 L130.57,165.03 L162.57,150.63 L149.58,131.28 Z" fill="#3C4A58" stroke="#2E3740" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M162.87,192.34 L163.17,197.84 L171.17,194.24 L170.87,188.74 Z" fill="#FFF6CF" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M190.07,180.1 L190.37,185.6 L198.37,182 L198.07,176.5 Z" fill="#FFF6CF" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M163.35,201.08 L163.68,207.24 L198.88,191.4 L198.55,185.24 Z" fill="#2E3740" stroke="#2E3740" stroke-width="1.8" stroke-linejoin="round"/>
+    <g transform="matrix(0.88 0.2 0 1 6.4 -2.88)">
+      <path d="M38,176 L36,154 L41,146 L52,124 L64,118 L108,118 L120,124 L138,144 L168,152 L175,160 L176,176 Z" fill="#4F93D2" stroke="#1F4E7C" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M48,144 L57,127 L66,123 H85 V144 Z M90,144 V123 H107 L116,128 L131,144 Z" fill="#3C4A58" stroke="#2E3740" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M87.5,146 V174 M94,152 H102" stroke="#1F4E7C" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M40,176 H174" stroke="#2E3740" stroke-width="4"/>
+      <path d="M50,177 A17,17 0 0 1 84,177 Z" fill="#20262C"/>
+      <circle cx="67" cy="177" r="13.5" fill="#333B44" stroke="#20262C" stroke-width="1.8"/>
+      <circle cx="67" cy="177" r="7.5" fill="#C9CFD5" stroke="#7F868D" stroke-width="1.4"/>
+      <path d="M129,177 A17,17 0 0 1 163,177 Z" fill="#20262C"/>
+      <circle cx="146" cy="177" r="13.5" fill="#333B44" stroke="#20262C" stroke-width="1.8"/>
+      <circle cx="146" cy="177" r="7.5" fill="#C9CFD5" stroke="#7F868D" stroke-width="1.4"/>
+    </g>
+    <path d="M34,159.12 l13,-4 v11 l-13,3 Z" fill="#566270" stroke="#2E3740" stroke-width="1.6" stroke-linejoin="round"/>
+  </g>
+</svg>
+<text x="962.5" y="287" class="name">Wallbox_Elektroauto</text>
+<text x="962.5" y="305" class="name">freigabe</text>
+<text x="962.5" y="326" class="mass">234 × 272 px</text>
+</g>
+<g id="Wallbox_Elektroauto_stoerung">
+<rect x="1159" y="69" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="1160" y="70" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="1271.53" y="95.5" width="141.95" height="165" viewBox="0 0 234 272" overflow="hidden">
+<title id="k3_title">Wallbox mit Elektroauto, Störung</title>
+  <defs>
+    <linearGradient id="k3_gS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B9BEC3"/><stop offset="1" stop-color="#979DA3"/></linearGradient>
+    <linearGradient id="k3_gZ" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A3A0"/><stop offset="1" stop-color="#D7302B"/></linearGradient>
+  </defs>
+  <g transform="translate(3 34)">
+    <path d="M60.8,-27.36 L220.96,9.04 L227.36,6.16 L67.2,-30.24 Z" fill="#FAFBFB" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M220.96,9.04 L220.96,199.04 L227.36,196.16 L227.36,6.16 Z" fill="url(#k3_gS)" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M60.8,-27.36 L220.96,9.04 L220.96,199.04 L60.8,162.64 Z" fill="#ECEEF0" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M0,190 L160.16,226.4 L227.36,196.16 L67.2,159.76 Z" fill="#C9CDD1" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M160.16,226.4 L160.16,234.4 L227.36,204.16 L227.36,196.16 Z" fill="#8E969E" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M0,190 L160.16,226.4 L160.16,234.4 L0,198 Z" fill="#A9B0B7" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M75.68,79.44 C75.68,109.44 22,93.44 22,148.12 C22,174.12 32,166.12 38,164.12" fill="none" stroke="#20262C" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="M75.68,79.44 C75.68,109.44 22,93.44 22,148.12 C22,174.12 32,166.12 38,164.12" fill="none" stroke="#4A5561" stroke-width="3.9" stroke-linecap="round"/>
+    <path d="M75.68,79.44 C75.68,109.44 22,93.44 22,148.12 C22,174.12 32,166.12 38,164.12" fill="none" stroke="#8D99A6" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M57.12,-7.36 L127.52,8.64 L143.52,1.44 L73.12,-14.56 Z" fill="#FFFFFF" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M127.52,8.64 L127.52,96.64 L143.52,89.44 L143.52,1.44 Z" fill="url(#k3_gS)" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M57.12,-7.36 L127.52,8.64 L127.52,96.64 L57.12,80.64 Z" fill="#F6F7F8" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <g transform="matrix(0.88 0.2 0 1 44.8 -20.16)">
+      <path d="M40.64,28.23 L36.1,30.94 A30,30 0 0 0 66.81,82.48 L71.36,79.77 A30,30 0 0 0 40.64,28.23 Z" fill="#4A5561" stroke="#2E3740" stroke-width="1.8" stroke-linejoin="round"/>
+      <circle cx="51.45" cy="56.71" r="30" fill="#A3ACB5" stroke="#2E3740" stroke-width="1.8"/>
+      <circle cx="51.45" cy="56.71" r="26" fill="url(#k3_gZ)" stroke="#9E1F1B" stroke-width="1.8"/>
+      <g transform="translate(51.45 56.71) scale(0.88)">
+        <path d="M0,-34 L36,28 H-36 Z" fill="#D7302B" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/>
+        <rect x="-4" y="-16" width="8" height="25" rx="4" fill="#FFFFFF"/>
+        <circle cx="0" cy="18" r="4.6" fill="#FFFFFF"/>
+      </g>
+    </g>
+    <g transform="matrix(0.88 0.2 0 1 43.2 -19.44)">
+      <ellipse cx="146" cy="176" rx="13" ry="14" fill="#20262C"/>
+    </g>
+    <path d="M42.48,151.32 L52.16,131.52 L92.16,113.52 L82.48,133.32 Z" fill="#A9C9E6" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M52.16,131.52 L62.72,127.92 L102.72,109.92 L92.16,113.52 Z" fill="#86B8E4" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M62.72,127.92 L101.44,136.72 L141.44,118.72 L102.72,109.92 Z" fill="#A9D0F0" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M101.44,136.72 L112,145.12 L152,127.12 L141.44,118.72 Z" fill="#86B8E4" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M112,145.12 L127.84,168.72 L167.84,150.72 L152,127.12 Z" fill="#BFDDF2" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M127.84,168.72 L154.24,182.72 L194.24,164.72 L167.84,150.72 Z" fill="#86B8E4" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M154.24,182.72 L160.4,192.12 L200.4,174.12 L194.24,164.72 Z" fill="#6FA8DC" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M160.4,192.12 L161.28,208.32 L201.28,190.32 L200.4,174.12 Z" fill="#3C78B2" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M117.58,145.68 L130.57,165.03 L162.57,150.63 L149.58,131.28 Z" fill="#3C4A58" stroke="#2E3740" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M162.87,192.34 L163.17,197.84 L171.17,194.24 L170.87,188.74 Z" fill="#FFF6CF" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M190.07,180.1 L190.37,185.6 L198.37,182 L198.07,176.5 Z" fill="#FFF6CF" stroke="#1F4E7C" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M163.35,201.08 L163.68,207.24 L198.88,191.4 L198.55,185.24 Z" fill="#2E3740" stroke="#2E3740" stroke-width="1.8" stroke-linejoin="round"/>
+    <g transform="matrix(0.88 0.2 0 1 6.4 -2.88)">
+      <path d="M38,176 L36,154 L41,146 L52,124 L64,118 L108,118 L120,124 L138,144 L168,152 L175,160 L176,176 Z" fill="#4F93D2" stroke="#1F4E7C" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M48,144 L57,127 L66,123 H85 V144 Z M90,144 V123 H107 L116,128 L131,144 Z" fill="#3C4A58" stroke="#2E3740" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M87.5,146 V174 M94,152 H102" stroke="#1F4E7C" stroke-width="1.8" stroke-linecap="round"/>
+      <path d="M40,176 H174" stroke="#2E3740" stroke-width="4"/>
+      <path d="M50,177 A17,17 0 0 1 84,177 Z" fill="#20262C"/>
+      <circle cx="67" cy="177" r="13.5" fill="#333B44" stroke="#20262C" stroke-width="1.8"/>
+      <circle cx="67" cy="177" r="7.5" fill="#C9CFD5" stroke="#7F868D" stroke-width="1.4"/>
+      <path d="M129,177 A17,17 0 0 1 163,177 Z" fill="#20262C"/>
+      <circle cx="146" cy="177" r="13.5" fill="#333B44" stroke="#20262C" stroke-width="1.8"/>
+      <circle cx="146" cy="177" r="7.5" fill="#C9CFD5" stroke="#7F868D" stroke-width="1.4"/>
+    </g>
+    <path d="M34,159.12 l13,-4 v11 l-13,3 Z" fill="#566270" stroke="#2E3740" stroke-width="1.6" stroke-linejoin="round"/>
+  </g>
+</svg>
+<text x="1342.5" y="287" class="name">Wallbox_Elektroauto</text>
+<text x="1342.5" y="305" class="name">stoerung</text>
+<text x="1342.5" y="326" class="mass">234 × 272 px</text>
+</g>
+</svg>

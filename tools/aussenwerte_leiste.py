@@ -46,17 +46,20 @@ PIKTOGRAMME = [
 ]
 
 
-def leiste() -> str:
-    breite = FELD * len(PIKTOGRAMME)
+def leiste(titel: str, felder: list[tuple[int, tuple[str, str]]]) -> str:
+    """Elfenbeinleiste mit goldenen Trennstrichen; felder = (Breite, Piktogramm) von links nach rechts."""
+    breite = sum(b for b, _ in felder)
+    x = 0
     s = [f'<rect x=".5" y=".5" width="{breite - 1}" height="{HOEHE - 1}" rx="5" fill="url(#k)" stroke="#8E897C"/>']
-    for i, (linien, flaechen) in enumerate(PIKTOGRAMME):
-        if i:
-            s.append(f'<path d="M{i * FELD},5 V19" stroke="{GOLD}" stroke-width="1.2"/>')
-        s.append(f'<g transform="translate({i * FELD + 8} 3)"><path d="{linien}" fill="none" stroke="{BRAUN}" '
+    for feld, (linien, flaechen) in felder:
+        if x:
+            s.append(f'<path d="M{x},5 V19" stroke="{GOLD}" stroke-width="1.2"/>')
+        s.append(f'<g transform="translate({x + 8} 3)"><path d="{linien}" fill="none" stroke="{BRAUN}" '
                  f'stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>'
                  + (f'<path d="{flaechen}" fill="{BRAUN}"/>' if flaechen else "") + "</g>")
+        x += feld
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{breite}" height="{HOEHE}" viewBox="0 0 {breite} {HOEHE}" role="img">\n'
-            f'  <title>Leiste für Außenwerte: Temperatur, relative und absolute Feuchte, CO₂, Druck</title>\n'
+            f'  <title>{titel}</title>\n'
             f'  <defs><linearGradient id="k" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6F3EA"/>'
             f'<stop offset="1" stop-color="#DDD8CB"/></linearGradient></defs>\n  ' + "\n  ".join(s) + "\n</svg>\n")
 
@@ -65,7 +68,8 @@ def main() -> None:
     ziel = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "symbole" / "anzeigen" / "aussenwerte"
     ziel.mkdir(parents=True, exist_ok=True)
     p = ziel / "Aussenwerte_Leiste_Elfenbein.svg"
-    p.write_text(leiste(), encoding="utf-8", newline="\n")
+    titel = "Leiste für Außenwerte: Temperatur, relative und absolute Feuchte, CO₂, Druck"
+    p.write_text(leiste(titel, [(FELD, p) for p in PIKTOGRAMME]), encoding="utf-8", newline="\n")
     print(p)
 
 

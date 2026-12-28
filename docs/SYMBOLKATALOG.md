@@ -561,6 +561,19 @@ Einzelne Flanschanschlüsse zum Anlegen an Geräte oder Leitungen, alle 24 × 24
 - `Etagen_Huegel`, 1024 × 600: drei grüne Hügelflächen (`#93A075`, `#84926A`, `#76855F`) rechts unten, sonst transparent. Optional, bei x 0 / y 0 zwischen Seitenhintergrund und `Etagen_Treppe` legen.
 - Oben rechts passt `Aussenwerte_Leiste_Elfenbein` (x 474 / y 10), unten rechts `Radiotaste_Rahmen_6_Tagedieb` (x 626 / y 467), oben links `Radio_Ueberschrift_Etagen` (x 10 / y 4). Erzeugt mit `tools/etagen_treppe.py` (benötigt fonttools, Schrift Yellowtail wie bei den Radiotasten).
 
+### Fußzeile (`symbole/anzeigen/fusszeile/`)
+
+- `Fusszeile_Elfenbein`, 380 × 24: Gegenstück zur `Aussenwerte_Leiste_Elfenbein` für die Fußzeile kleiner Displays. Statisch, Werte als Label darüber, 14 px, Farbe `#2B2018`, rechtsbündig.
+
+| Feld | Bereich x | Wert endet bei x | Piktogramm |
+| --- | --- | --- | --- |
+| Tag im Jahr | 0 … 72 | 63 | Erde auf ihrer Bahn um die Sonne |
+| Kalenderwoche | 72 … 140 | 131 | Buchstaben KW |
+| Datum | 140 … 296 | 287 | Kalenderblatt |
+| Uhrzeit | 296 … 380 | 371 | Uhr |
+
+- Erzeugt mit `tools/fusszeile.py`.
+
 ### Raumliste (`symbole/anzeigen/raumliste/`)
 
 - Kleine Symbole als Spaltenköpfe über den Wert- und Sollwertfeldern einer Raumliste. Nur Icon, ohne Text. Statisch.

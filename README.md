@@ -51,7 +51,7 @@ symbole/                 nur SVG-Dateien, immer in symbole/<Fachbereich>/<Gruppe
     alarm/               Brandalarm (normal, Alarm), Heizungs-Notschalter (normal, ausgelöst)
     aussenwerte/         Thermometer und Tropfen vor Außentemperatur und -feuchte (grau, flach, plastisch, zustandsabhängig), Leiste für fünf Außenwerte
     etagen/              Seitengrafik 1024 × 600 für eine Etagen-Seite im Stil der 60er Jahre: vier Rahmen an einer Treppe, dazu Sollwertfeld (84 × 26) und Hügel als Hintergrund
-    fusszeile/           Fußzeilen-Leiste für Tag im Jahr, Kalenderwoche, Datum, Uhrzeit, passend zur Außenwertleiste
+    fusszeile/           Fußzeilen-Leiste für Quartal, Kalenderwoche, Tag im Jahr, Datum, Uhrzeit, passend zur Außenwertleiste
     raumliste/           Spaltenköpfe für Raumlisten: Raumtemperatur, Ventil, Lüfter, Sollwert (16 × 16 und 20 × 20)
     ruecklaufbegrenzung/ Rücklaufbegrenzung aktiv: Rücklauffühler (35 × 20, 4 Lagen) und Ventilhub-Badge (20 × 20), je aus/aktiv, Badge auch leer
     tueren_fenster/      Haustür, Schiebetür, Fenster, Dachfenster je auf/zu, 16 × 16 und 20 × 20 (grau, flach, plastisch)

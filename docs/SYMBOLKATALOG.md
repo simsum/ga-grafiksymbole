@@ -563,14 +563,15 @@ Einzelne Flanschanschlüsse zum Anlegen an Geräte oder Leitungen, alle 24 × 24
 
 ### Fußzeile (`symbole/anzeigen/fusszeile/`)
 
-- `Fusszeile_Elfenbein`, 380 × 24: Gegenstück zur `Aussenwerte_Leiste_Elfenbein` für die Fußzeile kleiner Displays. Statisch, Werte als Label darüber, 14 px, Farbe `#2B2018`, rechtsbündig.
+- `Fusszeile_Elfenbein`, 448 × 24: Gegenstück zur `Aussenwerte_Leiste_Elfenbein` für die Fußzeile kleiner Displays. Statisch, Werte als Label darüber, 14 px, Farbe `#2B2018`, rechtsbündig.
 
 | Feld | Bereich x | Wert endet bei x | Piktogramm |
 | --- | --- | --- | --- |
-| Tag im Jahr | 0 … 72 | 63 | Erde auf ihrer Bahn um die Sonne |
-| Kalenderwoche | 72 … 140 | 131 | Buchstaben KW |
-| Datum | 140 … 296 | 287 | Kalenderblatt |
-| Uhrzeit | 296 … 380 | 371 | Uhr |
+| Quartal | 0 … 68 | 59 | Buchstabe Q |
+| Kalenderwoche | 68 … 136 | 127 | Buchstaben KW |
+| Tag im Jahr | 136 … 208 | 199 | Erde auf ihrer Bahn um die Sonne |
+| Datum | 208 … 364 | 355 | Kalenderblatt |
+| Uhrzeit | 364 … 448 | 439 | Uhr |
 
 - Erzeugt mit `tools/fusszeile.py`.
 

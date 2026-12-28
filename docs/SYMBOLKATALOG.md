@@ -286,6 +286,12 @@ Bei `_stoerung` und `_abtau` zeigt auch das Standbild (ohne Animation) den Zusta
 
 Flanschfarben: VL `#D7302B`, RL `#F29A38`. Reversibles Gerät mit einem Kreis neutral benennen, z. B. `WP01-SEK` (siehe Anlagenkennzeichnung im Styleguide).
 
+#### Geöffnet, leicht in 3D (für kleine Displays)
+
+- `Waermepumpe_Luft_Wasser_geoeffnet`: 189 × 189, schräg von vorn ohne Frontblende: Verdampfer (hellblau), davor der Lüfter, rechts der Verdichter.
+- Statisch, ohne Anschlüsse und ohne Zustandsvarianten. Gedacht für kleine Displays (z. B. Loytec), die Werte stehen als Labels daneben. Bis etwa 50 px Breite erkennbar.
+- Erzeugt mit `tools/waermepumpe_geoeffnet.py`.
+
 ### Absperrklappe Wasser
 
 - Waagerecht: mit Antrieb 50 × 65, ohne Antrieb 50 × 30, Rohrachse y = 15 (`Absperrklappe[_ohneAntrieb]_waagerecht_<Stellung>`).

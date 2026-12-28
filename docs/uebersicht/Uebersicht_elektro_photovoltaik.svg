@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="378" viewBox="0 0 1560 378">
+<title>symbole/elektro/photovoltaik: 3 Symbole</title>
+<style>text{font-family:Segoe UI, Arial, Helvetica, sans-serif}.name{font-size:15px;font-weight:700;fill:#20242A;text-anchor:middle}.mass{font-size:12px;fill:#69727A;text-anchor:middle}</style>
+<rect width="1560" height="378" fill="#F4F5F7"/>
+<text x="20" y="42" font-size="26" font-weight="700" fill="#30343A">symbole/elektro/photovoltaik</text>
+<text x="1540" y="42" font-size="16" fill="#69727A" text-anchor="end">3 Symbole</text>
+<g id="PV_Anlage_Dach_an">
+<rect x="19" y="69" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="20" y="70" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="98.85" y="95.5" width="207.31" height="165" viewBox="0 0 245 195" overflow="hidden">
+<title id="k0_title">PV-Anlage auf dem Dach mit Wechselrichter, Erzeugung</title>
+  <defs>
+    <linearGradient id="k0_gS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B9BEC3"/><stop offset="1" stop-color="#979DA3"/></linearGradient>
+    <linearGradient id="k0_gP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4FA3E8"/><stop offset="1" stop-color="#1E62AE"/></linearGradient>
+    <linearGradient id="k0_gZ" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A8DC96"/><stop offset="1" stop-color="#3E9A3A"/></linearGradient>
+    <linearGradient id="k0_gO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE36B"/><stop offset="1" stop-color="#FFB81C"/></linearGradient>
+  </defs>
+  <g transform="translate(23 100)">
+    <path d="M44.44,-64 L51.75,-64 M37.87,-48.13 L43.04,-42.96 M22,-41.56 L22,-34.25 M6.13,-48.13 L0.96,-42.96 M-0.44,-64 L-7.75,-64 M6.13,-79.87 L0.96,-85.04 M22,-86.44 L22,-93.75 M37.87,-79.87 L43.04,-85.04" fill="none" stroke="#C98A00" stroke-width="6.4" stroke-linecap="round"/>
+    <path d="M44.44,-64 L51.75,-64 M37.87,-48.13 L43.04,-42.96 M22,-41.56 L22,-34.25 M6.13,-48.13 L0.96,-42.96 M-0.44,-64 L-7.75,-64 M6.13,-79.87 L0.96,-85.04 M22,-86.44 L22,-93.75 M37.87,-79.87 L43.04,-85.04" fill="none" stroke="#FFC928" stroke-width="3.6" stroke-linecap="round"/>
+    <circle cx="22" cy="-64" r="17" fill="url(#k0_gO)" stroke="#C98A00" stroke-width="1.8"/>
+    <path d="M128.48,29.2 L128.48,91.2 L205.28,56.64 L205.28,-5.36 L166.88,-28.36 Z" fill="url(#k0_gS)" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M0,0 L128.48,29.2 L128.48,91.2 L0,62 Z" fill="#E3E6E9" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M64.32,32.12 L99.52,40.12 L109.12,35.8 L73.92,27.8 Z" fill="#FAFBFB" stroke="#5B6671" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M99.52,40.12 L99.52,86.12 L109.12,81.8 L109.12,35.8 Z" fill="url(#k0_gS)" stroke="#5B6671" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M64.32,32.12 L99.52,40.12 L99.52,86.12 L64.32,78.12 Z" fill="#E9ECEE" stroke="#5B6671" stroke-width="1.8" stroke-linejoin="round"/>
+    <g transform="matrix(0.88 0.2 0 1 -9.6 4.32)">
+      <circle cx="104" cy="31.24" r="14.8" fill="url(#k0_gZ)" stroke="#2F7A2C" stroke-width="1.8"/>
+      <path d="M106.61,19.92 L97.04,33.42 L102.96,33.42 L100.95,42.56 L110.96,28.63 L105.04,28.63 Z" fill="#FFFFFF" stroke="#2F7A2C" stroke-width="1.2" stroke-linejoin="round"/>
+      <path d="M94,52.4 H114" stroke="#8D99A6" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+    <path d="M173.04,-26.96 L170.26,-29.84 L173.04,-33.96 L218.64,-6.65 L218.64,0.35 Z" fill="#7E4A3C" stroke="#5E3429" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M-13.36,9.39 L127.44,41.39 L124.66,38.5 L-16.14,6.5 Z" fill="#8F5546" stroke="#5E3429" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M127.44,41.39 L173.04,-26.96 L170.26,-29.84 L124.66,38.5 Z" fill="#7E4A3C" stroke="#5E3429" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M-16.14,6.5 L124.66,38.5 L170.26,-29.84 L29.46,-61.84 Z" fill="#B4695A" stroke="#5E3429" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M29.46,-61.84 L170.26,-29.84 L173.04,-33.96 L32.24,-65.96 Z" fill="#C98374" stroke="#5E3429" stroke-width="1.8" stroke-linejoin="round"/>
+    <g transform="matrix(0.88 0.2 -0.6128 0.9186 35.62 -60.44)">
+      <path d="M-7,12.4 H153" stroke="#8F5546" stroke-width="1.4"/>
+      <path d="M-7,24.8 H153" stroke="#8F5546" stroke-width="1.4"/>
+      <path d="M-7,37.2 H153" stroke="#8F5546" stroke-width="1.4"/>
+      <path d="M-7,49.61 H153" stroke="#8F5546" stroke-width="1.4"/>
+      <path d="M-7,62.01 H153" stroke="#8F5546" stroke-width="1.4"/>
+    </g>
+    <path d="M-2.99,1.42 L35.11,10.08 L33.06,7.94 L-5.05,-0.72 Z" fill="#C9CED3" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M35.11,10.08 L72.13,-45.41 L70.08,-47.55 L33.06,7.94 Z" fill="#AEB5BC" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M-5.05,-0.72 L33.06,7.94 L70.08,-47.55 L31.97,-56.21 Z" fill="#F4F6F7" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <g transform="matrix(0.88 0.2 -0.6128 0.9186 28.45 -57.01)">
+      <rect x="7" y="3" width="37.3" height="54.41" fill="url(#k0_gP)" stroke="#174A80" stroke-width="1.2"/>
+      <path d="M19.43,3 v54.41 M31.87,3 v54.41 M7,13.88 h37.3 M7,24.76 h37.3 M7,35.64 h37.3 M7,46.53 h37.3" fill="none" stroke="#BFE0FA" stroke-width="1.1"/>
+      <path d="M11.48,3 h9.7 L14.46,57.41 h-7.46 V32.92 Z" fill="#FFFFFF" fill-opacity="0.22"/>
+    </g>
+    <path d="M38.63,10.88 L76.74,19.54 L74.68,17.4 L36.58,8.74 Z" fill="#C9CED3" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M76.74,19.54 L113.76,-35.95 L111.7,-38.09 L74.68,17.4 Z" fill="#AEB5BC" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M36.58,8.74 L74.68,17.4 L111.7,-38.09 L73.6,-46.75 Z" fill="#F4F6F7" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <g transform="matrix(0.88 0.2 -0.6128 0.9186 28.45 -57.01)">
+      <rect x="54.3" y="3" width="37.3" height="54.41" fill="url(#k0_gP)" stroke="#174A80" stroke-width="1.2"/>
+      <path d="M66.73,3 v54.41 M79.17,3 v54.41 M54.3,13.88 h37.3 M54.3,24.76 h37.3 M54.3,35.64 h37.3 M54.3,46.53 h37.3" fill="none" stroke="#BFE0FA" stroke-width="1.1"/>
+      <path d="M58.78,3 h9.7 L61.76,57.41 h-7.46 V32.92 Z" fill="#FFFFFF" fill-opacity="0.22"/>
+    </g>
+    <path d="M80.26,20.34 L118.36,29 L116.31,26.86 L78.2,18.2 Z" fill="#C9CED3" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M118.36,29 L155.38,-26.49 L153.33,-28.63 L116.31,26.86 Z" fill="#AEB5BC" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M78.2,18.2 L116.31,26.86 L153.33,-28.63 L115.22,-37.29 Z" fill="#F4F6F7" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <g transform="matrix(0.88 0.2 -0.6128 0.9186 28.45 -57.01)">
+      <rect x="101.6" y="3" width="37.3" height="54.41" fill="url(#k0_gP)" stroke="#174A80" stroke-width="1.2"/>
+      <path d="M114.03,3 v54.41 M126.47,3 v54.41 M101.6,13.88 h37.3 M101.6,24.76 h37.3 M101.6,35.64 h37.3 M101.6,46.53 h37.3" fill="none" stroke="#BFE0FA" stroke-width="1.1"/>
+      <path d="M106.08,3 h9.7 L109.06,57.41 h-7.46 V32.92 Z" fill="#FFFFFF" fill-opacity="0.22"/>
+    </g>
+  </g>
+</svg>
+<text x="202.5" y="287" class="name">PV_Anlage_Dach_an</text>
+<text x="202.5" y="308" class="mass">245 × 195 px</text>
+</g>
+<g id="PV_Anlage_Dach_aus">
+<rect x="399" y="69" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="400" y="70" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="478.85" y="95.5" width="207.31" height="165" viewBox="0 0 245 195" overflow="hidden">
+<title id="k1_title">PV-Anlage auf dem Dach mit Wechselrichter, keine Erzeugung</title>
+  <defs>
+    <linearGradient id="k1_gS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B9BEC3"/><stop offset="1" stop-color="#979DA3"/></linearGradient>
+    <linearGradient id="k1_gP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#40536B"/><stop offset="1" stop-color="#26364A"/></linearGradient>
+  </defs>
+  <g transform="translate(23 100)">
+    <path d="M128.48,29.2 L128.48,91.2 L205.28,56.64 L205.28,-5.36 L166.88,-28.36 Z" fill="url(#k1_gS)" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M0,0 L128.48,29.2 L128.48,91.2 L0,62 Z" fill="#E3E6E9" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M64.32,32.12 L99.52,40.12 L109.12,35.8 L73.92,27.8 Z" fill="#FAFBFB" stroke="#5B6671" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M99.52,40.12 L99.52,86.12 L109.12,81.8 L109.12,35.8 Z" fill="url(#k1_gS)" stroke="#5B6671" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M64.32,32.12 L99.52,40.12 L99.52,86.12 L64.32,78.12 Z" fill="#E9ECEE" stroke="#5B6671" stroke-width="1.8" stroke-linejoin="round"/>
+    <g transform="matrix(0.88 0.2 0 1 -9.6 4.32)">
+      <circle cx="104" cy="31.24" r="14.8" fill="#C9CFD5" stroke="#5B6671" stroke-width="1.8"/>
+      <path d="M106.61,19.92 L97.04,33.42 L102.96,33.42 L100.95,42.56 L110.96,28.63 L105.04,28.63 Z" fill="#55606D" stroke="#333D48" stroke-width="1.2" stroke-linejoin="round"/>
+      <path d="M94,52.4 H114" stroke="#8D99A6" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+    <path d="M173.04,-26.96 L170.26,-29.84 L173.04,-33.96 L218.64,-6.65 L218.64,0.35 Z" fill="#7E4A3C" stroke="#5E3429" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M-13.36,9.39 L127.44,41.39 L124.66,38.5 L-16.14,6.5 Z" fill="#8F5546" stroke="#5E3429" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M127.44,41.39 L173.04,-26.96 L170.26,-29.84 L124.66,38.5 Z" fill="#7E4A3C" stroke="#5E3429" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M-16.14,6.5 L124.66,38.5 L170.26,-29.84 L29.46,-61.84 Z" fill="#B4695A" stroke="#5E3429" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M29.46,-61.84 L170.26,-29.84 L173.04,-33.96 L32.24,-65.96 Z" fill="#C98374" stroke="#5E3429" stroke-width="1.8" stroke-linejoin="round"/>
+    <g transform="matrix(0.88 0.2 -0.6128 0.9186 35.62 -60.44)">
+      <path d="M-7,12.4 H153" stroke="#8F5546" stroke-width="1.4"/>
+      <path d="M-7,24.8 H153" stroke="#8F5546" stroke-width="1.4"/>
+      <path d="M-7,37.2 H153" stroke="#8F5546" stroke-width="1.4"/>
+      <path d="M-7,49.61 H153" stroke="#8F5546" stroke-width="1.4"/>
+      <path d="M-7,62.01 H153" stroke="#8F5546" stroke-width="1.4"/>
+    </g>
+    <path d="M-2.99,1.42 L35.11,10.08 L33.06,7.94 L-5.05,-0.72 Z" fill="#C9CED3" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M35.11,10.08 L72.13,-45.41 L70.08,-47.55 L33.06,7.94 Z" fill="#AEB5BC" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M-5.05,-0.72 L33.06,7.94 L70.08,-47.55 L31.97,-56.21 Z" fill="#F4F6F7" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <g transform="matrix(0.88 0.2 -0.6128 0.9186 28.45 -57.01)">
+      <rect x="7" y="3" width="37.3" height="54.41" fill="url(#k1_gP)" stroke="#1B2838" stroke-width="1.2"/>
+      <path d="M19.43,3 v54.41 M31.87,3 v54.41 M7,13.88 h37.3 M7,24.76 h37.3 M7,35.64 h37.3 M7,46.53 h37.3" fill="none" stroke="#7C8DA3" stroke-width="1.1"/>
+      <path d="M11.48,3 h9.7 L14.46,57.41 h-7.46 V32.92 Z" fill="#FFFFFF" fill-opacity="0.09"/>
+    </g>
+    <path d="M38.63,10.88 L76.74,19.54 L74.68,17.4 L36.58,8.74 Z" fill="#C9CED3" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M76.74,19.54 L113.76,-35.95 L111.7,-38.09 L74.68,17.4 Z" fill="#AEB5BC" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M36.58,8.74 L74.68,17.4 L111.7,-38.09 L73.6,-46.75 Z" fill="#F4F6F7" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <g transform="matrix(0.88 0.2 -0.6128 0.9186 28.45 -57.01)">
+      <rect x="54.3" y="3" width="37.3" height="54.41" fill="url(#k1_gP)" stroke="#1B2838" stroke-width="1.2"/>
+      <path d="M66.73,3 v54.41 M79.17,3 v54.41 M54.3,13.88 h37.3 M54.3,24.76 h37.3 M54.3,35.64 h37.3 M54.3,46.53 h37.3" fill="none" stroke="#7C8DA3" stroke-width="1.1"/>
+      <path d="M58.78,3 h9.7 L61.76,57.41 h-7.46 V32.92 Z" fill="#FFFFFF" fill-opacity="0.09"/>
+    </g>
+    <path d="M80.26,20.34 L118.36,29 L116.31,26.86 L78.2,18.2 Z" fill="#C9CED3" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M118.36,29 L155.38,-26.49 L153.33,-28.63 L116.31,26.86 Z" fill="#AEB5BC" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M78.2,18.2 L116.31,26.86 L153.33,-28.63 L115.22,-37.29 Z" fill="#F4F6F7" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <g transform="matrix(0.88 0.2 -0.6128 0.9186 28.45 -57.01)">
+      <rect x="101.6" y="3" width="37.3" height="54.41" fill="url(#k1_gP)" stroke="#1B2838" stroke-width="1.2"/>
+      <path d="M114.03,3 v54.41 M126.47,3 v54.41 M101.6,13.88 h37.3 M101.6,24.76 h37.3 M101.6,35.64 h37.3 M101.6,46.53 h37.3" fill="none" stroke="#7C8DA3" stroke-width="1.1"/>
+      <path d="M106.08,3 h9.7 L109.06,57.41 h-7.46 V32.92 Z" fill="#FFFFFF" fill-opacity="0.09"/>
+    </g>
+  </g>
+</svg>
+<text x="582.5" y="287" class="name">PV_Anlage_Dach_aus</text>
+<text x="582.5" y="308" class="mass">245 × 195 px</text>
+</g>
+<g id="PV_Anlage_Dach_stoerung">
+<rect x="779" y="69" width="366" height="275" rx="11" fill="#D1D3D7"/>
+<rect x="780" y="70" width="364" height="273" rx="10" fill="#C8C8C8" stroke="#BBBDC0"/>
+<svg x="858.85" y="95.5" width="207.31" height="165" viewBox="0 0 245 195" overflow="hidden">
+<title id="k2_title">PV-Anlage auf dem Dach mit Wechselrichter, Störung</title>
+  <defs>
+    <linearGradient id="k2_gS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B9BEC3"/><stop offset="1" stop-color="#979DA3"/></linearGradient>
+    <linearGradient id="k2_gP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#40536B"/><stop offset="1" stop-color="#26364A"/></linearGradient>
+    <linearGradient id="k2_gZ" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5A3A0"/><stop offset="1" stop-color="#D7302B"/></linearGradient>
+  </defs>
+  <g transform="translate(23 100)">
+    <path d="M128.48,29.2 L128.48,91.2 L205.28,56.64 L205.28,-5.36 L166.88,-28.36 Z" fill="url(#k2_gS)" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M0,0 L128.48,29.2 L128.48,91.2 L0,62 Z" fill="#E3E6E9" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M64.32,32.12 L99.52,40.12 L109.12,35.8 L73.92,27.8 Z" fill="#FAFBFB" stroke="#5B6671" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M99.52,40.12 L99.52,86.12 L109.12,81.8 L109.12,35.8 Z" fill="url(#k2_gS)" stroke="#5B6671" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M64.32,32.12 L99.52,40.12 L99.52,86.12 L64.32,78.12 Z" fill="#E9ECEE" stroke="#5B6671" stroke-width="1.8" stroke-linejoin="round"/>
+    <g transform="matrix(0.88 0.2 0 1 -9.6 4.32)">
+      <circle cx="104" cy="31.24" r="14.8" fill="url(#k2_gZ)" stroke="#9E1F1B" stroke-width="1.8"/>
+      <g transform="translate(104 31.24) scale(0.4)">
+        <path d="M0,-34 L36,28 H-36 Z" fill="#D7302B" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round"/>
+        <rect x="-4" y="-16" width="8" height="25" rx="4" fill="#FFFFFF"/>
+        <circle cx="0" cy="18" r="4.6" fill="#FFFFFF"/>
+      </g>
+      <path d="M94,52.4 H114" stroke="#8D99A6" stroke-width="2.6" stroke-linecap="round"/>
+    </g>
+    <path d="M173.04,-26.96 L170.26,-29.84 L173.04,-33.96 L218.64,-6.65 L218.64,0.35 Z" fill="#7E4A3C" stroke="#5E3429" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M-13.36,9.39 L127.44,41.39 L124.66,38.5 L-16.14,6.5 Z" fill="#8F5546" stroke="#5E3429" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M127.44,41.39 L173.04,-26.96 L170.26,-29.84 L124.66,38.5 Z" fill="#7E4A3C" stroke="#5E3429" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M-16.14,6.5 L124.66,38.5 L170.26,-29.84 L29.46,-61.84 Z" fill="#B4695A" stroke="#5E3429" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M29.46,-61.84 L170.26,-29.84 L173.04,-33.96 L32.24,-65.96 Z" fill="#C98374" stroke="#5E3429" stroke-width="1.8" stroke-linejoin="round"/>
+    <g transform="matrix(0.88 0.2 -0.6128 0.9186 35.62 -60.44)">
+      <path d="M-7,12.4 H153" stroke="#8F5546" stroke-width="1.4"/>
+      <path d="M-7,24.8 H153" stroke="#8F5546" stroke-width="1.4"/>
+      <path d="M-7,37.2 H153" stroke="#8F5546" stroke-width="1.4"/>
+      <path d="M-7,49.61 H153" stroke="#8F5546" stroke-width="1.4"/>
+      <path d="M-7,62.01 H153" stroke="#8F5546" stroke-width="1.4"/>
+    </g>
+    <path d="M-2.99,1.42 L35.11,10.08 L33.06,7.94 L-5.05,-0.72 Z" fill="#C9CED3" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M35.11,10.08 L72.13,-45.41 L70.08,-47.55 L33.06,7.94 Z" fill="#AEB5BC" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M-5.05,-0.72 L33.06,7.94 L70.08,-47.55 L31.97,-56.21 Z" fill="#F4F6F7" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <g transform="matrix(0.88 0.2 -0.6128 0.9186 28.45 -57.01)">
+      <rect x="7" y="3" width="37.3" height="54.41" fill="url(#k2_gP)" stroke="#1B2838" stroke-width="1.2"/>
+      <path d="M19.43,3 v54.41 M31.87,3 v54.41 M7,13.88 h37.3 M7,24.76 h37.3 M7,35.64 h37.3 M7,46.53 h37.3" fill="none" stroke="#7C8DA3" stroke-width="1.1"/>
+      <path d="M11.48,3 h9.7 L14.46,57.41 h-7.46 V32.92 Z" fill="#FFFFFF" fill-opacity="0.09"/>
+    </g>
+    <path d="M38.63,10.88 L76.74,19.54 L74.68,17.4 L36.58,8.74 Z" fill="#C9CED3" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M76.74,19.54 L113.76,-35.95 L111.7,-38.09 L74.68,17.4 Z" fill="#AEB5BC" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M36.58,8.74 L74.68,17.4 L111.7,-38.09 L73.6,-46.75 Z" fill="#F4F6F7" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <g transform="matrix(0.88 0.2 -0.6128 0.9186 28.45 -57.01)">
+      <rect x="54.3" y="3" width="37.3" height="54.41" fill="url(#k2_gP)" stroke="#1B2838" stroke-width="1.2"/>
+      <path d="M66.73,3 v54.41 M79.17,3 v54.41 M54.3,13.88 h37.3 M54.3,24.76 h37.3 M54.3,35.64 h37.3 M54.3,46.53 h37.3" fill="none" stroke="#7C8DA3" stroke-width="1.1"/>
+      <path d="M58.78,3 h9.7 L61.76,57.41 h-7.46 V32.92 Z" fill="#FFFFFF" fill-opacity="0.09"/>
+    </g>
+    <path d="M80.26,20.34 L118.36,29 L116.31,26.86 L78.2,18.2 Z" fill="#C9CED3" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M118.36,29 L155.38,-26.49 L153.33,-28.63 L116.31,26.86 Z" fill="#AEB5BC" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M78.2,18.2 L116.31,26.86 L153.33,-28.63 L115.22,-37.29 Z" fill="#F4F6F7" stroke="#7F868D" stroke-width="1.8" stroke-linejoin="round"/>
+    <g transform="matrix(0.88 0.2 -0.6128 0.9186 28.45 -57.01)">
+      <rect x="101.6" y="3" width="37.3" height="54.41" fill="url(#k2_gP)" stroke="#1B2838" stroke-width="1.2"/>
+      <path d="M114.03,3 v54.41 M126.47,3 v54.41 M101.6,13.88 h37.3 M101.6,24.76 h37.3 M101.6,35.64 h37.3 M101.6,46.53 h37.3" fill="none" stroke="#7C8DA3" stroke-width="1.1"/>
+      <path d="M106.08,3 h9.7 L109.06,57.41 h-7.46 V32.92 Z" fill="#FFFFFF" fill-opacity="0.09"/>
+    </g>
+  </g>
+</svg>
+<text x="962.5" y="287" class="name">PV_Anlage_Dach_stoerung</text>
+<text x="962.5" y="308" class="mass">245 × 195 px</text>
+</g>
+</svg>

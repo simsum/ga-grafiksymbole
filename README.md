@@ -35,6 +35,8 @@ symbole/                 nur SVG-Dateien, immer in symbole/<Fachbereich>/<Gruppe
     zaehler/             Wärme-, Kälte-, Wasser-, Gas- und Elektrozähler, auch mit Messrad oder Ultraschall
     kreise/              Heiz- und Kältekreis (Ring), plastisch und flach, statisch und animiert
     anschluesse/         Einzelne Flanschanschlüsse: Geräteflansch (6 Farben, 4 Richtungen), Flanschplatte, Flanschpaar
+  elektro/
+    photovoltaik/        PV-Anlage auf dem Dach mit Wechselrichter, in 3D für kleine Displays (keine Erzeugung, Erzeugung, Störung)
   anzeigen/
     led/                 LEDs rund und eckig, statisch und animiert
     schalter/            Reparaturschalter (Ein, Aus)
@@ -81,6 +83,7 @@ tools/
   waermepumpe.py         Erzeugt die Wärmepumpen-Symbole unter symbole/hydraulik/erzeuger/
   waermepumpe_geoeffnet.py  Erzeugt die geöffnete Wärmepumpe (leicht 3D, statisch, ohne Anschlüsse, fünf Zustände) unter symbole/hydraulik/erzeuger/
   schichtspeicher_3d.py  Erzeugt den Schichtspeicher mit getrennten Schichten (leicht 3D, statisch, drei Ladezustände) unter symbole/hydraulik/speicher/
+  pv_anlage.py           Erzeugt die PV-Anlage auf dem Dach (leicht 3D, statisch, drei Zustände) unter symbole/elektro/photovoltaik/
   gastherme.py           Erzeugt die Gastherme (Vorderansicht und Schnitt) unter symbole/hydraulik/erzeuger/
   klappen.py             Erzeugt die Klappensymbole unter symbole/lueftung/klappen/
   wrg_rotation.py        Erzeugt die Rotationswärmetauscher unter symbole/lueftung/wrg/
@@ -200,6 +203,11 @@ Raster für Displays, die nur seitenverhältnistreu skalieren (z. B. LOYTEC): [F
 
 **Anschlüsse** (`anschluesse`)
 ![Anschlüsse](docs/uebersicht/Uebersicht_hydraulik_anschluesse.svg)
+
+### Elektro – `symbole/elektro`
+
+**Photovoltaik** (`photovoltaik`)
+![Photovoltaik](docs/uebersicht/Uebersicht_elektro_photovoltaik.svg)
 
 ### Anzeigen – `symbole/anzeigen`
 

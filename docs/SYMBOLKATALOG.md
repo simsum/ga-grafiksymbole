@@ -376,6 +376,15 @@ Einzelne Flanschanschlüsse zum Anlegen an Geräte oder Leitungen, alle 24 × 24
 
 - Grauteile `#8C8C8C`, Kontur `#6B6B6B` (1 px), bei den Fun-Flanschen gleich. Erzeugt mit `tools/flansche.py`.
 
+## Elektro
+
+### PV-Anlage auf dem Dach (`symbole/elektro/photovoltaik/PV_Anlage_Dach_{aus,an,stoerung}`)
+
+- 245 × 195, im Stil der geöffneten Wärmepumpe: Hausdach mit drei Modulen, Wechselrichter an der Wand, ohne Anschlüsse und ohne Beschriftung.
+- Zustand über Wechselrichter-Anzeige, Zellen und Sonne: `_aus` (keine Erzeugung) neutral mit dunklen Zellen, `_an` (Erzeugung) grün mit hellblauen Zellen und Sonne, `_stoerung` rot mit Warndreieck. Alle gleich groß, per `image`-Binding austauschbar.
+- Statisch. Gedacht für kleine Displays (z. B. Loytec), die Werte stehen als Labels daneben. Oben links bleibt ohne Sonne frei.
+- Erzeugt mit `tools/pv_anlage.py`.
+
 ## Anzeigen
 
 ### Reparaturschalter (`symbole/anzeigen/schalter/`)

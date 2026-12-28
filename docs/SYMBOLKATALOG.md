@@ -336,6 +336,13 @@ Mit angedeutetem Rollenzählwerk (fünf Rollen, letzte rot).
 - `_aus`: nicht aktiv, statisch. `_an_punkte`: drei helle Punkte kreisen ruhig (18 s). `_an_verlauf`: der Farbverlauf dreht sich langsam um den Ring (24 s). `_an_beides`: beides zusammen.
 - Hinweis: `_an_verlauf` und `_an_beides` drehen den Ring als Gruppe (`transform`), nicht per animiertem `gradientTransform` – das zeigt Niagara nicht an. Kältekreis `_an_beides` in Niagara geprüft.
 
+#### Heizkreis mit Heizkörper, leicht in 3D (für kleine Displays)
+
+- `Heizkreis_Heizkoerper_{aus,freigabe,an,stoerung}`: 160 × 234, im Stil der geöffneten Wärmepumpe. Oben der Heizkörper (Rot → Blau), darunter im Vorlauf Pumpe und Dreiwegemischer mit Stellantrieb, im Rücklauf der Wärmemengenzähler.
+- Zustand über die Pumpe: `_aus` neutral, `_freigabe` gelb, `_an` grün mit weißem Dreieck, `_stoerung` rot mit Warndreieck. Alle gleich groß, per `image`-Binding austauschbar.
+- Statisch. Gedacht für kleine Displays (z. B. Loytec), die Werte stehen als Labels daneben. Der Zustand bleibt bis etwa 64 px Höhe erkennbar.
+- Erzeugt mit `tools/heizkreis_heizkoerper.py`.
+
 ### Pumpe
 
 - 40 × 40, Kreis mit Förderpfeil (Dreieck). Außenring und Dreieck immer grau `#808080`, nur die Füllung zeigt den Zustand. Erzeugt mit `tools/pumpe.py`.

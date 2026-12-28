@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="26" viewBox="0 0 84 26" role="img">
+  <title>Hintergrund für einen Sollwert</title>
+  <defs><linearGradient id="feld" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E4DFD0"/><stop offset="0.25" stop-color="#FFFDF6"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient></defs>
+  <rect x=".5" y=".5" width="83" height="25" rx="3" fill="url(#feld)" stroke="#9A927F"/>
+</svg>

@@ -547,7 +547,8 @@ Einzelne Flanschanschlüsse zum Anlegen an Geräte oder Leitungen, alle 24 × 24
 ### Etagen (`symbole/anzeigen/etagen/`)
 
 - `Etagen_Treppe`, 1024 × 600: Grafik für eine ganze Seite auf einem kleinen Display, im Stil der Radios der 60er Jahre passend zu den Radiotasten. Vier Elfenbeinrahmen (392 × 122) mit goldenem Schriftzug, versetzt an einer durchgehenden Treppe mit Handlauf. Hintergrund transparent, als Seitenfarbe passt Salbei `#B7C2A8`. Statisch, in Originalgröße bei x 0 / y 0 einsetzen.
-- Raumnamen, Werte und Sollwerte kommen als Label bzw. Eingabefeld darüber. Die hellen Sollwertfelder (84 × 26) sind eingezeichnet:
+- `Etagen_Sollwertfeld`, 84 × 26: helles Feld als Hintergrund für einen Sollwert, je Raum einmal über die Treppe legen.
+- Raumnamen, Werte und Sollwerte kommen als Label bzw. Eingabefeld darüber. Positionen:
 
 | Etage | Rahmen x / y | Raumname ab x | Temperatur rechtsbündig bis x | Feuchte rechtsbündig bis x | Sollwertfeld x | Sollwertfeld y je Raum |
 | --- | --- | --- | --- | --- | --- | --- |

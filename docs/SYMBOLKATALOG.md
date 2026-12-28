@@ -376,6 +376,15 @@ Einzelne Flanschanschlüsse zum Anlegen an Geräte oder Leitungen, alle 24 × 24
 
 - Grauteile `#8C8C8C`, Kontur `#6B6B6B` (1 px), bei den Fun-Flanschen gleich. Erzeugt mit `tools/flansche.py`.
 
+## Elektro
+
+### Wallbox mit Elektroauto (`symbole/elektro/ladestationen/`)
+
+- `Wallbox_Elektroauto_{aus,freigabe,an,stoerung}`: 234 × 272, im Stil der geöffneten Wärmepumpe: Wallbox an der Wand, davor ein Elektroauto.
+- Zustand über die runde Fläche mit dem Blitz: `_aus` frei (neutral, Kabel hängt an der Wallbox), `_freigabe` verbunden und ladebereit (gelb), `_an` lädt (grün, Blitz weiß), `_stoerung` rot mit Warndreieck. Außer bei `_aus` steckt das Kabel im Auto. Alle gleich groß, per `image`-Binding austauschbar.
+- Statisch. Gedacht für kleine Displays (z. B. Loytec), Leistung und Energie stehen als Labels daneben.
+- Erzeugt mit `tools/wallbox.py`.
+
 ## Anzeigen
 
 ### Reparaturschalter (`symbole/anzeigen/schalter/`)

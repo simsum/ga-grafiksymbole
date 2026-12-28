@@ -8,8 +8,8 @@ unter symbole/bedienung/radiotasten/:
 - Radiotaste_Betriebsart_<NN>_<Betriebsart>_{normal,gedrueckt}.svg, 60 × 78
   Dieselbe Ausführung für sechs Betriebsarten des Zeitprogramms, Nummern und Namen wie in tools/betriebsarten.py.
 - Radiotaste_Leer_{normal,gedrueckt}.svg: ohne Piktogramm und Text, für ein Niagara-Label.
-- Radiotaste_Rahmen_{4,6}[_<Schriftzug>].svg: heller Rahmen um vier (268 × 128) oder sechs Tasten (388 × 128)
-  in einer Reihe, erste Taste bei x 14 / y 36. Im Kopf der Schriftzug als goldenes Emblem wie der
+- Radiotaste_Rahmen_{4,6}[_<Schriftzug>].svg: heller Rahmen mit leichtem Schlagschatten um vier (272 × 132) oder
+  sechs Tasten (392 × 132) in einer Reihe, erste Taste bei x 14 / y 36. Im Kopf der Schriftzug als goldenes Emblem wie der
   Gerätename am Radio, ohne Zusatz leer.
 - Radio_Ueberschrift_<Thema>.svg, 42 hoch, Breite nach Text: Überschrift im selben Stil, Schriftzug mit
   kurzer Zierleiste, Hintergrund transparent.
@@ -32,6 +32,7 @@ from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
 
 from anwesenheit import text
+from schatten import SCHATTEN, schlagschatten
 
 ROOT = Path(__file__).resolve().parent.parent
 ZIEL = ROOT / "symbole" / "bedienung" / "radiotasten"
@@ -174,13 +175,14 @@ def rahmen(spalten: int, reihen: int = 1, schriftzug: str = "", font: TTFont | N
     bs, hs = spalten * KACHEL_B, reihen * KACHEL_H      # Schacht
     b, h = bs + 2 * RAND, KOPF + hs + RAND
     d = verlauf("k", (0, "#F4F1E8"), (1, "#CFCABD")) + verlauf("m", (0, "#FFFFFF"), (.5, "#9AA0A6"), (1, "#5F656B"))
-    s = [f'<rect x=".6" y=".6" width="{b - 1.2}" height="{h - 1.2}" rx="8" fill="url(#k)" stroke="#8E897C" stroke-width="1.2"/>',
+    s = [schlagschatten(0, 0, b, h, 8),
+         f'<rect x=".6" y=".6" width="{b - 1.2}" height="{h - 1.2}" rx="8" fill="url(#k)" stroke="#8E897C" stroke-width="1.2"/>',
          f'<rect x="{RAND - 1.7}" y="{KOPF - 1.7}" width="{bs + 3.4}" height="{hs + 3.4}" rx="3" fill="#17191C" stroke="url(#m)" stroke-width="2.8"/>']
     if schriftzug:
         d2, s2 = emblem(font, schriftzug, RAND + 1, 23, b - RAND)
         d, s = d + d2, s + s2
     titel = f"Rahmen für {spalten * reihen} Radiotasten" + (f", Schriftzug {schriftzug}" if schriftzug else "")
-    return svg(b, h, titel, d, s)
+    return svg(b + SCHATTEN, h + SCHATTEN, titel, d, s)
 
 
 def ueberschrift(schriftzug: str, font: TTFont) -> str:

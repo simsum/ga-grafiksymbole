@@ -51,6 +51,7 @@ symbole/                 nur SVG-Dateien, immer in symbole/<Fachbereich>/<Gruppe
     alarm/               Brandalarm (normal, Alarm), Heizungs-Notschalter (normal, ausgelöst)
     aussenwerte/         Thermometer und Tropfen vor Außentemperatur und -feuchte (grau, flach, plastisch, zustandsabhängig), Leiste für fünf Außenwerte
     etagen/              Seitengrafik 1024 × 600 für eine Etagen-Seite im Stil der 60er Jahre: vier Rahmen an einer Treppe, dazu Sollwertfeld (84 × 26) und Hügel als Hintergrund
+    fusszeile/           Fußzeilen-Leiste für Quartal, Kalenderwoche, Tag im Jahr, Datum, Uhrzeit, passend zur Außenwertleiste
     raumliste/           Spaltenköpfe für Raumlisten: Raumtemperatur, Ventil, Lüfter, Sollwert (16 × 16 und 20 × 20)
     ruecklaufbegrenzung/ Rücklaufbegrenzung aktiv: Rücklauffühler (35 × 20, 4 Lagen) und Ventilhub-Badge (20 × 20), je aus/aktiv, Badge auch leer
     tueren_fenster/      Haustür, Schiebetür, Fenster, Dachfenster je auf/zu, 16 × 16 und 20 × 20 (grau, flach, plastisch)
@@ -112,9 +113,11 @@ tools/
   aussenwerte.py         Erzeugt die Außenwert-Symbole unter symbole/anzeigen/aussenwerte/
   aussenwerte_leiste.py  Erzeugt die Leiste für fünf Außenwerte im Stil der 60er Jahre unter symbole/anzeigen/aussenwerte/
   etagen_treppe.py       Erzeugt die Seitengrafik mit Etagen an einer Treppe, Sollwertfeld und Hügel unter symbole/anzeigen/etagen/
+  fusszeile.py           Erzeugt die Fußzeilen-Leiste unter symbole/anzeigen/fusszeile/ (baut auf aussenwerte_leiste.py auf)
   raumliste.py           Erzeugt die Spaltenkopf-Symbole für Raumlisten unter symbole/anzeigen/raumliste/
   ruecklaufbegrenzung.py Erzeugt die Anzeigen zur Rücklaufbegrenzung unter symbole/anzeigen/ruecklaufbegrenzung/
   tueren_fenster.py      Erzeugt die Tür- und Fenstersymbole unter symbole/anzeigen/tueren_fenster/
+  schatten.py            Gemeinsamer leichter Schlagschatten für Leisten und Rahmen im Stil der 60er Jahre
   zustandsfarben.py      Einheitliche Zustandsfarben (aus, Freigabe, Betrieb, Störung) für alle Erzeuger
   fun_waermepumpe.py     Erzeugt die Fun-Wärmepumpe unter symbole/fun/hydraulik/erzeuger/ (baut auf waermepumpe.py auf)
   fun_gastherme.py       Erzeugt die Fun-Gastherme unter symbole/fun/hydraulik/erzeuger/ (baut auf gastherme.py auf)
@@ -262,6 +265,9 @@ Mit Fließanimation (große Grafiken, nur verlinkt): Durchgangsventile mit [Punk
 
 **Etagen** (`etagen`)
 ![Etagen](docs/uebersicht/Uebersicht_anzeigen_etagen.svg)
+
+**Fußzeile** (`fusszeile`)
+![Fußzeile](docs/uebersicht/Uebersicht_anzeigen_fusszeile.svg)
 
 **Raumliste** (`raumliste`)
 ![Raumliste](docs/uebersicht/Uebersicht_anzeigen_raumliste.svg)

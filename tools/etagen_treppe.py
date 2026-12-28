@@ -17,6 +17,7 @@ from pathlib import Path
 from fontTools.ttLib import TTFont
 
 from radiotasten import YELLOWTAIL, emblem, verlauf
+from schatten import schlagschatten
 
 ROOT = Path(__file__).resolve().parent.parent
 BREITE, HOEHE = 1024, 600
@@ -56,7 +57,7 @@ def treppe() -> list[str]:
 
 def rahmen(font: TTFont, schriftzug: str, x: int, y: int) -> list[str]:
     m = SCHRIFTZUG_MASSSTAB
-    return [f'<rect x="{x + 2}" y="{y + 3}" width="{RAHMEN_B}" height="{RAHMEN_H}" rx="6" opacity=".14"/>',
+    return [schlagschatten(x, y, RAHMEN_B, RAHMEN_H, 6),
             f'<rect x="{x + .5}" y="{y + .5}" width="{RAHMEN_B - 1}" height="{RAHMEN_H - 1}" rx="6" fill="url(#k)" stroke="{RAND}"/>',
             f'<g transform="translate({x} {y}) scale({m})">' + "".join(emblem(font, schriftzug, 12 / m, 22 / m, (RAHMEN_B - 13) / m)[1]) + "</g>"]
 

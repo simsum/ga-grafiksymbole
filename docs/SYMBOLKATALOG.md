@@ -542,11 +542,11 @@ Einzelne Flanschanschlüsse zum Anlegen an Geräte oder Leitungen, alle 24 × 24
 | zustandsabhängig | `Aussentemperatur_{frost,kalt,mild,warm,heiss}`, `Aussenfeuchte_{trocken,normal,feucht}` | Füllstand und Farbe nach Messwert |
 
 - Vorschlag Grenzwerte: Frost < 0 °C, kalt 0–10 °C, mild 10–20 °C, warm 20–28 °C, heiß > 28 °C; trocken < 35 %rF, normal 35–70 %rF, feucht > 70 %rF. Umschalten über `image`-Binding mit Konverter (siehe NIAGARA.md). Erzeugt mit `tools/aussenwerte.py`.
-- `Aussenwerte_Leiste_Elfenbein`, 540 × 24: eine Leiste für fünf Werte im Stil der Radios der 60er Jahre, passend zu Elfenbein, Gold und Braun. Statisch, ohne Text. Felder je 108 breit: Temperatur, relative Feuchte, absolute Feuchte, CO₂, Druck. Wert als Label rechtsbündig je Feld bei x = 28 … 99 (nächstes Feld + 108), Schrift 14 px, Farbe `#2B2018`. Als Seitenhintergrund passt Salbei `#B7C2A8`. Erzeugt mit `tools/aussenwerte_leiste.py`.
+- `Aussenwerte_Leiste_Elfenbein`, 544 × 28 (Leiste 540 × 24, rechts und unten 4 px Schlagschatten): eine Leiste für fünf Werte im Stil der Radios der 60er Jahre, passend zu Elfenbein, Gold und Braun. Statisch, ohne Text. Felder je 108 breit: Temperatur, relative Feuchte, absolute Feuchte, CO₂, Druck. Wert als Label rechtsbündig je Feld bei x = 28 … 99 (nächstes Feld + 108), Schrift 14 px, Farbe `#2B2018`. Als Seitenhintergrund passt Salbei `#B7C2A8`. Erzeugt mit `tools/aussenwerte_leiste.py`.
 
 ### Etagen (`symbole/anzeigen/etagen/`)
 
-- `Etagen_Treppe`, 1024 × 600: Grafik für eine ganze Seite auf einem kleinen Display, im Stil der Radios der 60er Jahre passend zu den Radiotasten. Vier Elfenbeinrahmen (392 × 122) mit goldenem Schriftzug, versetzt an einer durchgehenden Treppe mit Handlauf. Hintergrund transparent, als Seitenfarbe passt Salbei `#B7C2A8`. Statisch, in Originalgröße bei x 0 / y 0 einsetzen.
+- `Etagen_Treppe`, 1024 × 600: Grafik für eine ganze Seite auf einem kleinen Display, im Stil der Radios der 60er Jahre passend zu den Radiotasten. Vier Elfenbeinrahmen (392 × 122) mit goldenem Schriftzug und leichtem Schlagschatten, versetzt an einer durchgehenden Treppe mit Handlauf. Hintergrund transparent, als Seitenfarbe passt Salbei `#B7C2A8`. Statisch, in Originalgröße bei x 0 / y 0 einsetzen.
 - `Etagen_Sollwertfeld`, 84 × 26: helles Feld als Hintergrund für einen Sollwert, je Raum einmal über die Treppe legen.
 - Raumnamen, Werte und Sollwerte kommen als Label bzw. Eingabefeld darüber. Positionen:
 
@@ -560,6 +560,20 @@ Einzelne Flanschanschlüsse zum Anlegen an Geräte oder Leitungen, alle 24 × 24
 - Labels einer Zeile haben dieselbe Oberkante und Höhe (26) wie das Sollwertfeld, senkrecht mittig, Schrift 15 px: Raumname `#1E1A16`, Werte `#3B352D`, Sollwert fett `#5A3A1C`. Im Erdgeschoss ist unter den Räumen Platz für eine Zeile ohne Sollwert (y 420, Schrift 14 px), z. B. Lüfter.
 - `Etagen_Huegel`, 1024 × 600: drei grüne Hügelflächen (`#93A075`, `#84926A`, `#76855F`) rechts unten, sonst transparent. Optional, bei x 0 / y 0 zwischen Seitenhintergrund und `Etagen_Treppe` legen.
 - Oben rechts passt `Aussenwerte_Leiste_Elfenbein` (x 474 / y 10), unten rechts `Radiotaste_Rahmen_6_Tagedieb` (x 626 / y 467), oben links `Radio_Ueberschrift_Etagen` (x 10 / y 4). Erzeugt mit `tools/etagen_treppe.py` (benötigt fonttools, Schrift Yellowtail wie bei den Radiotasten).
+
+### Fußzeile (`symbole/anzeigen/fusszeile/`)
+
+- `Fusszeile_Elfenbein`, 452 × 28 (Leiste 448 × 24, rechts und unten 4 px Schlagschatten): Gegenstück zur `Aussenwerte_Leiste_Elfenbein` für die Fußzeile kleiner Displays. Statisch, Werte als Label darüber, 14 px, Farbe `#2B2018`, rechtsbündig.
+
+| Feld | Bereich x | Wert endet bei x | Piktogramm |
+| --- | --- | --- | --- |
+| Quartal | 0 … 68 | 59 | Buchstabe Q |
+| Kalenderwoche | 68 … 136 | 127 | Buchstaben KW |
+| Tag im Jahr | 136 … 208 | 199 | Erde auf ihrer Bahn um die Sonne |
+| Datum | 208 … 364 | 355 | Kalenderblatt |
+| Uhrzeit | 364 … 448 | 439 | Uhr |
+
+- Erzeugt mit `tools/fusszeile.py`.
 
 ### Raumliste (`symbole/anzeigen/raumliste/`)
 
@@ -629,8 +643,8 @@ Drucktasten im Stil der Radios der 60er Jahre für kleine Displays (z. B. Loytec
 - `Radiotaste_Betriebsart_<NN>_<Betriebsart>_{normal,gedrueckt}`: 60 × 78, sechs Betriebsarten des Zeitprogramms, Nummern und Namen wie beim [Dropdown](#dropdown-symbolebedienungdropdown). Beschriftung „auto“, „bis abends“, „heute weg“, „WE weg“, „2 Tage“ (mit Koffer) und „Sommer“.
 - `Radiotaste_Leer_{normal,gedrueckt}`: ohne Piktogramm und Text, für eigene Beschriftung per Niagara-Label.
 - Rahmen mit goldenem Schriftzug wie der Gerätename am Radio:
-  - `Radiotaste_Rahmen_4_{Saftladen,Wallbox}`: 268 × 128, vier Tasten, `Radiotaste_Rahmen_4` ohne Schriftzug
-  - `Radiotaste_Rahmen_6_{Tagedieb,Zeitprogramm}`: 388 × 128, sechs Tasten in einer Reihe
+  - `Radiotaste_Rahmen_4_{Saftladen,Wallbox}`: 272 × 132 (Rahmen 268 × 128, rechts und unten 4 px Schlagschatten), vier Tasten, `Radiotaste_Rahmen_4` ohne Schriftzug
+  - `Radiotaste_Rahmen_6_{Tagedieb,Zeitprogramm}`: 392 × 132 (Rahmen 388 × 128, Schlagschatten wie oben), sechs Tasten in einer Reihe
 - Die Tasten liegen über dem Rahmen, die erste bei x = 14 und y = 36, jede weitere 60 px rechts. Sie stoßen lückenlos aneinander.
 - `Radio_Ueberschrift_{Uebersicht,Waermepumpe,Heizung,Pufferspeicher,PV_Anlage,PV_Vorhersage,Etagen}`: Überschrift im selben Stil, goldener Schriftzug mit kurzer Zierleiste (64 px), Hintergrund transparent. Einheitlich 42 px hoch mit gleicher Grundlinie, Breite nach Text, damit die Schrift mit `scale=fitRatio` bei gleicher Höhe überall gleich groß ist. Weitere Begriffe in der Liste `UEBERSCHRIFTEN` ergänzen.
 - Schriften (Google Fonts, als Pfad): Tasten Jost, Strichstärke 600 (SIL Open Font License), Schriftzüge Yellowtail (Apache License 2.0). Erzeugt mit `tools/radiotasten.py` (benötigt fonttools). Weitere Tasten in der Liste `TASTEN`, weitere Rahmenbreiten und Schriftzüge in `RAHMEN` ergänzen.

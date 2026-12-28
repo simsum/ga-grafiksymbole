@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="452" height="28" viewBox="0 0 452 28" role="img">
+  <title>Fußzeile: Quartal, Kalenderwoche, Tag im Jahr, Datum, Uhrzeit</title>
+  <defs><linearGradient id="k" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6F3EA"/><stop offset="1" stop-color="#DDD8CB"/></linearGradient></defs>
+  <rect x="2" y="3" width="447" height="23" rx="5" fill="#1E1A10" opacity=".09"/><rect x="1.5" y="2.5" width="448" height="24" rx="5.5" fill="#1E1A10" opacity=".09"/><rect x="1" y="2" width="449" height="25" rx="6" fill="#1E1A10" opacity=".09"/><rect x="0.5" y="1.5" width="450" height="26" rx="6.5" fill="#1E1A10" opacity=".09"/><rect x="0" y="1" width="451" height="27" rx="7" fill="#1E1A10" opacity=".09"/>
+  <rect x=".5" y=".5" width="447" height="23" rx="5" fill="url(#k)" stroke="#8E897C"/>
+  <g transform="translate(8 3)"><path d="M4,9 A5,4.7 0 1 0 14,9 A5,4.7 0 1 0 4,9 Z M10.4,10.8 L14.4,14.6" fill="none" stroke="#5A3A1C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <path d="M68,5 V19" stroke="#C08A2B" stroke-width="1.2"/>
+  <g transform="translate(76 3)"><path d="M1.2,4.5 V13.5 M6,4.5 L1.6,9.4 M3,8 L6.2,13.5 M8.4,4.5 L10.6,13.5 L12.8,6.5 L15,13.5 L17.2,4.5" fill="none" stroke="#5A3A1C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <path d="M136,5 V19" stroke="#C08A2B" stroke-width="1.2"/>
+  <g transform="translate(144 3)"><path d="M13.2,3.2 A7.2,7.2 0 1 0 16,7.2" fill="none" stroke="#5A3A1C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M6.2,9 A2.8,2.8 0 1 0 11.8,9 A2.8,2.8 0 1 0 6.2,9 Z M13.1,4.9 A1.9,1.9 0 1 0 16.9,4.9 A1.9,1.9 0 1 0 13.1,4.9 Z" fill="#5A3A1C"/></g>
+  <path d="M208,5 V19" stroke="#C08A2B" stroke-width="1.2"/>
+  <g transform="translate(216 3)"><path d="M2.5,4 H15.5 V15.8 H2.5 Z M5.8,1.8 V4 M12.2,1.8 V4" fill="none" stroke="#5A3A1C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5,4 H15.5 V7.6 H2.5 Z M9.6,10 H13 V13.4 H9.6 Z" fill="#5A3A1C"/></g>
+  <path d="M364,5 V19" stroke="#C08A2B" stroke-width="1.2"/>
+  <g transform="translate(372 3)"><path d="M1.8,9 A7.2,7.2 0 1 0 16.2,9 A7.2,7.2 0 1 0 1.8,9 Z M9,4.8 V9 L12,10.8" fill="none" stroke="#5A3A1C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

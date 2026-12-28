@@ -205,6 +205,13 @@ Beide 144 × 338, ohne Beschriftung, Tankkörper x = 2 … 142. Heizung 6 Zonen 
 Farben Heizung (oben → unten): `#D7302B`, `#E8642C`, `#F29A38`, `#F5C542`, `#8DB8E3`, `#3D79C6`.
 Farben Kälte (oben → unten): `#3A8C4E`, `#6DB07B`, `#A8D2B4`, `#7CA6DE`, `#2E6BC2`.
 
+### Schichtspeicher in 3D, Schichten auseinandergezogen (`Schichtspeicher_Schichten_{leer,halb,voll}`)
+
+- 128 × 234, im Stil der geöffneten Wärmepumpe: Deckel, vier getrennte Schichten und Fußplatte, ohne Anschlüsse und ohne Beschriftung.
+- Ladezustand über die Farbe: `_leer` blau, `_halb` oben rot und unten blau, `_voll` rot mit lauwarmer unterster Schicht. Alle gleich groß, per `image`-Binding austauschbar.
+- Statisch. Gedacht für kleine Displays (z. B. Loytec), die Temperaturen stehen als Labels daneben. Schichtmitte am Rand bei y = 49, 89, 129, 169.
+- Erzeugt mit `tools/schichtspeicher_3d.py`.
+
 ### Heizkessel mit Brenner (neutral)
 
 - Seitenansicht 240 × 143, Brenner links oder rechts. Flansch-Oberkante y = 5.
@@ -286,6 +293,13 @@ Bei `_stoerung` und `_abtau` zeigt auch das Standbild (ohne Animation) den Zusta
 
 Flanschfarben: VL `#D7302B`, RL `#F29A38`. Reversibles Gerät mit einem Kreis neutral benennen, z. B. `WP01-SEK` (siehe Anlagenkennzeichnung im Styleguide).
 
+#### Geöffnet, leicht in 3D (für kleine Displays)
+
+- `Waermepumpe_Luft_Wasser_geoeffnet_{aus,freigabe,an,stoerung,abtau}`: 189 × 189, schräg von vorn ohne Frontblende: Verdampfer (hellblau), davor der Lüfter, rechts der Verdichter.
+- Zustand über die Lüfterfläche: `_aus` neutral, `_freigabe` gelb, `_an` grün mit weißen Flügeln, `_stoerung` rot mit Warndreieck, `_abtau` blau mit Schneeflocke und Schmelzwassertropfen. Alle gleich groß, per `image`-Binding austauschbar.
+- Statisch und ohne Anschlüsse. Gedacht für kleine Displays (z. B. Loytec), die Werte stehen als Labels daneben. Bis etwa 50 px Breite erkennbar.
+- Erzeugt mit `tools/waermepumpe_geoeffnet.py`.
+
 ### Absperrklappe Wasser
 
 - Waagerecht: mit Antrieb 50 × 65, ohne Antrieb 50 × 30, Rohrachse y = 15 (`Absperrklappe[_ohneAntrieb]_waagerecht_<Stellung>`).
@@ -321,6 +335,13 @@ Mit angedeutetem Rollenzählwerk (fünf Rollen, letzte rot).
 - Stil `plastisch` mit hellem Rohrprofil-Streifen und Lichtschimmer, `flach` nur Farbverlauf und Konturen.
 - `_aus`: nicht aktiv, statisch. `_an_punkte`: drei helle Punkte kreisen ruhig (18 s). `_an_verlauf`: der Farbverlauf dreht sich langsam um den Ring (24 s). `_an_beides`: beides zusammen.
 - Hinweis: `_an_verlauf` und `_an_beides` drehen den Ring als Gruppe (`transform`), nicht per animiertem `gradientTransform` – das zeigt Niagara nicht an. Kältekreis `_an_beides` in Niagara geprüft.
+
+#### Heizkreis mit Heizkörper, leicht in 3D (für kleine Displays)
+
+- `Heizkreis_Heizkoerper_{aus,freigabe,an,stoerung}`: 160 × 234, im Stil der geöffneten Wärmepumpe. Oben der Heizkörper (Rot → Blau), darunter im Vorlauf Pumpe und Dreiwegemischer mit Stellantrieb, im Rücklauf der Wärmemengenzähler.
+- Zustand über die Pumpe: `_aus` neutral, `_freigabe` gelb, `_an` grün mit weißem Dreieck, `_stoerung` rot mit Warndreieck. Alle gleich groß, per `image`-Binding austauschbar.
+- Statisch. Gedacht für kleine Displays (z. B. Loytec), die Werte stehen als Labels daneben. Der Zustand bleibt bis etwa 64 px Höhe erkennbar.
+- Erzeugt mit `tools/heizkreis_heizkoerper.py`.
 
 ### Pumpe
 
@@ -361,6 +382,22 @@ Einzelne Flanschanschlüsse zum Anlegen an Geräte oder Leitungen, alle 24 × 24
 | `grau` | `#9A9A9A` | neutral |
 
 - Grauteile `#8C8C8C`, Kontur `#6B6B6B` (1 px), bei den Fun-Flanschen gleich. Erzeugt mit `tools/flansche.py`.
+
+## Elektro
+
+### Wallbox mit Elektroauto (`symbole/elektro/ladestationen/`)
+
+- `Wallbox_Elektroauto_{aus,freigabe,an,stoerung}`: 234 × 272, im Stil der geöffneten Wärmepumpe: Wallbox an der Wand, davor ein Elektroauto.
+- Zustand über die runde Fläche mit dem Blitz: `_aus` frei (neutral, Kabel hängt an der Wallbox), `_freigabe` verbunden und ladebereit (gelb), `_an` lädt (grün, Blitz weiß), `_stoerung` rot mit Warndreieck. Außer bei `_aus` steckt das Kabel im Auto. Alle gleich groß, per `image`-Binding austauschbar.
+- Statisch. Gedacht für kleine Displays (z. B. Loytec), Leistung und Energie stehen als Labels daneben.
+- Erzeugt mit `tools/wallbox.py`.
+
+### PV-Anlage auf dem Dach (`symbole/elektro/photovoltaik/PV_Anlage_Dach_{aus,an,stoerung}`)
+
+- 245 × 195, im Stil der geöffneten Wärmepumpe: Hausdach mit drei Modulen, Wechselrichter an der Wand, ohne Anschlüsse und ohne Beschriftung.
+- Zustand über Wechselrichter-Anzeige, Zellen und Sonne: `_aus` (keine Erzeugung) neutral mit dunklen Zellen, `_an` (Erzeugung) grün mit hellblauen Zellen und Sonne, `_stoerung` rot mit Warndreieck. Alle gleich groß, per `image`-Binding austauschbar.
+- Statisch. Gedacht für kleine Displays (z. B. Loytec), die Werte stehen als Labels daneben. Oben links bleibt ohne Sonne frei.
+- Erzeugt mit `tools/pv_anlage.py`.
 
 ## Anzeigen
 
@@ -485,6 +522,26 @@ Einzelne Flanschanschlüsse zum Anlegen an Geräte oder Leitungen, alle 24 × 24
 
 - Erzeugt mit `tools/raumliste.py`.
 
+### Türen und Fenster (`symbole/anzeigen/tueren_fenster/`)
+
+- Kleine Zustandssymbole für Türen und Fenster, gleiche Machart wie die Außenwerte: 16 × 16, dieselbe Zeichnung zusätzlich als 20 × 20 mit Zusatz `_20`. Statisch, ohne `clipPath`, ohne Animation. `auf` und `zu` einer Art sind gleich groß und liegen an derselben Stelle.
+- Dateien: `<Symbol>_{zu,auf}_{grau,flach,plastisch}[_20]`
+
+| Symbol | zu | auf |
+| --- | --- | --- |
+| `Haustuer` | Türblatt mit Fenster und Griff | Türblatt aufgeschwenkt, heller Durchgang |
+| `Schiebetuer` | zwei Glasflügel | ein Flügel hinter den anderen geschoben, heller Durchgang |
+| `Fenster` | zwei Flügel, Fensterbank | rechter Flügel nach innen gedreht |
+| `Dachfenster` | Klappfenster mit Griffleiste oben | oben angeschlagen, unten nach außen geklappt |
+
+| Stil | Aussehen |
+| --- | --- |
+| grau | nur graue Konturen `#808080` |
+| flach | Türblatt blau `#4AA8F0` (wie die Tür bei den Anwesenheits-Tasten), Glas hellblau, offener Durchgang hellgelb |
+| plastisch | wie flach, mit Verläufen |
+
+- Umschalten über `image`-Binding (Boolean: `true` = auf). Erzeugt mit `tools/tueren_fenster.py`.
+
 ## Bedienung
 
 ### Tableau (`symbole/bedienung/tableau/`)
@@ -501,6 +558,15 @@ Tasten und Wertfeld für Bedientableaus (Raumbedienung), hellgrau mit Schatten, 
 - `_normal`: Taste oben, hell. `_gedrueckt`: Taste dunkler und um 2 px nach unten versetzt (Schatten bleibt), Piktogramm dunkler. Beide Zustände gleich groß; Umschalten per `image`-Binding beim Drücken.
 - `_beschriftet`: zusätzlich mit Text (als Pfad), z. B. „20 %“, „AB“, „AUF“, „EIN“, „AUS“. `Leer` ohne Piktogramm und ohne beschriftete Variante.
 - Anwesenheit (nur `_beschriftet`, klein und groß): `BisAbendsWeg` (Sonnenuntergang), `HeuteWeg` (offene Tür mit Pfeil), `TageWeg` (Koffer), `WiederZuhause` (Haus mit Herz). `_gedrueckt` steht hier für „aktiv“: klein grau mit grüner Leiste unter dem Text, groß ganz hellgrün. Bei `TageWeg` steht die Zahl nicht im SVG, sondern in einem leeren weißen Feld für ein Niagara-Label: klein x 12, y 13, 44 × 22 (y 15 gedrückt), groß x 14, y 112, 40 × 26 (y 114 gedrückt). Erzeugt mit `tools/anwesenheit.py` (benötigt fonttools, Arial fett oder Liberation Sans Bold).
+- Betriebsarten-Dropdown: `Taste_Betriebsart_<NN>_<Betriebsart>_{normal,gedrueckt,kopf}`, 240 × 56, Piktogramm links in hellem Feld, Text einzeilig. `_gedrueckt` = ausgewählter Eintrag (hellgrün, 2 px tiefer), `_kopf` = geschlossenes Dropdown mit Trennstrich und Pfeil rechts. Betriebsarten siehe [Dropdown](#dropdown-symbolebedienungdropdown). Erzeugt mit `tools/betriebsarten.py`.
+
+### Dropdown (`symbole/bedienung/dropdown/`)
+
+Flache Einträge für Auswahllisten (z. B. Loytec-Display), 240 × 48: weiße Zeile mit grauem Rand, Piktogramm in einem Kreis links, Text Arial fett (als Pfad).
+
+- `Dropdown_Betriebsart_<NN>_<Betriebsart>_{normal,ausgewaehlt,kopf}`: `ausgewaehlt` blau (`#2C84DE`) mit weißer Schrift, `kopf` mit Trennstrich und blauem Pfeil rechts (geschlossenes Dropdown, zeigt die aktuelle Betriebsart).
+- Die Nummer gibt die Reihenfolge in der Auswahl vor, damit die Dateien sortiert in der richtigen Reihenfolge stehen: `01_Automatik` (A mit Kreispfeilen), `02_BisAbendsWeg` (Sonnenuntergang), `03_HeuteWeg` (offene Tür), `04_WochenendeWeg` (Text „WE weg“, Kalender mit markiertem Sa/So), `05_2TageWeg`, `06_5TageWeg`, `07_7TageWeg`, `08_14TageWeg` (Koffer mit Zahl), `09_Sommerbetrieb` (Text „Sommer“, Sonne und durchgestrichene Flamme). Die Zahl steht hier fest im SVG.
+- Dieselben Betriebsarten gibt es als Tableau-Zeile (`symbole/bedienung/tableau/Taste_Betriebsart_*`) und als Fun-Button (`symbole/fun/navigation/Fun_Button_Betriebsart_*`). Erzeugt mit `tools/betriebsarten.py` (benötigt fonttools).
 
 ## Fun
 
@@ -601,6 +667,7 @@ Unter `symbole/fun/navigation/`, 280 × 72, Cartoon-Stil passend zu den Fun-Symb
 - `Fun_Button_{Beleuchtung,Beleuchtung_Schuko,Schuko}_{normal,aktiv}`: Icons Glühbirne mit Gesicht und Lichtstrahlen, Schuko-Steckdose mit Gesicht (Steckerlöcher als Augen), bei `Beleuchtung_Schuko` beide verkleinert nebeneinander. Ebenfalls mit `tools/fun_buttons.py` erzeugt. „Beleuchtung + Schuko“ ist zweizeilig (2 × 25 px, Grundlinien 11,5 px über und 12 px unter der normalen), weil der Text einzeilig auf rund 22 px schrumpfen würde.
 - `Fun_Button_Zeitprogramm_{Aussenbeleuchtung,Weihnachtsbeleuchtung,Waermepumpe,Raeume,Teichpumpe}_{normal,aktiv}`: gleicher Aufbau, aber himmelblau (`normal` `#c8ebff` → `#71c6ff` → `#2f8fe0`, `aktiv` `#71b8ff` → `#2c84de` → `#1a5aa8` mit hellblauem Rand), damit sich Zeitprogramme von der normalen Navigation abheben. Zweizeilig „Zeitprogramm“ + Thema (Teichpumpe: „Teichpumpe / Blubber“). Icon: verkleinertes Motiv (Gartenlaterne, Tannenbaum mit Lichtern, Lüfter wie bei Wärmepumpe, Tür wie bei Räume, Teich mit Springbrunnen) mit Uhr rechts unten. Ebenfalls mit `tools/fun_buttons.py` erzeugt.
 - `Fun_Button_{BisAbendsWeg,HeuteWeg,TageWeg,WiederZuhause}_{normal,aktiv}`: Anwesenheits-Buttons im Blau der Zeitprogramm-Buttons, Icons wie bei den gleichnamigen Tableau-Tasten. Bei `TageWeg` ein leeres helles Feld vor dem Text (x 72, y 17, 50 × 38, `aktiv` + 3 px) für die Anzahl als Niagara-Label. Erzeugt mit `tools/anwesenheit.py`.
+- `Fun_Button_Betriebsart_<NN>_<Betriebsart>_{normal,aktiv,kopf}`: Betriebsarten-Dropdown im Blau der Zeitprogramm-Buttons (Betriebsarten und Nummern siehe [Dropdown](#dropdown-symbolebedienungdropdown)). `kopf` = geschlossenes Dropdown mit Pfeil im Kreis rechts, Text dafür schmaler (Mitte x 143, max. 136 px). Erzeugt mit `tools/betriebsarten.py`.
 - `Fun_Button_Leer_{normal,aktiv}`: ohne Icon und Text, für eigene Beschriftung per Niagara-Label.
 - `normal` gelb, `aktiv` orange mit hellem Rand und 3 px nach unten versetzt (gedrückt).
 - `Fun_Button_Welle_{fliesst,atmet,punkte,funken}`: 280 × 20, animierte Wellenlinie unter einem `normal`-Button als Alternative zu `aktiv`. `fliesst` und `atmet` verformen die Linie (SMIL `animate d`, im Browser geprüft, Workbench ungeprüft), `punkte` und `funken` bewegen nur Punkte.
@@ -609,8 +676,9 @@ Unter `symbole/fun/navigation/`, 280 × 72, Cartoon-Stil passend zu den Fun-Symb
 
 Unter `symbole/fun/schriftzuege/`, nur die Beschriftung im Stil der Fun-Buttons, ohne Knopf und Icon. Zum Beschriften von Anlagenteilen und Gebäudebereichen auf Fun-Seiten.
 
-- Anlagenteile: `Fun_Schriftzug_{Waermepumpe,Pufferspeicher,Gastherme,Heizkreis}`.
-- Gebäudebereiche: `Fun_Schriftzug_{Keller,Erdgeschoss,Obergeschoss,Dachgeschoss,Spitzboden,Heizungsraum,Garage}`.
+- Anlagenteile: `Fun_Schriftzug_{Waermepumpe,Pufferspeicher,Gastherme,Heizkreis,Heizung,PV_Anlage}`.
+- Seiten/Themen: `Fun_Schriftzug_{PV_Vorhersage,Allgemein}`.
+- Gebäudebereiche: `Fun_Schriftzug_{Keller,Erdgeschoss,Obergeschoss,Dachgeschoss,Dachboden,Spitzboden,Heizungsraum,Garage}`.
 - Außenbereiche: `Fun_Schriftzug_{Garten,Terrasse,Gartenhaus,Eingang}`.
 - Alle: Chewy 38 px wie auf den Buttons, helle Füllung `#fffbe6` mit 5 px brauner Kontur `#2b1600`, als Pfade (kein `<text>`). Hintergrund transparent.
 - Einheitlich 48 px hoch mit gleicher Grundlinie, Breite nach Text (z. B. Keller 97, Wärmepumpe 206, Pufferspeicher 232), damit die Schrift mit `scale=fitRatio` bei gleicher Höhe überall gleich groß ist.

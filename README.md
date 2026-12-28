@@ -30,11 +30,14 @@ symbole/                 nur SVG-Dateien, immer in symbole/<Fachbereich>/<Gruppe
   hydraulik/
     armaturen/           Absperrklappe, Energieventil, Endlagen
     pumpen/              Pumpen in vier Richtungen und vier Zuständen
-    erzeuger/            Kessel, Gastherme, Brenner (Flamme, Rauch, je auch leer), Wärmepumpe, Mehrleitermaschine
-    speicher/            Pufferspeicher, Schichtspeicher
+    erzeuger/            Kessel, Gastherme, Brenner (Flamme, Rauch, je auch leer), Wärmepumpe (auch geöffnet in 3D für kleine Displays), Mehrleitermaschine
+    speicher/            Pufferspeicher, Schichtspeicher (auch in 3D mit getrennten Schichten für kleine Displays)
     zaehler/             Wärme-, Kälte-, Wasser-, Gas- und Elektrozähler, auch mit Messrad oder Ultraschall
-    kreise/              Heiz- und Kältekreis (Ring), plastisch und flach, statisch und animiert
+    kreise/              Heiz- und Kältekreis (Ring), plastisch und flach, statisch und animiert; Heizkreis mit Heizkörper in 3D für kleine Displays
     anschluesse/         Einzelne Flanschanschlüsse: Geräteflansch (6 Farben, 4 Richtungen), Flanschplatte, Flanschpaar
+  elektro/
+    ladestationen/       Wallbox mit Elektroauto in 3D für kleine Displays (frei, verbunden, lädt, Störung)
+    photovoltaik/        PV-Anlage auf dem Dach mit Wechselrichter, in 3D für kleine Displays (keine Erzeugung, Erzeugung, Störung)
   anzeigen/
     led/                 LEDs rund und eckig, statisch und animiert
     schalter/            Reparaturschalter (Ein, Aus)
@@ -46,16 +49,18 @@ symbole/                 nur SVG-Dateien, immer in symbole/<Fachbereich>/<Gruppe
     aussenwerte/         Thermometer und Tropfen vor Außentemperatur und -feuchte (grau, flach, plastisch, zustandsabhängig)
     raumliste/           Spaltenköpfe für Raumlisten: Raumtemperatur, Ventil, Lüfter, Sollwert (16 × 16 und 20 × 20)
     ruecklaufbegrenzung/ Rücklaufbegrenzung aktiv: Rücklauffühler (35 × 20, 4 Lagen) und Ventilhub-Badge (20 × 20), je aus/aktiv, Badge auch leer
+    tueren_fenster/      Haustür, Schiebetür, Fenster, Dachfenster je auf/zu, 16 × 16 und 20 × 20 (grau, flach, plastisch)
   fun/                   Verspielte Cartoon-Symbole, animiert, Gruppen wie in der Hauptstruktur
     anzeigen/            Außentemperatur, -feuchte, CO₂; Tageszeit, Sonnenauf-/-untergang, Wochenende, Sommer-/Winterzeit, Jahreszeit, Kalenderwoche, Erdbahn, Silvester
     hydraulik/pumpen/    Fun-Pumpen
     hydraulik/speicher/  Fun-Pufferspeicher
     hydraulik/anschluesse/  Fun-Flansche, undicht (tropfen)
     hydraulik/erzeuger/  Fun-Wärmepumpe mit Gesicht im Lüfter (aus, Betrieb, Störung, Abtauen), Fun-Gastherme (auch Freigabe mit Zündvorgang), Fun-Ölwannenheizung (Anbau unter die Wärmepumpe)
-    navigation/          Navigationsbuttons 280 × 72 (normal/aktiv), Zeitprogramm- und Anwesenheits-Buttons in Blau, Monatsleiste
-    schriftzuege/        Reine Schriftzüge im Stil der Buttons (Anlagenteile, Geschosse, Außenbereiche)
+    navigation/          Navigationsbuttons 280 × 72 (normal/aktiv), Zeitprogramm-, Anwesenheits- und Betriebsarten-Buttons in Blau, Monatsleiste
+    schriftzuege/        Reine Schriftzüge im Stil der Buttons (Anlagenteile, Themen, Geschosse, Außenbereiche)
   bedienung/
-    tableau/             Tasten (Dimmen, Jalousie, Licht, Multimedia, Anwesenheit, leer) und Wertfeld für Bedientableaus
+    dropdown/            Flache Dropdown-Einträge 240 × 48 (Betriebsarten: normal, ausgewählt, Kopf mit Pfeil)
+    tableau/             Tasten (Dimmen, Jalousie, Licht, Multimedia, Anwesenheit, Betriebsarten, leer) und Wertfeld für Bedientableaus
   topologie/
     automation/          Controller, I/O-Module, GLT-Leitrechner
     netzwerk/            Ethernet-Switches
@@ -74,10 +79,15 @@ tools/
   reparaturschalter.py   Erzeugt den Reparaturschalter unter symbole/anzeigen/schalter/
   zaehler_messrad_ultraschall.py  Erzeugt die Zähler mit Messrad und Ultraschall unter symbole/hydraulik/zaehler/
   heiz_kaeltekreis.py    Erzeugt Heiz- und Kältekreis unter symbole/hydraulik/kreise/
+  heizkreis_heizkoerper.py  Erzeugt den Heizkreis mit Heizkörper (leicht 3D, statisch, vier Zustände) unter symbole/hydraulik/kreise/
   rauch.py               Erzeugt den Brennerrauch unter symbole/hydraulik/erzeuger/ (animiert, statisch, leer)
   flamme.py              Erzeugt die Brennerflammen unter symbole/hydraulik/erzeuger/ (animiert + statisch)
   fun_pumpe.py           Erzeugt die Fun-Pumpen unter symbole/fun/hydraulik/pumpen/ (baut auf pumpe.py auf)
   waermepumpe.py         Erzeugt die Wärmepumpen-Symbole unter symbole/hydraulik/erzeuger/
+  waermepumpe_geoeffnet.py  Erzeugt die geöffnete Wärmepumpe (leicht 3D, statisch, ohne Anschlüsse, fünf Zustände) unter symbole/hydraulik/erzeuger/
+  schichtspeicher_3d.py  Erzeugt den Schichtspeicher mit getrennten Schichten (leicht 3D, statisch, drei Ladezustände) unter symbole/hydraulik/speicher/
+  wallbox.py             Erzeugt die Wallbox mit Elektroauto (leicht 3D, statisch, vier Zustände) unter symbole/elektro/ladestationen/
+  pv_anlage.py           Erzeugt die PV-Anlage auf dem Dach (leicht 3D, statisch, drei Zustände) unter symbole/elektro/photovoltaik/
   gastherme.py           Erzeugt die Gastherme (Vorderansicht und Schnitt) unter symbole/hydraulik/erzeuger/
   klappen.py             Erzeugt die Klappensymbole unter symbole/lueftung/klappen/
   wrg_rotation.py        Erzeugt die Rotationswärmetauscher unter symbole/lueftung/wrg/
@@ -96,6 +106,7 @@ tools/
   aussenwerte.py         Erzeugt die Außenwert-Symbole unter symbole/anzeigen/aussenwerte/
   raumliste.py           Erzeugt die Spaltenkopf-Symbole für Raumlisten unter symbole/anzeigen/raumliste/
   ruecklaufbegrenzung.py Erzeugt die Anzeigen zur Rücklaufbegrenzung unter symbole/anzeigen/ruecklaufbegrenzung/
+  tueren_fenster.py      Erzeugt die Tür- und Fenstersymbole unter symbole/anzeigen/tueren_fenster/
   zustandsfarben.py      Einheitliche Zustandsfarben (aus, Freigabe, Betrieb, Störung) für alle Erzeuger
   fun_waermepumpe.py     Erzeugt die Fun-Wärmepumpe unter symbole/fun/hydraulik/erzeuger/ (baut auf waermepumpe.py auf)
   fun_gastherme.py       Erzeugt die Fun-Gastherme unter symbole/fun/hydraulik/erzeuger/ (baut auf gastherme.py auf)
@@ -108,6 +119,7 @@ tools/
   bereiche.py            Erzeugt Trennlinien, Bereichsflächen und Seitenhintergrund unter symbole/allgemein/bereiche/
   kopfzeilen.py          Erzeugt Kopfzeilen und Außenwert-Felder unter symbole/allgemein/kopfzeilen/
   anwesenheit.py         Erzeugt die Anwesenheits-Tasten (Tableau klein/groß) und Fun-Buttons (blau)
+  betriebsarten.py       Erzeugt die Betriebsarten-Dropdowns (Tableau, Fun-Button blau, flach)
   uebersichten.py        Erzeugt die Übersichtsgrafiken in docs/uebersicht/ aus den SVGs (ohne Zusatzpakete)
 ```
 
@@ -197,6 +209,14 @@ Raster für Displays, die nur seitenverhältnistreu skalieren (z. B. LOYTEC): [F
 **Anschlüsse** (`anschluesse`)
 ![Anschlüsse](docs/uebersicht/Uebersicht_hydraulik_anschluesse.svg)
 
+### Elektro – `symbole/elektro`
+
+**Ladestationen** (`ladestationen`)
+![Ladestationen](docs/uebersicht/Uebersicht_elektro_ladestationen.svg)
+
+**Photovoltaik** (`photovoltaik`)
+![Photovoltaik](docs/uebersicht/Uebersicht_elektro_photovoltaik.svg)
+
 ### Anzeigen – `symbole/anzeigen`
 
 **Schalter** (`schalter`)
@@ -250,6 +270,9 @@ Raster für Displays, die nur seitenverhältnistreu skalieren (z. B. LOYTEC): [F
 ![Fun-Schriftzüge](docs/uebersicht/Uebersicht_fun_schriftzuege.svg)
 
 ### Bedienung – `symbole/bedienung`
+
+**Dropdown** (`dropdown`)
+![Dropdown](docs/uebersicht/Uebersicht_bedienung_dropdown.svg)
 
 **Tableau** (`tableau`)
 ![Tableau](docs/uebersicht/Uebersicht_bedienung_tableau.svg)

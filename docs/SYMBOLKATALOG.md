@@ -711,7 +711,7 @@ Unter `symbole/fun/navigation/`, 280 × 72, Cartoon-Stil passend zu den Fun-Symb
 
 Unter `symbole/fun/schriftzuege/`, nur die Beschriftung im Stil der Fun-Buttons, ohne Knopf und Icon. Zum Beschriften von Anlagenteilen und Gebäudebereichen auf Fun-Seiten.
 
-- Anlagenteile: `Fun_Schriftzug_{Waermepumpe,Pufferspeicher,Gastherme,Heizkreis,Heizung,PV_Anlage}`.
+- Anlagenteile: `Fun_Schriftzug_{Waermepumpe,Pufferspeicher,Gastherme,Heizkreis,Heizung,PV_Anlage,Wallbox}`.
 - Seiten/Themen: `Fun_Schriftzug_{PV_Vorhersage,Allgemein}`.
 - Gebäudebereiche: `Fun_Schriftzug_{Keller,Erdgeschoss,Obergeschoss,Dachgeschoss,Dachboden,Spitzboden,Heizungsraum,Garage}`.
 - Außenbereiche: `Fun_Schriftzug_{Garten,Terrasse,Gartenhaus,Eingang}`.

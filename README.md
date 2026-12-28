@@ -63,7 +63,7 @@ symbole/                 nur SVG-Dateien, immer in symbole/<Fachbereich>/<Gruppe
     schriftzuege/        Reine Schriftzüge im Stil der Buttons (Anlagenteile, Themen, Geschosse, Außenbereiche)
   bedienung/
     dropdown/            Flache Dropdown-Einträge 240 × 48 (Betriebsarten: normal, ausgewählt, Kopf mit Pfeil)
-    radiotasten/         Drucktasten wie an Radios der 60er Jahre 60 × 78 (Wallbox, Betriebsarten des Zeitprogramms, leer; normal/gedrückt) mit beschrifteten Rahmen
+    radiotasten/         Drucktasten wie an Radios der 60er Jahre 60 × 78 (Wallbox, Betriebsarten des Zeitprogramms, leer; normal/gedrückt) mit beschrifteten Rahmen, Überschriften im selben Stil
     tableau/             Tasten (Dimmen, Jalousie, Licht, Multimedia, Anwesenheit, Betriebsarten, leer) und Wertfeld für Bedientableaus
   topologie/
     automation/          Controller, I/O-Module, GLT-Leitrechner

@@ -8,8 +8,11 @@ unter symbole/bedienung/radiotasten/:
 - Radiotaste_Betriebsart_<NN>_<Betriebsart>_{normal,gedrueckt}.svg, 60 × 78
   Dieselbe Ausführung für sechs Betriebsarten des Zeitprogramms, Nummern und Namen wie in tools/betriebsarten.py.
 - Radiotaste_Leer_{normal,gedrueckt}.svg: ohne Piktogramm und Text, für ein Niagara-Label.
-- Radiotaste_Rahmen_{4,6}[_<Schriftzug>].svg: heller Rahmen um vier Tasten (268 × 128), oder sechs
-  Tasten (388 × 128) in einer Reihe, erste Taste bei x 14 / y 36. Im Kopf der Schriftzug als goldenes Emblem wie der Gerätename am Radio, ohne Zusatz leer.
+- Radiotaste_Rahmen_{4,6}[_<Schriftzug>].svg: heller Rahmen um vier (268 × 128) oder sechs Tasten (388 × 128)
+  in einer Reihe, erste Taste bei x 14 / y 36. Im Kopf der Schriftzug als goldenes Emblem wie der
+  Gerätename am Radio, ohne Zusatz leer.
+- Radio_Ueberschrift_<Thema>[_Schild].svg, 388 × 42: Überschrift im selben Stil, Schriftzug mit Zierleiste.
+  Hintergrund transparent, mit Zusatz _Schild auf heller Fläche wie der Rahmen.
 
 Jede Taste bringt ihren Teil des dunklen Schachts mit, die Tasten werden daher lückenlos aneinandergereiht.
 
@@ -41,6 +44,10 @@ B, H = 90, 117          # Zeichenraster einer Taste, wird auf die Kachel verklei
 RAND, KOPF = 14, 36     # Rahmen seitlich und unten, Kopf mit Schriftzug
 # (Tasten je Reihe, Reihen, Schriftzug)
 RAHMEN = [(4, 1, ""), (4, 1, "Wallbox"), (4, 1, "Saftladen"), (6, 1, "Zeitprogramm"), (6, 1, "Tagedieb")]
+# (Dateiname, Schriftzug)
+UEBERSCHRIFTEN = [("Uebersicht", "Übersicht"), ("Waermepumpe", "Wärmepumpe"), ("Heizung", "Heizung"),
+                  ("Pufferspeicher", "Pufferspeicher"), ("PV_Anlage", "PV-Anlage")]
+UEBERSCHRIFT_B, UEBERSCHRIFT_H = 388, 42    # so breit wie der Rahmen für sechs Tasten
 SCHRIFTGROESSE = 21
 SCHRIFTGROESSE_BETRIEBSART = 18    # längere Texte, werden bei Bedarf weiter verkleinert
 GRAVUR, GRAVUR_LICHT = "#22262A", "#FFFFFF"
@@ -142,14 +149,14 @@ def taste(font: TTFont, name: str, beschriftung: str, gedrueckt: bool, groesse: 
                [f'<g transform="scale({KACHEL_B / B:.5f})">'] + ["  " + z for z in s] + ["</g>"])
 
 
-def emblem(font: TTFont, schriftzug: str, breite: int) -> tuple[str, list[str]]:
-    """Schriftzug als goldenes Metall-Emblem links im Kopf, dahinter eine Zierleiste bis zum Rand."""
+def emblem(font: TTFont, schriftzug: str, breite: int, y: float = 23) -> tuple[str, list[str]]:
+    """Schriftzug als goldenes Metall-Emblem links (Grundlinie y), dahinter eine Zierleiste bis zum Rand."""
     d = verlauf("e", (0, "#FFE9A6"), (.45, "#D9A233"), (1, "#8F5F12"))
-    pfad = text(font, schriftzug, 27, RAND + 1, 23, "links")
+    pfad = text(font, schriftzug, 27, RAND + 1, y, "links")
     upm, cmap, hmtx = font["head"].unitsPerEm, font.getBestCmap(), font["hmtx"]
     ende = RAND + 1 + sum(hmtx[cmap[ord(c)]][0] for c in schriftzug) * 27 / upm
-    s = [f'<path d="M{ende + 9:.1f},17 H{breite - RAND}" stroke="#4A2C14" stroke-width="3.6" stroke-linecap="round"/>',
-         f'<path d="M{ende + 9:.1f},16.7 H{breite - RAND}" stroke="#E3B24A" stroke-width="1.8" stroke-linecap="round"/>',
+    s = [f'<path d="M{ende + 9:.1f},{y - 6} H{breite - RAND}" stroke="#4A2C14" stroke-width="3.6" stroke-linecap="round"/>',
+         f'<path d="M{ende + 9:.1f},{y - 6.3:.1f} H{breite - RAND}" stroke="#E3B24A" stroke-width="1.8" stroke-linecap="round"/>',
          f'<path d="{pfad}" fill="#3A200C" stroke="#3A200C" stroke-width="2.6" stroke-linejoin="round"/>',
          f'<path d="{pfad}" fill="url(#e)"/>']
     return d, s
@@ -167,6 +174,15 @@ def rahmen(spalten: int, reihen: int = 1, schriftzug: str = "", font: TTFont | N
         d, s = d + d2, s + s2
     titel = f"Rahmen für {spalten * reihen} Radiotasten" + (f", Schriftzug {schriftzug}" if schriftzug else "")
     return svg(b, h, titel, d, s)
+
+
+def ueberschrift(schriftzug: str, font: TTFont, schild: bool) -> str:
+    b, h = UEBERSCHRIFT_B, UEBERSCHRIFT_H
+    d, s = emblem(font, schriftzug, b, 29)
+    if schild:
+        d = verlauf("k", (0, "#F4F1E8"), (1, "#CFCABD")) + d
+        s.insert(0, f'<rect x=".6" y=".6" width="{b - 1.2}" height="{h - 1.2}" rx="8" fill="url(#k)" stroke="#8E897C" stroke-width="1.2"/>')
+    return svg(b, h, f"Überschrift {schriftzug}", d, s)
 
 
 def main() -> None:
@@ -187,6 +203,10 @@ def main() -> None:
         zusatz = "_" + schriftzug.replace(" ", "_") if schriftzug else ""
         (ZIEL / f"Radiotaste_Rahmen_{anordnung}{zusatz}.svg").write_text(
             rahmen(spalten, reihen, schriftzug, yellowtail), encoding="utf-8", newline="\n")
+    for name, schriftzug in UEBERSCHRIFTEN:
+        for schild in (False, True):
+            (ZIEL / f"Radio_Ueberschrift_{name}{'_Schild' if schild else ''}.svg").write_text(
+                ueberschrift(schriftzug, yellowtail, schild), encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":

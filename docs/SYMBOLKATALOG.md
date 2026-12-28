@@ -614,7 +614,8 @@ Drucktasten im Stil der Radios der 60er Jahre für kleine Displays (z. B. Loytec
   - `Radiotaste_Rahmen_4_{Saftladen,Wallbox}`: 268 × 128, vier Tasten, `Radiotaste_Rahmen_4` ohne Schriftzug
   - `Radiotaste_Rahmen_6_{Tagedieb,Zeitprogramm}`: 388 × 128, sechs Tasten in einer Reihe
 - Die Tasten liegen über dem Rahmen, die erste bei x = 14 und y = 36, jede weitere 60 px rechts. Sie stoßen lückenlos aneinander.
-- Schriften (Google Fonts, als Pfad): Tasten Jost, Strichstärke 600 (SIL Open Font License), Schriftzug Yellowtail (Apache License 2.0). Erzeugt mit `tools/radiotasten.py` (benötigt fonttools). Weitere Tasten in der Liste `TASTEN`, weitere Rahmenbreiten und Schriftzüge in `RAHMEN` ergänzen.
+- `Radio_Ueberschrift_{Uebersicht,Waermepumpe,Heizung,Pufferspeicher,PV_Anlage}`: 388 × 42, Überschrift im selben Stil, goldener Schriftzug mit Zierleiste, Hintergrund transparent. Mit Zusatz `_Schild` auf heller Fläche wie der Rahmen. Gleich breit wie der Rahmen für sechs Tasten, gleiche Grundlinie bei allen. Weitere Begriffe in der Liste `UEBERSCHRIFTEN` ergänzen.
+- Schriften (Google Fonts, als Pfad): Tasten Jost, Strichstärke 600 (SIL Open Font License), Schriftzüge Yellowtail (Apache License 2.0). Erzeugt mit `tools/radiotasten.py` (benötigt fonttools). Weitere Tasten in der Liste `TASTEN`, weitere Rahmenbreiten und Schriftzüge in `RAHMEN` ergänzen.
 
 ## Fun
 

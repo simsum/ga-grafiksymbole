@@ -51,6 +51,7 @@ SCHRIFTZUEGE = [
     ("Heizung", "Heizung"),
     ("PV_Anlage", "PV Anlage"),
     ("Dachboden", "Dachboden"),
+    ("Wallbox", "Wallbox"),
 ]
 
 

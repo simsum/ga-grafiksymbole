@@ -603,6 +603,20 @@ Flache Einträge für Auswahllisten (z. B. Loytec-Display), 240 × 48: weiße Ze
 - Die Nummer gibt die Reihenfolge in der Auswahl vor, damit die Dateien sortiert in der richtigen Reihenfolge stehen: `01_Automatik` (A mit Kreispfeilen), `02_BisAbendsWeg` (Sonnenuntergang), `03_HeuteWeg` (offene Tür), `04_WochenendeWeg` (Text „WE weg“, Kalender mit markiertem Sa/So), `05_2TageWeg`, `06_5TageWeg`, `07_7TageWeg`, `08_14TageWeg` (Koffer mit Zahl), `09_Sommerbetrieb` (Text „Sommer“, Sonne und durchgestrichene Flamme). Die Zahl steht hier fest im SVG.
 - Dieselben Betriebsarten gibt es als Tableau-Zeile (`symbole/bedienung/tableau/Taste_Betriebsart_*`) und als Fun-Button (`symbole/fun/navigation/Fun_Button_Betriebsart_*`). Erzeugt mit `tools/betriebsarten.py` (benötigt fonttools).
 
+### Radiotasten (`symbole/bedienung/radiotasten/`)
+
+Drucktasten im Stil der Radios der 60er Jahre für kleine Displays (z. B. Loytec), gebürstetes Metall, statisch.
+
+- `Radiotaste_{Aus,PV,MinPV,Jetzt}_{normal,gedrueckt}`: 60 × 78, Lademodus der Wallbox, Beschriftung „aus“, „PV“, „min.PV“, „jetzt“ mit Piktogramm. `_gedrueckt` (= aktiv): Taste sitzt tiefer, der Streifen oben leuchtet grün. Beide gleich groß, per `image`-Binding austauschbar.
+- `Radiotaste_Betriebsart_<NN>_<Betriebsart>_{normal,gedrueckt}`: 60 × 78, sechs Betriebsarten des Zeitprogramms, Nummern und Namen wie beim [Dropdown](#dropdown-symbolebedienungdropdown). Beschriftung „auto“, „bis abends“, „heute weg“, „WE weg“, „2 Tage“ (mit Koffer) und „Sommer“.
+- `Radiotaste_Leer_{normal,gedrueckt}`: ohne Piktogramm und Text, für eigene Beschriftung per Niagara-Label.
+- Rahmen mit goldenem Schriftzug wie der Gerätename am Radio:
+  - `Radiotaste_Rahmen_4_{Saftladen,Wallbox}`: 268 × 128, vier Tasten, `Radiotaste_Rahmen_4` ohne Schriftzug
+  - `Radiotaste_Rahmen_6_{Tagedieb,Zeitprogramm}`: 388 × 128, sechs Tasten in einer Reihe
+- Die Tasten liegen über dem Rahmen, die erste bei x = 14 und y = 36, jede weitere 60 px rechts. Sie stoßen lückenlos aneinander.
+- `Radio_Ueberschrift_{Uebersicht,Waermepumpe,Heizung,Pufferspeicher,PV_Anlage,PV_Vorhersage}`: Überschrift im selben Stil, goldener Schriftzug mit kurzer Zierleiste (64 px), Hintergrund transparent. Einheitlich 42 px hoch mit gleicher Grundlinie, Breite nach Text, damit die Schrift mit `scale=fitRatio` bei gleicher Höhe überall gleich groß ist. Weitere Begriffe in der Liste `UEBERSCHRIFTEN` ergänzen.
+- Schriften (Google Fonts, als Pfad): Tasten Jost, Strichstärke 600 (SIL Open Font License), Schriftzüge Yellowtail (Apache License 2.0). Erzeugt mit `tools/radiotasten.py` (benötigt fonttools). Weitere Tasten in der Liste `TASTEN`, weitere Rahmenbreiten und Schriftzüge in `RAHMEN` ergänzen.
+
 ## Fun
 
 Verspielte Cartoon-Symbole unter `symbole/fun/` (Gruppen wie in der Hauptstruktur: `anzeigen/`, `hydraulik/pumpen/`, `hydraulik/speicher/`, `navigation/`), 48 × 48, dunkelbraune Kontur `#3B2412`, animiert per SMIL. Zum Danebenstellen von Messwerten.

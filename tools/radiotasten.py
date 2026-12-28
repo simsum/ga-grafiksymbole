@@ -5,9 +5,11 @@ unter symbole/bedienung/radiotasten/:
 - Radiotaste_{Aus,PV,MinPV,Jetzt}_{normal,gedrueckt}.svg, 60 × 78
   Piktogramm und Text als Gravur. `gedrueckt` (= aktiv): Taste sitzt tiefer im Schacht, die
   Vorderkante taucht ab, der Streifen oben leuchtet grün.
+- Radiotaste_Betriebsart_<NN>_<Betriebsart>_{normal,gedrueckt}.svg, 60 × 78
+  Dieselbe Ausführung für die Betriebsarten des Zeitprogramms, Nummern und Namen wie in tools/betriebsarten.py.
 - Radiotaste_Leer_{normal,gedrueckt}.svg: ohne Piktogramm und Text, für ein Niagara-Label.
-- Radiotaste_Rahmen_4[_<Schriftzug>].svg, 268 × 128: heller Rahmen um vier Tasten, erste Taste bei
-  x 14 / y 36. Im Kopf der Schriftzug als goldenes Emblem wie der Gerätename am Radio, ohne Zusatz leer.
+- Radiotaste_Rahmen_{4,9,3x3}[_<Schriftzug>].svg: heller Rahmen um vier Tasten (268 × 128), neun Tasten in
+  einer Reihe (568 × 128) oder drei Reihen zu je drei Tasten (208 × 284), erste Taste bei x 14 / y 36. Im Kopf der Schriftzug als goldenes Emblem wie der Gerätename am Radio, ohne Zusatz leer.
 
 Jede Taste bringt ihren Teil des dunklen Schachts mit, die Tasten werden daher lückenlos aneinandergereiht.
 
@@ -37,14 +39,20 @@ YELLOWTAIL = SCHRIFTEN / "Yellowtail-Regular.ttf"
 KACHEL_B, KACHEL_H = 60, 78     # Kachel einer Taste im SVG
 B, H = 90, 117          # Zeichenraster einer Taste, wird auf die Kachel verkleinert
 RAND, KOPF = 14, 36     # Rahmen seitlich und unten, Kopf mit Schriftzug
-RAHMEN = [(4, ""), (4, "Wallbox")]    # (Anzahl Tasten, Schriftzug)
+# (Tasten je Reihe, Reihen, Schriftzug)
+RAHMEN = [(4, 1, ""), (4, 1, "Wallbox"), (4, 1, "Saftladen"), (9, 1, "Zeitprogramm"), (3, 3, "Zeitprogramm")]
 SCHRIFTGROESSE = 21
+SCHRIFTGROESSE_BETRIEBSART = 18    # längere Texte, werden bei Bedarf weiter verkleinert
 GRAVUR, GRAVUR_LICHT = "#22262A", "#FFFFFF"
 
 # (Dateiname, Beschriftung)
 TASTEN = [("Aus", "aus"), ("PV", "PV"), ("MinPV", "min.PV"), ("Jetzt", "jetzt"), ("Leer", "")]
+BETRIEBSARTEN = [("01_Automatik", "auto"), ("02_BisAbendsWeg", "bis abends"), ("03_HeuteWeg", "heute weg"),
+                 ("04_WochenendeWeg", "WE weg"), ("05_2TageWeg", "2 Tage"), ("06_5TageWeg", "5 Tage"),
+                 ("07_7TageWeg", "7 Tage"), ("08_14TageWeg", "14 Tage"), ("09_Sommerbetrieb", "Sommer")]
 
 # Piktogramme als Linien im Feld 40 × 40
+KOFFER = "M5,13 H35 V34 H5 Z M14,13 V6 H26 V13 M12,13 V34 M28,13 V34"
 PIKTOGRAMME = {
     # Ein/Aus-Zeichen
     "Aus": "M20,5 V19 M12.5,9.5 A13.5,13.5 0 1 0 27.5,9.5",
@@ -55,6 +63,20 @@ PIKTOGRAMME = {
     "MinPV": "M10,19 H35 L38,36 H5 Z M21.5,19 V36 M7.7,27.5 H36.5 M24,1.5 L18,8.5 H26 L20,15",
     # großer Blitz
     "Jetzt": "M23,3 L8,23 H19 L16,37 L32,16 H21 Z",
+    # A mit Kreispfeilen
+    "01_Automatik": "M6,17 A14.5,14.5 0 0 1 32,12 M34,23 A14.5,14.5 0 0 1 8,28 M33,5 V13 H25 M7,35 V27 H15 "
+                    "M15,26 L20,13.5 L25,26 M16.8,22 H23.2",
+    # Sonnenuntergang
+    "02_BisAbendsWeg": "M4,28 H36 M10,34 H30 M10,28 A10,10 0 0 1 30,28 M20,4 V13 M16,9.5 L20,13.5 L24,9.5 "
+                       "M5,18 L8.5,20 M35,18 L31.5,20",
+    # offene Tür mit Pfeil nach draußen
+    "03_HeuteWeg": "M20,35 H7 V5 H24 V12 M24,28 V35 H20 M7,5 L16,9 V38 L7,35 M20,20 H36 M31,15 L36,20 L31,25",
+    # Kalender mit markiertem Wochenende
+    "04_WochenendeWeg": "M5,9 H35 V35 H5 Z M5,16 H35 M12,5 V11 M28,5 V11 M21,21 H30 V29 H21 Z M11,22 V22.1 M11,29 V29.1",
+    "05_2TageWeg": KOFFER, "06_5TageWeg": KOFFER, "07_7TageWeg": KOFFER, "08_14TageWeg": KOFFER,
+    # Sonne
+    "09_Sommerbetrieb": "M13,20 A7,7 0 0 1 27,20 A7,7 0 0 1 13,20 Z M20,4 V8 M20,32 V36 M4,20 H8 M32,20 H36 "
+                        "M8.7,8.7 L11.5,11.5 M28.5,28.5 L31.3,31.3 M31.3,8.7 L28.5,11.5 M11.5,28.5 L8.7,31.3",
 }
 
 
@@ -73,7 +95,8 @@ def _stufen(stufen) -> str:
                    for o, c, *a in stufen)
 
 
-def gravur(font: TTFont, name: str, beschriftung: str, y_piktogramm: float, y_text: float) -> list[str]:
+def gravur(font: TTFont, name: str, beschriftung: str, groesse: float,
+           y_piktogramm: float, y_text: float) -> list[str]:
     """Piktogramm und Text, darunter 1 px versetzt die helle Kante der Gravur."""
     s = []
     for farbe, dy in ((GRAVUR_LICHT, 1), (GRAVUR, 0)):
@@ -81,7 +104,7 @@ def gravur(font: TTFont, name: str, beschriftung: str, y_piktogramm: float, y_te
             s.append(f'<path transform="translate({B // 2 - 20} {y_piktogramm + dy})" d="{PIKTOGRAMME[name]}" fill="none" '
                      f'stroke="{farbe}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>')
         if beschriftung:
-            s.append(f'<path d="{text(font, beschriftung, SCHRIFTGROESSE, B / 2, y_text + dy, breite_max=B - 17)}" fill="{farbe}"/>')
+            s.append(f'<path d="{text(font, beschriftung, groesse, B / 2, y_text + dy, breite_max=B - 17)}" fill="{farbe}"/>')
     return s
 
 
@@ -90,7 +113,7 @@ def svg(breite: int, hoehe: int, titel: str, defs: str, s: list[str]) -> str:
             f'  <title id="title">{titel}</title>\n  <defs>{defs}</defs>\n  ' + "\n  ".join(s) + "\n</svg>\n")
 
 
-def taste(font: TTFont, name: str, beschriftung: str, gedrueckt: bool) -> str:
+def taste(font: TTFont, name: str, beschriftung: str, gedrueckt: bool, groesse: float = SCHRIFTGROESSE) -> str:
     # Oberkante, Knick zur Vorderkante, Unterkante
     y, k, u = (9, 95, 109) if gedrueckt else (4, 82, 108)
     d = verlauf("sch", (0, "#0C0D0F"), (1, "#24272B"))
@@ -114,7 +137,7 @@ def taste(font: TTFont, name: str, beschriftung: str, gedrueckt: bool) -> str:
     else:
         d += verlauf("l", (0, "#2F4A2C"), (1, "#4D6B48"))
     s.append(f'<rect x="14" y="{y + 7}" width="{B - 28}" height="7" rx="3.5" fill="url(#l)" stroke="#2B2F33" stroke-width="1.3"/>')
-    s += gravur(font, name, beschriftung, y + (21 if gedrueckt else 17), k - (8 if gedrueckt else 6))
+    s += gravur(font, name, beschriftung, groesse, y + (21 if gedrueckt else 17), k - (8 if gedrueckt else 6))
     titel = f"Radiotaste {beschriftung or 'ohne Beschriftung'}, {'gedrückt (aktiv)' if gedrueckt else 'nicht gedrückt'}"
     return svg(KACHEL_B, KACHEL_H, titel, d,
                [f'<g transform="scale({KACHEL_B / B:.5f})">'] + ["  " + z for z in s] + ["</g>"])
@@ -133,16 +156,18 @@ def emblem(font: TTFont, schriftzug: str, breite: int) -> tuple[str, list[str]]:
     return d, s
 
 
-def rahmen(anzahl: int, schriftzug: str = "", font: TTFont | None = None) -> str:
+def rahmen(spalten: int, reihen: int = 1, schriftzug: str = "", font: TTFont | None = None) -> str:
     """Heller Kunststoffrahmen mit Chromkante und dunklem Schacht, im Kopf der Schriftzug."""
-    b, h = anzahl * KACHEL_B + 2 * RAND, KOPF + KACHEL_H + RAND
+    bs, hs = spalten * KACHEL_B, reihen * KACHEL_H      # Schacht
+    b, h = bs + 2 * RAND, KOPF + hs + RAND
     d = verlauf("k", (0, "#F4F1E8"), (1, "#CFCABD")) + verlauf("m", (0, "#FFFFFF"), (.5, "#9AA0A6"), (1, "#5F656B"))
     s = [f'<rect x=".6" y=".6" width="{b - 1.2}" height="{h - 1.2}" rx="8" fill="url(#k)" stroke="#8E897C" stroke-width="1.2"/>',
-         f'<rect x="{RAND - 1.7}" y="{KOPF - 1.7}" width="{anzahl * KACHEL_B + 3.4}" height="{KACHEL_H + 3.4}" rx="3" fill="#17191C" stroke="url(#m)" stroke-width="2.8"/>']
+         f'<rect x="{RAND - 1.7}" y="{KOPF - 1.7}" width="{bs + 3.4}" height="{hs + 3.4}" rx="3" fill="#17191C" stroke="url(#m)" stroke-width="2.8"/>']
     if schriftzug:
         d2, s2 = emblem(font, schriftzug, b)
         d, s = d + d2, s + s2
-    return svg(b, h, f"Rahmen für {anzahl} Radiotasten" + (f", Schriftzug {schriftzug}" if schriftzug else ""), d, s)
+    titel = f"Rahmen für {spalten * reihen} Radiotasten" + (f", Schriftzug {schriftzug}" if schriftzug else "")
+    return svg(b, h, titel, d, s)
 
 
 def main() -> None:
@@ -152,14 +177,17 @@ def main() -> None:
     jost = instantiateVariableFont(TTFont(JOST), {"wght": 600})
     yellowtail = TTFont(YELLOWTAIL)
     ZIEL.mkdir(parents=True, exist_ok=True)
-    for name, beschriftung in TASTEN:
+    tasten = [(n, n, b, SCHRIFTGROESSE) for n, b in TASTEN]
+    tasten += [(f"Betriebsart_{n}", n, b, SCHRIFTGROESSE_BETRIEBSART) for n, b in BETRIEBSARTEN]
+    for datei, name, beschriftung, groesse in tasten:
         for zustand in ("normal", "gedrueckt"):
-            (ZIEL / f"Radiotaste_{name}_{zustand}.svg").write_text(
-                taste(jost, name, beschriftung, zustand == "gedrueckt"), encoding="utf-8", newline="\n")
-    for anzahl, schriftzug in RAHMEN:
+            (ZIEL / f"Radiotaste_{datei}_{zustand}.svg").write_text(
+                taste(jost, name, beschriftung, zustand == "gedrueckt", groesse), encoding="utf-8", newline="\n")
+    for spalten, reihen, schriftzug in RAHMEN:
+        anordnung = f"{spalten}x{reihen}" if reihen > 1 else f"{spalten}"
         zusatz = "_" + schriftzug.replace(" ", "_") if schriftzug else ""
-        (ZIEL / f"Radiotaste_Rahmen_{anzahl}{zusatz}.svg").write_text(
-            rahmen(anzahl, schriftzug, yellowtail), encoding="utf-8", newline="\n")
+        (ZIEL / f"Radiotaste_Rahmen_{anordnung}{zusatz}.svg").write_text(
+            rahmen(spalten, reihen, schriftzug, yellowtail), encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":

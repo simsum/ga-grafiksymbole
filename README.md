@@ -50,9 +50,9 @@ symbole/                 nur SVG-Dateien, immer in symbole/<Fachbereich>/<Gruppe
     schaltpunkte/        Marken für Ein- und Ausschaltpunkt an Fühlern, 20 × 20, vier Varianten, je mit leerer Datei
     alarm/               Brandalarm (normal, Alarm), Heizungs-Notschalter (normal, ausgelöst)
     aussenwerte/         Thermometer und Tropfen vor Außentemperatur und -feuchte (grau, flach, plastisch, zustandsabhängig), Leiste für fünf Außenwerte
-    etagen/              Seitengrafik 1024 × 600 für eine Etagen-Seite im Stil der 60er Jahre: vier Rahmen an einer Treppe, dazu Sollwertfeld (84 × 26) und Hügel als Hintergrund
+    etagen/              Seitengrafik 1024 × 600 für eine Etagen-Seite im Stil der 60er Jahre: vier Rahmen an einer Treppe, dazu Sollwertfeld (84 × 26)
     fusszeile/           Fußzeilen-Leiste für Quartal, Kalenderwoche, Tag im Jahr, Datum, Uhrzeit, passend zur Außenwertleiste
-    hintergrund/         Dezente Hintergrundebenen 1024 × 600 im Stil der 60er Jahre für Übersichtsseiten: Sonne mit Strahlen, Bänder im Bogen
+    hintergrund/         Dezente Hintergrundebenen 1024 × 600 im Stil der 60er Jahre: Sonne mit Strahlen und Bänder im Bogen für Übersichtsseiten, Hügel für die Etagen-Seite
     raumliste/           Spaltenköpfe für Raumlisten: Raumtemperatur, Ventil, Lüfter, Sollwert (16 × 16 und 20 × 20)
     ruecklaufbegrenzung/ Rücklaufbegrenzung aktiv: Rücklauffühler (35 × 20, 4 Lagen) und Ventilhub-Badge (20 × 20), je aus/aktiv, Badge auch leer
     tueren_fenster/      Haustür, Schiebetür, Fenster, Dachfenster je auf/zu, 16 × 16 und 20 × 20 (grau, flach, plastisch)
@@ -113,9 +113,9 @@ tools/
   heizungsnotschalter.py Erzeugt die Heizungs-Notschalter-Anzeige unter symbole/anzeigen/alarm/
   aussenwerte.py         Erzeugt die Außenwert-Symbole unter symbole/anzeigen/aussenwerte/
   aussenwerte_leiste.py  Erzeugt die Leiste für fünf Außenwerte im Stil der 60er Jahre unter symbole/anzeigen/aussenwerte/
-  etagen_treppe.py       Erzeugt die Seitengrafik mit Etagen an einer Treppe, Sollwertfeld und Hügel unter symbole/anzeigen/etagen/
+  etagen_treppe.py       Erzeugt die Seitengrafik mit Etagen an einer Treppe und das Sollwertfeld unter symbole/anzeigen/etagen/
   fusszeile.py           Erzeugt die Fußzeilen-Leiste unter symbole/anzeigen/fusszeile/ (baut auf aussenwerte_leiste.py auf)
-  hintergrund.py         Erzeugt die Hintergrundebenen Sonne und Bänder unter symbole/anzeigen/hintergrund/
+  hintergrund.py         Erzeugt die Hintergrundebenen Sonne, Bänder und Hügel unter symbole/anzeigen/hintergrund/
   raumliste.py           Erzeugt die Spaltenkopf-Symbole für Raumlisten unter symbole/anzeigen/raumliste/
   ruecklaufbegrenzung.py Erzeugt die Anzeigen zur Rücklaufbegrenzung unter symbole/anzeigen/ruecklaufbegrenzung/
   tueren_fenster.py      Erzeugt die Tür- und Fenstersymbole unter symbole/anzeigen/tueren_fenster/

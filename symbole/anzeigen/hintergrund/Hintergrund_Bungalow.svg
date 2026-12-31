@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="600" viewBox="0 0 1024 600" role="img">
+  <title>Hintergrund: Bungalow im Schnitt, links außen, rechts innen</title>
+  <rect x="0" y="0" width="1024" height="600" fill="#B9C8BA"/>
+  <path d="M0,214 C70,184 150,206 210,222 C250,232 280,228 302,222 V600 H0 Z" fill="#B1BFA2"/>
+  <rect x="0" y="278" width="302" height="322" fill="#AABA99"/>
+  <rect x="0" y="556" width="1024" height="44" fill="#AABA99"/>
+  <path d="M206,52 a12,12 0 0 1 4,-23 a17,17 0 0 1 32,-4 a14,14 0 0 1 20,27 Z" fill="#C5D1C3"/>
+  <rect x="26" y="220" width="5" height="62" fill="#9B977B"/>
+  <path d="M28.5,128 C52,150 54,238 28.5,250 C3,238 5,150 28.5,128 Z" fill="#9EB08D"/>
+  <rect x="312" y="52" width="712" height="226" fill="#C8C8AC"/>
+  <rect x="312" y="278" width="712" height="270" fill="#C2BFA0"/>
+  <rect x="312" y="276" width="712" height="4" fill="#B6B294"/>
+  <rect x="302" y="48" width="10" height="500" fill="#9B977B"/>
+  <rect x="302" y="548" width="722" height="8" fill="#9B977B"/>
+  <path d="M276,42 H1024 V52 H282 Z" fill="#9B977B"/>
+</svg>

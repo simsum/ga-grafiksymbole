@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="600" viewBox="0 0 1024 600" role="img">
+  <title>Hintergrund: Bänder im Bogen</title>
+  <path d="M334,0 V298 A60,60 0 0 0 394,358 H1024" fill="none" stroke="#B19478" stroke-width="14.4"/>
+  <path d="M320,0 V298 A74,74 0 0 0 394,372 H1024" fill="none" stroke="#C1AC7A" stroke-width="14.4"/>
+  <path d="M306,0 V298 A88,88 0 0 0 394,386 H1024" fill="none" stroke="#CCCDAD" stroke-width="14.4"/>
+  <path d="M292,0 V298 A102,102 0 0 0 394,400 H1024" fill="none" stroke="#8DA796" stroke-width="14.4"/>
+</svg>

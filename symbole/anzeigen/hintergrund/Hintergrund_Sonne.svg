@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="600" viewBox="0 0 1024 600" role="img">
+  <title>Hintergrund: Sonne mit Strahlen</title>
+  <path d="M470,600 L-730.0,600.0 L-723.4,474.6 Z" fill="#BEC8AD"/>
+  <path d="M470,600 L-703.8,350.5 L-671.3,229.2 Z" fill="#BEC8AD"/>
+  <path d="M470,600 L-626.3,111.9 L-569.2,-0.0 Z" fill="#BEC8AD"/>
+  <path d="M470,600 L-500.8,-105.3 L-421.8,-203.0 Z" fill="#BEC8AD"/>
+  <path d="M470,600 L-333.0,-291.8 L-235.3,-370.8 Z" fill="#BEC8AD"/>
+  <path d="M470,600 L-130.0,-439.2 L-18.1,-496.3 Z" fill="#BEC8AD"/>
+  <path d="M470,600 L99.2,-541.3 L220.5,-573.8 Z" fill="#BEC8AD"/>
+  <path d="M470,600 L344.6,-593.4 L470.0,-600.0 Z" fill="#BEC8AD"/>
+  <path d="M470,600 L595.4,-593.4 L719.5,-573.8 Z" fill="#BEC8AD"/>
+  <path d="M470,600 L840.8,-541.3 L958.1,-496.3 Z" fill="#BEC8AD"/>
+  <path d="M470,600 L1070.0,-439.2 L1175.3,-370.8 Z" fill="#BEC8AD"/>
+  <path d="M470,600 L1273.0,-291.8 L1361.8,-203.0 Z" fill="#BEC8AD"/>
+  <path d="M470,600 L1440.8,-105.3 L1509.2,0.0 Z" fill="#BEC8AD"/>
+  <path d="M470,600 L1566.3,111.9 L1611.3,229.2 Z" fill="#BEC8AD"/>
+  <path d="M470,600 L1643.8,350.5 L1663.4,474.6 Z" fill="#BEC8AD"/>
+  <path d="M384,600 A86,86 0 0 1 556,600 Z" fill="#D1D0AE"/>
+  <path d="M400,600 A70,70 0 0 1 540,600 Z" fill="#CAB378"/>
+  <path d="M418,600 A52,52 0 0 1 522,600 Z" fill="#C09B6C"/>
+  <path d="M438,600 A32,32 0 0 1 502,600 Z" fill="#B0896C"/>
+</svg>

@@ -577,9 +577,10 @@ Einzelne Flanschanschlüsse zum Anlegen an Geräte oder Leitungen, alle 24 × 24
 
 ### Hintergrund (`symbole/anzeigen/hintergrund/`)
 
-- Hintergrundebenen, 1024 × 600, für Seiten kleiner Displays im Stil der 60er Jahre. Statisch, außerhalb der Formen transparent, Farben auf den Seitenhintergrund Salbei `#B7C2A8` abgestimmt. Bei x 0 / y 0 als unterste Ebene einsetzen.
+- Hintergrundebenen, 1024 × 600, für Seiten kleiner Displays im Stil der 60er Jahre. Statisch, außerhalb der Formen transparent (außer beim Bungalow), Farben auf den Seitenhintergrund Salbei `#B7C2A8` abgestimmt. Bei x 0 / y 0 als unterste Ebene einsetzen.
 - `Hintergrund_Sonne`: zarte Strahlen über die ganze Seite, unten eine kleine Sonne (Mitte x 470, Radius 86).
 - `Hintergrund_Baender`: vier Streifen, zusammen 56 breit, senkrecht bei x 285 … 341, dann im Bogen waagerecht bei y 351 … 407 bis zum rechten Rand. Labels und Symbole neben die Streifen legen.
+- `Hintergrund_Bungalow`: Schnitt durch ein Haus, deckt die ganze Seite ab. Links außen (x 0 … 302, kühles Grün mit Himmel und Baum) für Geräte im Freien, rechts innen (x 312 … 1024, y 52 … 548, warmer Sandton) für Geräte im Haus. Außenwand x 302 … 312, Dach y 42 … 52, Boden im Raum ab y 278, unter dem Haus ab y 556 Wiese für eine Fußzeile.
 - `Etagen_Huegel`, 1024 × 600: drei grüne Hügelflächen (`#93A075`, `#84926A`, `#76855F`) rechts unten, sonst transparent. Optional, bei x 0 / y 0 zwischen Seitenhintergrund und `Etagen_Treppe` legen.
 - Erzeugt mit `tools/hintergrund.py`.
 

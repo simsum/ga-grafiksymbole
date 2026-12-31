@@ -558,7 +558,7 @@ Einzelne Flanschanschlüsse zum Anlegen an Geräte oder Leitungen, alle 24 × 24
 | Keller | 11 / 467 | 27 | 210 | 288 | 302 | 521 |
 
 - Labels einer Zeile haben dieselbe Oberkante und Höhe (26) wie das Sollwertfeld, senkrecht mittig, Schrift 15 px: Raumname `#1E1A16`, Werte `#3B352D`, Sollwert fett `#5A3A1C`. Im Erdgeschoss ist unter den Räumen Platz für eine Zeile ohne Sollwert (y 420, Schrift 14 px), z. B. Lüfter.
-- `Etagen_Huegel`, 1024 × 600: drei grüne Hügelflächen (`#93A075`, `#84926A`, `#76855F`) rechts unten, sonst transparent. Optional, bei x 0 / y 0 zwischen Seitenhintergrund und `Etagen_Treppe` legen.
+- Als Hintergrund passt `Etagen_Huegel` aus `symbole/anzeigen/hintergrund/`.
 - Oben rechts passt `Aussenwerte_Leiste_Elfenbein` (x 474 / y 10), unten rechts `Radiotaste_Rahmen_6_Tagedieb` (x 626 / y 467), oben links `Radio_Ueberschrift_Etagen` (x 10 / y 4). Erzeugt mit `tools/etagen_treppe.py` (benötigt fonttools, Schrift Yellowtail wie bei den Radiotasten).
 
 ### Fußzeile (`symbole/anzeigen/fusszeile/`)
@@ -577,9 +577,10 @@ Einzelne Flanschanschlüsse zum Anlegen an Geräte oder Leitungen, alle 24 × 24
 
 ### Hintergrund (`symbole/anzeigen/hintergrund/`)
 
-- Hintergrundebenen, 1024 × 600, für Übersichtsseiten kleiner Displays im Stil der 60er Jahre. Statisch, außerhalb der Formen transparent, Farben auf den Seitenhintergrund Salbei `#B7C2A8` abgestimmt. Bei x 0 / y 0 als unterste Ebene einsetzen.
+- Hintergrundebenen, 1024 × 600, für Seiten kleiner Displays im Stil der 60er Jahre. Statisch, außerhalb der Formen transparent, Farben auf den Seitenhintergrund Salbei `#B7C2A8` abgestimmt. Bei x 0 / y 0 als unterste Ebene einsetzen.
 - `Hintergrund_Sonne`: zarte Strahlen über die ganze Seite, unten eine kleine Sonne (Mitte x 470, Radius 86).
 - `Hintergrund_Baender`: vier Streifen, zusammen 56 breit, senkrecht bei x 285 … 341, dann im Bogen waagerecht bei y 351 … 407 bis zum rechten Rand. Labels und Symbole neben die Streifen legen.
+- `Etagen_Huegel`, 1024 × 600: drei grüne Hügelflächen (`#93A075`, `#84926A`, `#76855F`) rechts unten, sonst transparent. Optional, bei x 0 / y 0 zwischen Seitenhintergrund und `Etagen_Treppe` legen.
 - Erzeugt mit `tools/hintergrund.py`.
 
 ### Raumliste (`symbole/anzeigen/raumliste/`)

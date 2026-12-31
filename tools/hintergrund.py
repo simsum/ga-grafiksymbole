@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Erzeugt Hintergrund_Sonne.svg und Hintergrund_Baender.svg unter symbole/anzeigen/hintergrund/.
+"""Erzeugt Hintergrund_Sonne.svg, Hintergrund_Baender.svg und Etagen_Huegel.svg unter symbole/anzeigen/hintergrund/.
 
-Dezente Hintergrundebenen (1024 × 600) im Stil der 60er Jahre für Übersichtsseiten kleiner Displays. Außerhalb der
+Dezente Hintergrundebenen (1024 × 600) im Stil der 60er Jahre für Seiten kleiner Displays. Außerhalb der
 Formen transparent; die Farben sind auf den Seitenhintergrund Salbei (#B7C2A8) abgestimmt.
 Hintergrund_Sonne: zarte Strahlen aus einer kleinen Sonne unten in der Mitte.
 Hintergrund_Baender: vier Streifen, oben links herein, mit einem Bogen nach rechts hinaus.
+Etagen_Huegel: drei grüne Hügelflächen, liegen zwischen Seitenhintergrund und Etagen_Treppe (etagen_treppe.py).
 
 Aufruf: python tools/hintergrund.py [Zielordner]
 """
@@ -23,6 +24,12 @@ RINGE = [(86, "#D1D0AE"), (70, "#CAB378"), (52, "#C09B6C"), (32, "#B0896C")]    
 BAND = 14                          # Breite eines Streifens
 BAND_X, BAND_Y, BOGEN = 334, 358, 60    # Mittellinie und Radius des innersten Streifens
 BAND_FARBEN = ["#B19478", "#C1AC7A", "#CCCDAD", "#8DA796"]    # von innen nach außen
+
+# Hügel von hinten nach vorn (Farbe, Oberkante von links nach rechts); die Oberkante des hintersten
+# Hügels verläuft hinter den Rahmen und tritt erst rechts vom Dachgeschoss hervor
+HUEGEL = [("#93A075", "M0,594 C110,590 180,520 240,480 C320,428 380,386 448,336 C520,284 570,250 640,208 C720,160 850,100 1024,120"),
+          ("#84926A", "M0,600 C200,570 380,480 480,400 C580,320 760,172 1024,176"),
+          ("#76855F", "M240,600 C400,560 520,480 640,410 C760,340 900,312 1024,312")]
 
 
 def svg(titel: str, teile: list[str]) -> str:
@@ -48,10 +55,14 @@ def baender() -> str:
     return svg("Hintergrund: Bänder im Bogen", s)
 
 
+def huegel() -> str:
+    return svg("Hügel als Hintergrund der Etagen-Seite", [f'<path d="{kante} V{HOEHE} H0 Z" fill="{farbe}"/>' for farbe, kante in HUEGEL])
+
+
 def main() -> None:
     ziel = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "symbole" / "anzeigen" / "hintergrund"
     ziel.mkdir(parents=True, exist_ok=True)
-    for name, inhalt in (("Hintergrund_Sonne", sonne()), ("Hintergrund_Baender", baender())):
+    for name, inhalt in (("Hintergrund_Sonne", sonne()), ("Hintergrund_Baender", baender()), ("Etagen_Huegel", huegel())):
         p = ziel / f"{name}.svg"
         p.write_text(inhalt, encoding="utf-8", newline="\n")
         print(p)

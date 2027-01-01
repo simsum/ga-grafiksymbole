@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="102" height="172" viewBox="0 0 102 172" role="img" aria-labelledby="title">
+  <title id="title">Batteriespeicher, 25 % geladen</title>
+  <defs><linearGradient id="m" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8A929A"/><stop offset="0.3" stop-color="#F4F6F7"/><stop offset="0.62" stop-color="#C9CED3"/><stop offset="1" stop-color="#7E868E"/></linearGradient><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2C8A39"/><stop offset="0.3" stop-color="#8BE07A"/><stop offset="0.62" stop-color="#4DB653"/><stop offset="1" stop-color="#22702D"/></linearGradient><linearGradient id="l" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#56616D"/><stop offset="0.3" stop-color="#7B8793"/><stop offset="0.62" stop-color="#56616D"/><stop offset="1" stop-color="#39424C"/></linearGradient></defs>
+  <path d="M3,143 V157 A48,12 0 0 0 99,157 V143 Z" fill="url(#m)" stroke="#5B6671" stroke-width="2" stroke-linejoin="round"/>
+  <ellipse cx="51" cy="143" rx="48" ry="12" fill="#E9ECEE" stroke="#5B6671" stroke-width="2"/>
+  <path d="M7,40 V143 A44,11 0 0 0 95,143 V40 Z" fill="url(#l)" stroke="#5B6671" stroke-width="2" stroke-linejoin="round"/>
+  <ellipse cx="51" cy="40" rx="44" ry="11" fill="#8D98A3" stroke="#5B6671" stroke-width="2"/>
+  <path d="M7,117.25 V143 A44,11 0 0 0 95,143 V117.25 Z" fill="url(#g)" stroke="#1F6B2B" stroke-width="2" stroke-linejoin="round"/>
+  <ellipse cx="51" cy="117.25" rx="44" ry="11" fill="#B4EFA6" stroke="#1F6B2B" stroke-width="2"/>
+  <path d="M17,57 V143" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity=".4"/>
+  <path d="M3,21 V40 A48,12 0 0 0 99,40 V21 Z" fill="url(#m)" stroke="#5B6671" stroke-width="2" stroke-linejoin="round"/>
+  <ellipse cx="51" cy="21" rx="48" ry="12" fill="#F4F6F7" stroke="#5B6671" stroke-width="2"/>
+  <path d="M34.5,7.5 V21 A16.5,4.5 0 0 0 67.5,21 V7.5 Z" fill="url(#m)" stroke="#5B6671" stroke-width="2" stroke-linejoin="round"/>
+  <ellipse cx="51" cy="7.5" rx="16.5" ry="4.5" fill="#FFFFFF" stroke="#5B6671" stroke-width="2"/>
+  <path d="M56,81.5 L38,109 H50 L46,129.5 L64,100.5 H52 Z" fill="#DDE3E8" stroke="#39424C" stroke-width="1.9" stroke-linejoin="round"/>
+</svg>

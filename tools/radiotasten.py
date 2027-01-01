@@ -10,7 +10,8 @@ unter symbole/bedienung/radiotasten/:
 - Radiotaste_Leer_{normal,gedrueckt}.svg: ohne Piktogramm und Text, für ein Niagara-Label.
 - Radiotaste_Rahmen_{4,6}[_<Schriftzug>].svg: heller Rahmen mit leichtem Schlagschatten um vier (272 × 132) oder
   sechs Tasten (392 × 132) in einer Reihe, erste Taste bei x 14 / y 36. Im Kopf der Schriftzug als goldenes Emblem wie der
-  Gerätename am Radio, ohne Zusatz leer.
+  Gerätename am Radio, ohne Zusatz leer. Mit `_ohne_Linie` entfällt die goldene Zierleiste hinter dem Schriftzug, dort
+  ist Platz für eine Anzeige (strompreis.py).
 - Radio_Ueberschrift_<Thema>.svg, 42 hoch, Breite nach Text: Überschrift im selben Stil, Schriftzug mit
   kurzer Zierleiste, Hintergrund transparent.
 
@@ -45,6 +46,7 @@ B, H = 90, 117          # Zeichenraster einer Taste, wird auf die Kachel verklei
 RAND, KOPF = 14, 36     # Rahmen seitlich und unten, Kopf mit Schriftzug
 # (Tasten je Reihe, Reihen, Schriftzug)
 RAHMEN = [(4, 1, ""), (4, 1, "Wallbox"), (4, 1, "Saftladen"), (6, 1, "Zeitprogramm"), (6, 1, "Tagedieb")]
+OHNE_LINIE = [(4, 1, "Saftladen")]     # zusätzlich ohne Zierleiste im Kopf
 # (Dateiname, Schriftzug)
 UEBERSCHRIFTEN = [("Uebersicht", "Übersicht"), ("Waermepumpe", "Wärmepumpe"), ("Heizung", "Heizung"),
                   ("Pufferspeicher", "Pufferspeicher"), ("PV_Anlage", "PV-Anlage"),
@@ -170,7 +172,7 @@ def emblem(font: TTFont, schriftzug: str, x: float, y: float, leiste_bis: float)
     return d, s
 
 
-def rahmen(spalten: int, reihen: int = 1, schriftzug: str = "", font: TTFont | None = None) -> str:
+def rahmen(spalten: int, reihen: int = 1, schriftzug: str = "", font: TTFont | None = None, linie: bool = True) -> str:
     """Heller Kunststoffrahmen mit Chromkante und dunklem Schacht, im Kopf der Schriftzug."""
     bs, hs = spalten * KACHEL_B, reihen * KACHEL_H      # Schacht
     b, h = bs + 2 * RAND, KOPF + hs + RAND
@@ -180,7 +182,7 @@ def rahmen(spalten: int, reihen: int = 1, schriftzug: str = "", font: TTFont | N
          f'<rect x="{RAND - 1.7}" y="{KOPF - 1.7}" width="{bs + 3.4}" height="{hs + 3.4}" rx="3" fill="#17191C" stroke="url(#m)" stroke-width="2.8"/>']
     if schriftzug:
         d2, s2 = emblem(font, schriftzug, RAND + 1, 23, b - RAND)
-        d, s = d + d2, s + s2
+        d, s = d + d2, s + (s2 if linie else s2[2:])    # s2 beginnt mit den zwei Pfaden der Zierleiste
     titel = f"Rahmen für {spalten * reihen} Radiotasten" + (f", Schriftzug {schriftzug}" if schriftzug else "")
     return svg(b + SCHATTEN, h + SCHATTEN, titel, d, s)
 
@@ -205,11 +207,12 @@ def main() -> None:
         for zustand in ("normal", "gedrueckt"):
             (ZIEL / f"Radiotaste_{datei}_{zustand}.svg").write_text(
                 taste(jost, name, beschriftung, zustand == "gedrueckt", groesse), encoding="utf-8", newline="\n")
-    for spalten, reihen, schriftzug in RAHMEN:
+    for spalten, reihen, schriftzug, linie in [(*r, True) for r in RAHMEN] + [(*r, False) for r in OHNE_LINIE]:
         anordnung = f"{spalten}x{reihen}" if reihen > 1 else f"{spalten}"
         zusatz = "_" + schriftzug.replace(" ", "_") if schriftzug else ""
+        zusatz += "" if linie else "_ohne_Linie"
         (ZIEL / f"Radiotaste_Rahmen_{anordnung}{zusatz}.svg").write_text(
-            rahmen(spalten, reihen, schriftzug, yellowtail), encoding="utf-8", newline="\n")
+            rahmen(spalten, reihen, schriftzug, yellowtail, linie), encoding="utf-8", newline="\n")
     for name, schriftzug in UEBERSCHRIFTEN:
         (ZIEL / f"Radio_Ueberschrift_{name}.svg").write_text(
             ueberschrift(schriftzug, yellowtail), encoding="utf-8", newline="\n")

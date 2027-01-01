@@ -434,6 +434,20 @@ Einzelne Flanschanschlüsse zum Anlegen an Geräte oder Leitungen, alle 24 × 24
 - Statisch. Gedacht für kleine Displays (z. B. Loytec), die Werte stehen als Labels daneben. Oben links bleibt ohne Sonne frei.
 - Erzeugt mit `tools/pv_anlage.py`.
 
+### Batteriespeicher (`symbole/elektro/batteriespeicher/Batteriespeicher_Rundzelle_{000,025,050,075,100}`)
+
+- 102 × 172, im Stil des Schichtspeichers: stehende Rundzelle mit Glasmantel, grüner Füllstand in fünf Stufen (Ladung in Prozent im Namen). Alle gleich groß, per `image`-Binding austauschbar.
+- Vorschlag Grenzwerte: `_000` unter 12,5 %, `_025` bis 37,5 %, `_050` bis 62,5 %, `_075` bis 87,5 %, darüber `_100`.
+- Statisch. Passt im selben Maßstab neben `PV_Anlage_Dach_*`, z. B. PV 128 × 102 und Batterie 53 × 90.
+- Erzeugt mit `tools/batteriespeicher.py`.
+
+### Strompreis (`symbole/elektro/strompreis/Strompreis_Anzeige_{guenstig,normal,teuer}`)
+
+- 84 × 24, Hintergrund transparent: dünnes Farbband von „günstig“ bis „teuer“, der Zeiger steht auf dem aktiven Feld. Statisch, per `image`-Binding austauschbar.
+- Gehört in den Kopf von `Radiotaste_Rahmen_4_Saftladen_ohne_Linie` bei x = 121 und y = 5. Preis als Label rechtsbündig bei x = 257, Schrift 12 px, Farbe `#2B2018`.
+- Die Grenzen zwischen günstig, normal und teuer legt die Visualisierung fest, z. B. im Vergleich zum Tagesdurchschnitt.
+- Erzeugt mit `tools/strompreis.py` (benötigt fonttools, Schrift Jost wie bei den Radiotasten).
+
 ## Anzeigen
 
 ### Reparaturschalter (`symbole/anzeigen/schalter/`)
@@ -652,6 +666,7 @@ Drucktasten im Stil der Radios der 60er Jahre für kleine Displays (z. B. Loytec
 - `Radiotaste_Leer_{normal,gedrueckt}`: ohne Piktogramm und Text, für eigene Beschriftung per Niagara-Label.
 - Rahmen mit goldenem Schriftzug wie der Gerätename am Radio:
   - `Radiotaste_Rahmen_4_{Saftladen,Wallbox}`: 272 × 132 (Rahmen 268 × 128, rechts und unten 4 px Schlagschatten), vier Tasten, `Radiotaste_Rahmen_4` ohne Schriftzug
+  - `Radiotaste_Rahmen_4_Saftladen_ohne_Linie`: wie oben, ohne goldene Linie im Kopf, dort ist Platz für die [Strompreis-Anzeige](#strompreis-symboleelektrostrompreisstrompreis_anzeige_guenstignormalteuer)
   - `Radiotaste_Rahmen_6_{Tagedieb,Zeitprogramm}`: 392 × 132 (Rahmen 388 × 128, Schlagschatten wie oben), sechs Tasten in einer Reihe
 - Die Tasten liegen über dem Rahmen, die erste bei x = 14 und y = 36, jede weitere 60 px rechts. Sie stoßen lückenlos aneinander.
 - `Radio_Ueberschrift_{Uebersicht,Waermepumpe,Heizung,Pufferspeicher,PV_Anlage,PV_Vorhersage,Etagen}`: Überschrift im selben Stil, goldener Schriftzug mit kurzer Zierleiste (64 px), Hintergrund transparent. Einheitlich 42 px hoch mit gleicher Grundlinie, Breite nach Text, damit die Schrift mit `scale=fitRatio` bei gleicher Höhe überall gleich groß ist. Weitere Begriffe in der Liste `UEBERSCHRIFTEN` ergänzen.

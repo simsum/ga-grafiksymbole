@@ -39,8 +39,10 @@ symbole/                 nur SVG-Dateien, immer in symbole/<Fachbereich>/<Gruppe
     kreise/              Heiz- und Kältekreis (Ring), plastisch und flach, statisch und animiert; Heizkreis mit Heizkörper in 3D für kleine Displays
     anschluesse/         Einzelne Flanschanschlüsse: Geräteflansch (6 Farben, 4 Richtungen), Flanschplatte, Flanschpaar
   elektro/
+    batteriespeicher/    Batterie als Rundzelle mit Füllstand in 3D für kleine Displays (0, 25, 50, 75, 100 %)
     ladestationen/       Wallbox mit Elektroauto in 3D für kleine Displays (frei, verbunden, lädt, Störung)
     photovoltaik/        PV-Anlage auf dem Dach mit Wechselrichter, in 3D für kleine Displays (keine Erzeugung, Erzeugung, Störung)
+    strompreis/          Kleine Anzeige günstig/normal/teuer mit Farbband und Zeiger, passend zum Radiotasten-Rahmen „Saftladen“
   anzeigen/
     led/                 LEDs rund und eckig, statisch und animiert
     schalter/            Reparaturschalter (Ein, Aus)
@@ -95,6 +97,8 @@ tools/
   schichtspeicher_3d.py  Erzeugt den Schichtspeicher mit getrennten Schichten (leicht 3D, statisch, drei Ladezustände) unter symbole/hydraulik/speicher/
   wallbox.py             Erzeugt die Wallbox mit Elektroauto (leicht 3D, statisch, vier Zustände) unter symbole/elektro/ladestationen/
   pv_anlage.py           Erzeugt die PV-Anlage auf dem Dach (leicht 3D, statisch, drei Zustände) unter symbole/elektro/photovoltaik/
+  batteriespeicher.py    Erzeugt den Batteriespeicher als Rundzelle (leicht 3D, statisch, fünf Ladestufen) unter symbole/elektro/batteriespeicher/
+  strompreis.py          Erzeugt die Strompreis-Anzeige (drei Zustände) unter symbole/elektro/strompreis/
   ventile.py             Erzeugt Durchgangs- und Dreiwegeventile mit Motor unter symbole/hydraulik/armaturen/
   gastherme.py           Erzeugt die Gastherme (Vorderansicht und Schnitt) unter symbole/hydraulik/erzeuger/
   klappen.py             Erzeugt die Klappensymbole unter symbole/lueftung/klappen/
@@ -233,11 +237,17 @@ Mit Fließanimation (große Grafiken, nur verlinkt): Durchgangsventile mit [Punk
 
 ### Elektro – `symbole/elektro`
 
+**Batteriespeicher** (`batteriespeicher`)
+![Batteriespeicher](docs/uebersicht/Uebersicht_elektro_batteriespeicher.svg)
+
 **Ladestationen** (`ladestationen`)
 ![Ladestationen](docs/uebersicht/Uebersicht_elektro_ladestationen.svg)
 
 **Photovoltaik** (`photovoltaik`)
 ![Photovoltaik](docs/uebersicht/Uebersicht_elektro_photovoltaik.svg)
+
+**Strompreis** (`strompreis`)
+![Strompreis](docs/uebersicht/Uebersicht_elektro_strompreis.svg)
 
 ### Anzeigen – `symbole/anzeigen`
 
